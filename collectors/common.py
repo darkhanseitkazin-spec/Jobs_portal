@@ -29,7 +29,7 @@ def text_of(html):
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 DATE_RE = re.compile(
-    r"(\d{1,2})(?:st|nd|rd|th)?[\s\-/.,]+([A-Za-z]{3,9})[a-z]*[\s\-/.,]+(20\d{2})"
+    r"(\d{1,2})(?:st|nd|rd|th)?[\s\-/.,]+([A-Za-z]{3,9})[a-z]*[\s\-/.,]+(20\d{2}|\d{2})\b"
     r"|([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})")
 
 def parse_date(s):
@@ -43,6 +43,8 @@ def parse_date(s):
             d, mon, y = m.group(1), m.group(2), m.group(3)
         else:
             mon, d, y = m.group(4), m.group(5), m.group(6)
+        if len(y) == 2:
+            y = "20" + y
         k = MONTHS.get(mon[:3].lower())
         if k:
             try:
