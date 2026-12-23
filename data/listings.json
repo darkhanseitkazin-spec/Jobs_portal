@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-23 10:01 UTC",
-"count": 664,
+"updated": "2026-12-23 10:05 UTC",
+"count": 663,
 "items": [
 {
 "id": "OP00487910",
@@ -2208,21 +2208,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN289117",
-"kind": "V",
-"org": "Economic Commission for Africa",
-"title": "CHIEF OF SECTION, ECONOMIC AFFAIRS",
-"country": "Addis Ababa",
-"scope": "intl",
-"level": "P-5",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Economic, Social and Development / Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/289117?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290314",
 "kind": "V",
 "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
@@ -2235,6 +2220,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290314?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN289117",
+"kind": "V",
+"org": "Economic Commission for Africa",
+"title": "CHIEF OF SECTION, ECONOMIC AFFAIRS",
+"country": "Addis Ababa",
+"scope": "intl",
+"level": "P-5",
+"deadline": "2026-12-31",
+"posted": "",
+"project": "",
+"req": "Economic, Social and Development / Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/289117?language=en",
 "source": "un_careers"
 },
 {
@@ -4488,21 +4488,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN289201",
-"kind": "V",
-"org": "Economic Commission for Africa",
-"title": "Special Assistant, Administration (Special Assistant to the Deputy Executive Secretary for Programme Support)",
-"country": "Addis Ababa",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-01",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Administration",
-"url": "https://careers.un.org/jobSearchDescription/289201?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290785",
 "kind": "A",
 "org": "Economic and Social Commission for Western Asia",
@@ -4518,18 +4503,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN290680",
-"kind": "A",
-"org": "United Nations Office at Vienna",
-"title": "International Consultant (Urban Heat Course Content Development)",
-"country": "Beijing",
+"id": "UN289201",
+"kind": "V",
+"org": "Economic Commission for Africa",
+"title": "Special Assistant, Administration (Special Assistant to the Deputy Executive Secretary for Programme Support)",
+"country": "Addis Ababa",
 "scope": "intl",
-"level": "CON",
-"deadline": "2026-12-30",
+"level": "P-3",
+"deadline": "2027-01-01",
 "posted": "",
 "project": "",
-"req": "Information Management Systems and Technology",
-"url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+"req": "Management and Administration / Administration",
+"url": "https://careers.un.org/jobSearchDescription/289201?language=en",
 "source": "un_careers"
 },
 {
@@ -4545,6 +4530,21 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
 "url": "https://careers.un.org/jobSearchDescription/289587?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290680",
+"kind": "A",
+"org": "United Nations Office at Vienna",
+"title": "International Consultant (Urban Heat Course Content Development)",
+"country": "Beijing",
+"scope": "intl",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Information Management Systems and Technology",
+"url": "https://careers.un.org/jobSearchDescription/290680?language=en",
 "source": "un_careers"
 },
 {
@@ -5733,21 +5733,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290842",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Humanitarian Affairs Officer/ Coordination",
-"country": "Gaza",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290842?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN289242",
 "kind": "V",
 "org": "Office for the Coordination of Humanitarian Affairs",
@@ -5760,6 +5745,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/289242?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290842",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Humanitarian Affairs Officer/ Coordination",
+"country": "Gaza",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290842?language=en",
 "source": "un_careers"
 },
 {
@@ -6243,21 +6243,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN288950",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Chief of Policy Branch",
-"country": "New York",
-"scope": "intl",
-"level": "D-1",
-"deadline": "2027-01-14",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/288950?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290579",
 "kind": "A",
 "org": "United Nations Environment Programme",
@@ -6273,18 +6258,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN290791",
+"id": "UN288950",
 "kind": "V",
-"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-"title": "PROPERTY CONTROL AND INVENTORY ASSISTANT",
-"country": "Beni",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Chief of Policy Branch",
+"country": "New York",
 "scope": "intl",
-"level": "FS-5",
-"deadline": "2027-01-01",
+"level": "D-1",
+"deadline": "2027-01-14",
 "posted": "",
 "project": "",
-"req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
-"url": "https://careers.un.org/jobSearchDescription/290791?language=en",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/288950?language=en",
 "source": "un_careers"
 },
 {
@@ -6300,6 +6285,21 @@
 "project": "",
 "req": "Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/290532?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290791",
+"kind": "V",
+"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+"title": "PROPERTY CONTROL AND INVENTORY ASSISTANT",
+"country": "Beni",
+"scope": "intl",
+"level": "FS-5",
+"deadline": "2027-01-01",
+"posted": "",
+"project": "",
+"req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
+"url": "https://careers.un.org/jobSearchDescription/290791?language=en",
 "source": "un_careers"
 },
 {
@@ -6333,21 +6333,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN288152",
-"kind": "V",
-"org": "Economic and Social Commission for Western Asia",
-"title": "ECONOMIC AFFAIRS OFFICER (Modelling)",
-"country": "Beirut",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Economic, Social and Development / Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/288152?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN287792",
 "kind": "V",
 "org": "United Nations Joint Staff Pension Fund - Pension Administration",
@@ -6360,6 +6345,21 @@
 "project": "",
 "req": "Management and Administration / Administration",
 "url": "https://careers.un.org/jobSearchDescription/287792?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN288152",
+"kind": "V",
+"org": "Economic and Social Commission for Western Asia",
+"title": "ECONOMIC AFFAIRS OFFICER (Modelling)",
+"country": "Beirut",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2026-12-26",
+"posted": "",
+"project": "",
+"req": "Economic, Social and Development / Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/288152?language=en",
 "source": "un_careers"
 },
 {
@@ -6618,21 +6618,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290793",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Project Associate / Researcher",
-"country": "Geneva",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290793?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN289456",
 "kind": "V",
 "org": "Resident Coordinator System",
@@ -6645,6 +6630,21 @@
 "project": "",
 "req": "Economic, Social and Development / Sustainable Development",
 "url": "https://careers.un.org/jobSearchDescription/289456?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290793",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Project Associate / Researcher",
+"country": "Geneva",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Environmental Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290793?language=en",
 "source": "un_careers"
 },
 {
@@ -8100,21 +8100,6 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Home-Based-Roster-Consultant-for-Senior-ICTDigital-Policy%2C-Regulatory%2C-Economic-and-Market-for-Africa/993610255/",
-"source": "itu"
-},
-{
-"id": "itu-1379574355",
-"kind": "V",
-"org": "ITU",
-"title": "Digital and Web Applications Developer",
-"country": "Geneva, Switzerland",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-03",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Geneva-Digital-and-Web-Applications-Developer/1379574355/",
 "source": "itu"
 },
 {
