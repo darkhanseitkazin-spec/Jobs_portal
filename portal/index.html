@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Подбор вакансий и ассайнментов</title>
-<meta name="claude:search" content="Jobs Assignment: institutional landing page with live counts of open postings, then a search view. Портал подбора консультантских заданий и вакансий в международных организациях. Человек загружает резюме или пишет о себе, проверяет профиль и получает список объявлений с процентом схожести, объяснением и советом, подаваться или нет. Светлая спокойная страница с карточками объявлений, тремя шагами и переключателем режимов. Job matching, consultancy assignments, World Bank procurement notices.">
+<title>Jobs Assignment</title>
+<meta name="claude:search" content="Jobs Assignment: institutional landing page with live counts of open postings, then a search view. A portal that matches a person to consultancy assignments and staff vacancies in international organizations. The visitor uploads a CV or describes their experience and gets a ranked list of postings with a match percentage, a short explanation and advice on whether to apply. Job matching, consultancy assignments, World Bank procurement notices, UN careers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
@@ -97,9 +97,9 @@ button,input,textarea{font:inherit;color:inherit}
 </style>
 <header class="top">
   <ol class="steps" id="steps">
-    <li id="st1" class="now"><b>1</b><span>Резюме или пара абзацев о себе</span></li>
-    <li id="st2"><b>2</b><span>Портал сам сравнит тебя с базой</span></li>
-    <li id="st3"><b>3</b><span>Смотри подборку с процентом</span></li>
+    <li id="st1" class="now"><b>1</b><span>Your CV or a few paragraphs about yourself</span></li>
+    <li id="st2"><b>2</b><span>The portal compares you with every open posting</span></li>
+    <li id="st3"><b>3</b><span>Review your matches, ranked by percentage</span></li>
   </ol>
 </header>
 
@@ -109,7 +109,11 @@ button,input,textarea{font:inherit;color:inherit}
 .drop .note{display:block;margin-top:4px}
 .drop.over{border-color:var(--accent);background:var(--accent-soft)}
 .drop input{display:none}
-.or{margin:12px 0 8px;font-size:14px}
+.or{display:flex;align-items:center;gap:14px;margin:20px 0 0;font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.opt{display:flex;align-items:center;gap:10px;margin:18px 0 8px;font-weight:600;color:var(--navy)}
+.opt b{display:inline-grid;place-items:center;width:24px;height:24px;background:var(--navy);color:#fff;font-size:13px;border-radius:3px}
+.about .drop{margin-top:0}
 textarea,input[type=text],input[type=number]{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 textarea{min-height:120px;resize:vertical}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
@@ -117,16 +121,18 @@ textarea{min-height:120px;resize:vertical}
 .err{color:var(--bad);font-size:14px;margin:8px 0 0;min-height:1em}
 </style>
 <section class="panel about" id="aboutSec">
-  <h2>1. Расскажи о себе</h2>
-  <p class="note muted">Подойдёт резюме в PDF или Word, выгрузка профиля LinkedIn в PDF или просто текст своими словами: чем занимался, сколько лет, в каких странах, какие языки.</p>
+  <h2>Tell us about yourself</h2>
+  <p class="note muted">Use either option. A CV in PDF or Word, a LinkedIn profile saved as PDF, or plain text in your own words: what you did, for how many years, in which countries, which languages.</p>
+  <p class="opt"><b>A</b>Upload your CV</p>
   <label class="drop" id="drop" for="fileIn">
     <input type="file" id="fileIn" accept=".pdf,.docx,.txt,.md">
-    <strong>Перетащи файл сюда</strong> или нажми, чтобы выбрать<br><span class="muted note" id="fileName">PDF, DOCX или TXT</span>
+    <strong>Drop a file here</strong> or click to choose<br><span class="muted note" id="fileName">PDF, DOCX or TXT</span>
   </label>
-  <p class="or muted">или напиши текстом</p>
-  <textarea id="cvText" placeholder="Например: 11 лет управлял грантовыми программами для стартапов и науки в Казахстане на проектах Всемирного банка. Свободно говорю на русском, казахском и английском..."></textarea>
+  <p class="or">or</p>
+  <p class="opt"><b>B</b>Describe your experience in text</p>
+  <textarea id="cvText" placeholder="For example: I managed grant programmes for startups and research in Kazakhstan on World Bank projects for 11 years. Fluent in Russian, Kazakh and English..."></textarea>
   <div class="row">
-    <button class="btn" id="parseBtn">Найти подходящие объявления</button>
+    <button class="btn" id="parseBtn">Find matching opportunities</button>
     <span class="note muted" id="parseStatus"></span>
   </div>
   <p class="err" id="parseErr" aria-live="polite"></p>
@@ -147,29 +153,29 @@ textarea{min-height:120px;resize:vertical}
 @media (max-width:560px){.grid{grid-template-columns:1fr}}
 </style>
 <section class="panel profile" id="profileSec" hidden>
-  <h2>Твой профиль</h2>
-  <p class="note muted">Так портал тебя понял. Поправь, если что-то не так: от этого зависит подборка.</p>
+  <h2>Your profile</h2>
+  <p class="note muted">This is how the portal understood you. Correct anything that is wrong: the matching depends on it.</p>
   <div class="grid">
-    <label class="wide">Коротко о тебе<textarea id="pSummary" style="min-height:84px"></textarea></label>
-    <label class="wide">Темы и навыки <small>через запятую</small><input type="text" id="pThemes"></label>
-    <label>Языки <small>через запятую</small><input type="text" id="pLangs"></label>
-    <label>Лет опыта<input type="number" id="pYears" min="0" max="60"></label>
-    <label>Гражданство<input type="text" id="pCitizen"></label>
-    <label>Национальные позиции показывать в странах <small>через запятую</small><input type="text" id="pNational"></label>
-    <label class="wide check"><input type="checkbox" id="pOnsite"> Готов к работе на месте на полный срок, не только удалённо</label>
+    <label class="wide">Summary<textarea id="pSummary" style="min-height:84px"></textarea></label>
+    <label class="wide">Topics and skills <small>comma separated</small><input type="text" id="pThemes"></label>
+    <label>Languages <small>comma separated</small><input type="text" id="pLangs"></label>
+    <label>Years of experience<input type="number" id="pYears" min="0" max="60"></label>
+    <label>Citizenship<input type="text" id="pCitizen"></label>
+    <label>Show national positions in these countries <small>comma separated</small><input type="text" id="pNational"></label>
+    <label class="wide check"><input type="checkbox" id="pOnsite"> Ready to work on site for the full term, not only remotely</label>
   </div>
   <div class="modeBox">
-    <h3>Режим подбора</h3>
-    <p class="note muted">Один профиль, разные акценты. Например, отдельно «инновации и гранты» и отдельно «адаптация и safeguards».</p>
+    <h3>Matching mode</h3>
+    <p class="note muted">One profile, different focus. For example, "innovation and grants" and, separately, "adaptation and safeguards".</p>
     <div class="modes" id="modes"></div>
     <div class="grid" id="modeEdit">
-      <label>Название режима<input type="text" id="mName"></label>
-      <label>На чём сделать акцент<input type="text" id="mFocus" placeholder="например: гранты, стартапы, акселераторы"></label>
+      <label>Mode name<input type="text" id="mName"></label>
+      <label>What to focus on<input type="text" id="mFocus" placeholder="e.g. grants, startups, accelerators"></label>
     </div>
   </div>
   <div class="row">
-    <button class="btn" id="matchBtn">Пересчитать подборку</button>
-    <button class="btn ghost" id="redoBtn">Изменить текст о себе</button>
+    <button class="btn" id="matchBtn">Recalculate matches</button>
+    <button class="btn ghost" id="redoBtn">Edit my text</button>
     <span class="note muted" id="matchStatus"></span>
   </div>
   <p class="err" id="matchErr" aria-live="polite"></p>
@@ -224,25 +230,25 @@ details.out summary{cursor:pointer;font-weight:600}
 <section class="panel feed" id="feedSec">
   <div class="feedHead">
     <div>
-      <h2 id="feedTitle">Открытые объявления</h2>
-      <p class="note muted" id="feedSub">Загружаю объявления…</p>
+      <h2 id="feedTitle">Open postings</h2>
+      <p class="note muted" id="feedSub">Loading postings…</p>
       <p class="note" id="feedBusy" aria-live="polite" style="color:var(--accent);font-weight:600"></p>
     </div>
     <div class="modes" id="feedModes"></div>
   </div>
   <div class="who" id="who" hidden></div>
   <div class="tabs" role="tablist">
-    <button class="tab on" id="tabA" role="tab">Ассайнменты <span id="cntA"></span></button>
-    <button class="tab" id="tabV" role="tab">Вакансии <span id="cntV"></span></button>
+    <button class="tab on" id="tabA" role="tab">Assignments <span id="cntA"></span></button>
+    <button class="tab" id="tabV" role="tab">Vacancies <span id="cntV"></span></button>
   </div>
-  <p class="hint muted">Нажми на строку, чтобы увидеть объяснение и ссылку на оригинал.</p>
+  <p class="hint muted">Click a row to see the explanation and the link to the original posting.</p>
   <div class="cards" id="cards"></div>
   <details class="out" id="outBox" hidden>
-    <summary id="outSum">Не подходит по жёстким условиям</summary>
+    <summary id="outSum">Not eligible on hard conditions</summary>
     <div class="cards" id="outCards"></div>
   </details>
   <details class="out" id="restBox" hidden>
-    <summary id="restSum">Остальные объявления</summary>
+    <summary id="restSum">Other postings</summary>
     <div class="cards" id="restCards"></div>
   </details>
 </section>
@@ -256,8 +262,8 @@ details.out summary{cursor:pointer;font-weight:600}
 .org a{color:var(--accent);font-weight:600;font-size:14.5px;margin-top:auto}
 </style>
 <section class="panel more" id="moreSec" hidden>
-  <h2>Куда ещё посмотреть</h2>
-  <p class="note muted">Эти организации портал пока не читает сам. По твоему профилю туда стоит заглянуть вручную.</p>
+  <h2>Where else to look</h2>
+  <p class="note muted">The portal does not read these organizations yet. Given your profile, they are worth checking by hand.</p>
   <div class="orgs" id="orgs"></div>
 </section>
 
@@ -270,18 +276,18 @@ details.out summary{cursor:pointer;font-weight:600}
 .dot.live{background:var(--good)}
 </style>
 <section class="panel how">
-  <h2>Как это работает</h2>
+  <h2>How it works</h2>
   <ul>
-    <li>Портал собирает открытые объявления с официальных сайтов: консультантские задания и штатные вакансии. Тендеры для фирм не показывает.</li>
-    <li>Сначала отсекает то, куда тебе нельзя: чужие национальные позиции, обязательные языки, которых у тебя нет.</li>
-    <li>Остальное сравнивает с профилем и ставит процент. Это оценка соответствия требованиям, а не вероятность победы.</li>
-    <li>Сначала из всей базы отбираются объявления, близкие к профилю, и только они оцениваются подробно. Остальные лежат внизу списка без процента.</li>
-    <li>Оценка строится по названию, организации, месту и выдержке из требований, где она есть. Перед подачей читай полный текст в оригинале, срок подачи тоже сверяй там.</li>
+    <li>The portal collects open postings from official websites: consultancy assignments and staff vacancies. Tenders for firms are not shown.</li>
+    <li>First it removes what you cannot apply for: national positions of other countries, mandatory languages you do not have.</li>
+    <li>The rest is compared with your profile and given a percentage. It is fit to the requirements, not the probability of winning.</li>
+    <li>Postings close to your profile are picked from the whole database first, and only those are scored in detail. The rest stay at the bottom of the list without a percentage.</li>
+    <li>The score is based on the title, organization, location and an excerpt of requirements where one is available. Read the full original text before applying, and check the deadline there too.</li>
   </ul>
   <div class="src" id="srcList">
-    <div><span><i class="dot live"></i>Всемирный банк, UN Careers (Секретариат ООН, ЮНЕП, ООН-Хабитат, ЮНКТАД, УКГВ, УВКПЧ, региональные комиссии), ЮНЕСКО, МСЭ, ЮНИДО, ЕБРР, Enabel</span><span class="muted" id="srcAll">подключены</span></div>
-    <div><span><i class="dot"></i>МОТ, Межамериканский банк, Исламский банк, Африканский союз, МККК, ЮНИСЕФ, УВКБ, ВПП, ВОЗ</span><span class="muted">в работе</span></div>
-    <div><span class="muted">База обновляется автоматически раз в сутки. Сайты, которые запрещают автоматическое чтение, портал не собирает.</span><span></span></div>
+    <div><span><i class="dot live"></i>World Bank, UN Careers (UN Secretariat, UNEP, UN-Habitat, UNCTAD, OCHA, OHCHR, regional commissions), UNESCO, ITU, UNIDO, EBRD, ICRC, IsDB, Enabel</span><span class="muted" id="srcAll">connected</span></div>
+    <div><span><i class="dot"></i>ADB, GIZ, ILO, IDB, African Union, UNICEF, UNHCR, WFP, WHO, FAO, UNOPS</span><span class="muted">not connected yet</span></div>
+    <div><span class="muted">The database is refreshed automatically once a day. Websites that forbid automated reading are not collected.</span><span></span></div>
   </div>
 </section>
 
@@ -297,25 +303,26 @@ const split = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean)
 const WB_URL = 'https://projects.worldbank.org/en/projects-operations/procurement-detail/';
 
 const DIRECTORY = [
-  {name:'ЮНИДО', about:'Промышленность, инновации, малый бизнес. Консультанты на проектах по всему миру.', url:'https://careers.unido.org/go/Consultancy-Opportunities/8954355'},
-  {name:'ПРООН, закупки', about:'Индивидуальные контракты страновых офисов: управление, климат, экономика, оценка проектов.', url:'https://procurement-notices.undp.org'},
-  {name:'UN Careers', about:'Секретариат ООН, ЮНЕП, ООН-Хабитат, ЮНКТАД, региональные комиссии. Есть раздел консультантов.', url:'https://careers.un.org'},
-  {name:'ЮНИСЕФ', about:'Дети, образование, здоровье, соцзащита. Много консультаций, часть удалённых.', url:'https://jobs.unicef.org/jobs/'},
-  {name:'ЕБРР', about:'Финансы, инфраструктура, зелёная экономика. Центральная Азия, Кавказ, Восточная Европа. Русский язык помогает.', url:'https://jobs.ebrd.com'},
-  {name:'Африканский банк развития', about:'Проекты в Африке. В списке консультаций отмечено, для индивидуалов или для фирм. Английский и французский.', url:'https://www.afdb.org/en/about-us/careers/current-vacancies/consultants'},
-  {name:'Исламский банк развития', about:'Страны-члены ИБР, включая Центральную Азию. Финансы, инфраструктура, социальный сектор. Арабский и французский в плюс.', url:'https://careers.isdb.org'},
-  {name:'УВКБ ООН', about:'Беженцы и гуманитарная работа. Международные и национальные консультанты.', url:'https://unhcr.wd3.myworkdayjobs.com/External'},
-  {name:'ВОЗ', about:'Здравоохранение, эпидемиология, лекарства. Много консультантских позиций.', url:'https://careers.who.int'},
-  {name:'МОМ', about:'Миграция. Часть объявлений на сайтах страновых офисов.', url:'https://www.iom.int/careers'},
-  {name:'Межамериканский банк развития', about:'Латинская Америка и Карибы. Испанский и португальский. Проверь требования к гражданству.', url:'https://jobs.iadb.org'},
-  {name:'Азиатский банк развития', about:'Азия и Тихий океан. Консультанты регистрируются в системе банка.', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'}
+  {name:'UNIDO', about:'Industry, innovation, small business. Consultants on projects worldwide.', url:'https://careers.unido.org/go/Consultancy-Opportunities/8954355'},
+  {name:'UNDP procurement notices', about:'Individual contracts of country offices: governance, climate, economy, project evaluation.', url:'https://procurement-notices.undp.org'},
+  {name:'UN Careers', about:'UN Secretariat, UNEP, UN-Habitat, UNCTAD, regional commissions. Has a consultants section.', url:'https://careers.un.org'},
+  {name:'UNICEF', about:'Children, education, health, social protection. Many consultancies, some remote.', url:'https://jobs.unicef.org/jobs/'},
+  {name:'EBRD', about:'Finance, infrastructure, green economy. Central Asia, Caucasus, Eastern Europe. Russian is an asset.', url:'https://jobs.ebrd.com'},
+  {name:'African Development Bank', about:'Projects in Africa. The consultancy list states whether a notice is for individuals or firms. English and French.', url:'https://www.afdb.org/en/about-us/careers/current-vacancies/consultants'},
+  {name:'Islamic Development Bank', about:'IsDB member countries, including Central Asia. Finance, infrastructure, social sector. Arabic and French are an asset.', url:'https://careers.isdb.org'},
+  {name:'UNHCR', about:'Refugees and humanitarian work. International and national consultants.', url:'https://unhcr.wd3.myworkdayjobs.com/External'},
+  {name:'WHO', about:'Health, epidemiology, medicines. Many consultant positions.', url:'https://careers.who.int'},
+  {name:'IOM', about:'Migration. Some postings are on country office websites.', url:'https://www.iom.int/careers'},
+  {name:'Inter-American Development Bank', about:'Latin America and the Caribbean. Spanish and Portuguese. Check citizenship requirements.', url:'https://jobs.iadb.org'},
+  {name:'Asian Development Bank', about:'Asia and the Pacific. Consultants register in the bank system.', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'}
 ];
 
-const S = { showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Основной', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
+const S = { showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Main', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
 let db = null, uid = null, sample = null;
 
 const daysLeft = d => { if (!d) return null; const ms = new Date(d + 'T23:59:59') - new Date(); return Math.ceil(ms / 864e5); };
 const mode = () => S.modes.find(m => m.id === S.active) || S.modes[0];
+const fixNames = () => S.modes.forEach(m => { if (m.name === '\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0439') m.name = 'Main'; });
 const openListings = () => S.listings.filter(l => { const n = daysLeft(l.deadline); return n == null || n >= 1; });
 
 function setSteps() {
@@ -330,14 +337,14 @@ function renderModes() {
     box.replaceChildren();
     if (box.id === 'feedModes' && (!S.profile || S.modes.length < 2)) continue;
     S.modes.forEach(m => {
-      const b = el('button', 'chip' + (m.id === S.active ? ' on' : ''), m.name || 'Без названия');
+      const b = el('button', 'chip' + (m.id === S.active ? ' on' : ''), m.name || 'Untitled');
       b.type = 'button';
       b.onclick = () => { readProfileForm(); S.active = m.id; fillModeForm(); renderAll(); save(); };
       box.append(b);
     });
     if (box.id === 'modes') {
-      const add = el('button', 'chip', '+ ещё режим'); add.type = 'button';
-      add.onclick = () => { readProfileForm(); const id = 'm' + Date.now(); S.modes.push({id, name:'Новый режим', focus:''}); S.active = id; fillModeForm(); renderAll(); $('mName').focus(); $('mName').select(); };
+      const add = el('button', 'chip', '+ add mode'); add.type = 'button';
+      add.onclick = () => { readProfileForm(); const id = 'm' + Date.now(); S.modes.push({id, name:'New mode', focus:''}); S.active = id; fillModeForm(); renderAll(); $('mName').focus(); $('mName').select(); };
       box.append(add);
     }
   }
@@ -358,36 +365,36 @@ function fillModeForm() { const m = mode(); $('mName').value = m.name; $('mFocus
 function readProfileForm() {
   if (!S.profile) return;
   Object.assign(S.profile, { summary: $('pSummary').value.trim(), themes: split($('pThemes').value), languages: split($('pLangs').value), years: Number($('pYears').value) || 0, citizenship: $('pCitizen').value.trim(), nationalCountries: split($('pNational').value), onsite: $('pOnsite').checked });
-  const m = mode(); m.name = $('mName').value.trim() || 'Без названия'; m.focus = $('mFocus').value.trim();
+  const m = mode(); m.name = $('mName').value.trim() || 'Untitled'; m.focus = $('mFocus').value.trim();
 }
 
-const VERDICT = { apply:['Подавайся','v-apply','var(--good)'], consider:['Стоит попробовать','v-consider','var(--accent)'], stretch:['С натяжкой','v-stretch','var(--warn)'], skip:['Не трать время','v-skip','var(--muted)'] };
+const VERDICT = { apply:['Apply','v-apply','var(--good)'], consider:['Worth a try','v-consider','var(--accent)'], stretch:['A stretch','v-stretch','var(--warn)'], skip:['Skip','v-skip','var(--muted)'] };
 
 function card(l, r) {
   const d = el('details', 'row'), s = el('summary');
   const v = r && !r.blocker ? (VERDICT[r.advice] || VERDICT.skip) : null;
-  const pct = el('span', 'pct', r ? (r.blocker ? 'нет' : r.score + '%') : '·');
+  const pct = el('span', 'pct', r ? (r.blocker ? 'n/a' : r.score + '%') : '·');
   if (v) pct.style.color = v[2]; else pct.style.color = r ? 'var(--bad)' : 'var(--muted)';
   const main = el('span', 'rt');
   main.append(el('b', '', l.title), el('span', 'ro', [l.org, l.country].filter(Boolean).join(' · ')));
   const n = daysLeft(l.deadline);
-  const dl = el('span', 'rd' + (n != null && n <= 3 ? ' soon' : ''), n == null ? 'срок в оригинале' : 'до ' + new Date(l.deadline).toLocaleDateString('ru-RU', {day:'numeric', month:'short'}));
-  const vd = r ? el('span', 'verdict ' + (r.blocker ? 'v-block' : v[1]), r.blocker ? 'Не подходит' : v[0]) : el('span', '');
+  const dl = el('span', 'rd' + (n != null && n <= 3 ? ' soon' : ''), n == null ? 'deadline in original' : 'by ' + new Date(l.deadline).toLocaleDateString('en-GB', {day:'numeric', month:'short'}));
+  const vd = r ? el('span', 'verdict ' + (r.blocker ? 'v-block' : v[1]), r.blocker ? 'Not eligible' : v[0]) : el('span', '');
   s.append(pct, main, dl, vd);
   const body = el('div', 'rb');
   const meta = el('div', 'meta');
   if (l.level && l.level !== 'CON') meta.append(el('span', 'tag', l.level));
-  meta.append(el('span', 'tag', l.scope === 'intl' ? 'международная' : l.scope === 'national' ? 'национальная' : 'тип не указан'));
-  if (l.project) meta.append(el('span', '', 'Проект: ' + l.project));
+  meta.append(el('span', 'tag', l.scope === 'intl' ? 'international' : l.scope === 'national' ? 'national' : 'type not stated'));
+  if (l.project) meta.append(el('span', '', 'Project: ' + l.project));
   body.append(meta);
-  if (r && r.blocker) { const p = el('p', 'why'); p.append(el('b', '', 'Почему нет: '), document.createTextNode(r.blocker)); body.append(p); }
+  if (r && r.blocker) { const p = el('p', 'why'); p.append(el('b', '', 'Why not: '), document.createTextNode(r.blocker)); body.append(p); }
   else if (r) {
-    const p1 = el('p', 'why'); p1.append(el('b', '', 'Совпало: '), document.createTextNode(r.match || '')); body.append(p1);
-    const p2 = el('p', 'why'); p2.append(el('b', '', 'Не хватает: '), document.createTextNode(r.gap || '')); body.append(p2);
+    const p1 = el('p', 'why'); p1.append(el('b', '', 'Matched: '), document.createTextNode(r.match || '')); body.append(p1);
+    const p2 = el('p', 'why'); p2.append(el('b', '', 'Gap: '), document.createTextNode(r.gap || '')); body.append(p2);
   } else if (l.req) body.append(el('p', 'why muted', l.req.slice(0, 400)));
   const foot = el('div', 'foot');
-  foot.append(el('span', n != null && n <= 3 ? 'soon' : 'muted', n == null ? 'Срок подачи смотри в оригинале' : (n <= 3 ? 'Срок на исходе: осталось ' : 'Осталось ') + n + ' дн.'));
-  const a = el('a', '', 'Открыть оригинал'); a.href = (typeof l.url === 'string' && l.url.startsWith('https://')) ? l.url : WB_URL + encodeURIComponent(l.id); a.target = '_blank'; a.rel = 'noopener'; foot.append(a);
+  foot.append(el('span', n != null && n <= 3 ? 'soon' : 'muted', n == null ? 'Check the deadline in the original posting' : (n <= 3 ? 'Closing soon: ' : '') + n + (n === 1 ? ' day left' : ' days left')));
+  const a = el('a', '', 'Open original posting'); a.href = (typeof l.url === 'string' && l.url.startsWith('https://')) ? l.url : WB_URL + encodeURIComponent(l.id); a.target = '_blank'; a.rel = 'noopener'; foot.append(a);
   body.append(foot);
   d.append(s, body);
   return d;
@@ -400,37 +407,37 @@ function renderFeed() {
   const nA = all.filter(l => (l.kind || 'A') === 'A').length, nV = all.length - nA;
   $('cntA').textContent = nA ? '(' + nA + ')' : ''; $('cntV').textContent = nV ? '(' + nV + ')' : '';
   if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.source || l.org)).size; $('tWhen').textContent = all.length ? 'Updated ' + (S.updated || 'today') : 'Postings did not load'; }
-  $('srcAll').textContent = all.length ? all.length + ' открытых, данные от ' + (S.updated || 'сегодня') : 'подключены';
+  $('srcAll').textContent = all.length ? all.length + ' open, data as of ' + (S.updated || 'today') : 'connected';
   const cards = $('cards'); cards.replaceChildren(); $('outBox').hidden = true; $('restBox').hidden = true;
-  if (!S.loaded) { $('feedSub').textContent = 'Загружаю объявления…'; return; }
-  if (!list.length) { $('feedSub').textContent = ''; cards.append(el('div', 'empty muted', all.length ? 'В этой вкладке пока пусто.' : 'Объявления не загрузились. Обнови страницу чуть позже.')); return; }
+  if (!S.loaded) { $('feedSub').textContent = 'Loading postings…'; return; }
+  if (!list.length) { $('feedSub').textContent = ''; cards.append(el('div', 'empty muted', all.length ? 'Nothing in this tab yet.' : 'Postings did not load. Reload the page a little later.')); return; }
   const byDate = (a, b) => (daysLeft(a.deadline) ?? 999) - (daysLeft(b.deadline) ?? 999);
   const scoredHere = res ? list.filter(l => res[l.id]) : [];
   if (!scoredHere.length) {
-    $('feedTitle').textContent = 'Открытые объявления';
-    $('feedSub').textContent = S.busy ? 'Идёт подбор, проценты появятся через минуту…' : S.profile ? 'Открой профиль и нажми «Пересчитать подборку», чтобы увидеть процент схожести.' : 'Пока без оценки. Расскажи о себе выше, и у объявлений появится процент схожести.';
+    $('feedTitle').textContent = 'Open postings';
+    $('feedSub').textContent = S.busy ? 'Matching in progress, percentages will appear in about a minute…' : S.profile ? 'Open your profile and press "Recalculate matches" to see match percentages.' : 'Not scored yet. Add your CV above and each posting will get a match percentage.';
     [...list].sort(byDate).slice(0, 60).forEach(l => cards.append(card(l, null)));
-    if (list.length > 60) cards.append(el('div', 'empty muted', 'Показаны 60 ближайших по сроку из ' + list.length + '. После подбора наверху будут самые подходящие.'));
+    if (list.length > 60) cards.append(el('div', 'empty muted', 'Showing the 60 closest deadlines out of ' + list.length + '. After matching, the best fits move to the top.'));
     return;
   }
   const ok = [], out = [], rest = [];
   list.forEach(l => { const r = res[l.id]; if (!r) rest.push(l); else (r.blocker ? out : ok).push([l, r]); });
   ok.sort((a, b) => b[1].score - a[1].score);
-  $('feedTitle').textContent = 'Твоя подборка';
+  $('feedTitle').textContent = 'Your matches';
   const strong = ok.filter(x => x[1].score >= 60).length;
-  $('feedSub').textContent = 'Режим «' + mode().name + '». Просмотрено ' + list.length + ', подробно оценено ' + (ok.length + out.length) + ', сильных совпадений ' + strong + '.';
-  if (!ok.length) cards.append(el('div', 'empty muted', 'Среди открытых объявлений подходящих не нашлось. Посмотри раздел «Куда ещё посмотреть».'));
+  $('feedSub').textContent = (S.modes.length > 1 ? 'Mode "' + mode().name + '". ' : '') + 'Screened ' + list.length + ', scored in detail ' + (ok.length + out.length) + ', strong matches ' + strong + '.';
+  if (!ok.length) cards.append(el('div', 'empty muted', 'No suitable postings among the open ones. See "Where else to look" below.'));
   ok.forEach(([l, r]) => cards.append(card(l, r)));
-  if (out.length) { $('outBox').hidden = false; $('outSum').textContent = 'Не подходит по жёстким условиям (' + out.length + ')'; const oc = $('outCards'); oc.replaceChildren(); out.forEach(([l, r]) => oc.append(card(l, r))); }
-  if (rest.length) { $('restBox').hidden = false; $('restSum').textContent = 'Остальные объявления, далёкие от профиля (' + rest.length + ')'; const rc = $('restCards'); rc.replaceChildren(); rest.sort(byDate).slice(0, 80).forEach(l => rc.append(card(l, null))); }
+  if (out.length) { $('outBox').hidden = false; $('outSum').textContent = 'Not eligible on hard conditions (' + out.length + ')'; const oc = $('outCards'); oc.replaceChildren(); out.forEach(([l, r]) => oc.append(card(l, r))); }
+  if (rest.length) { $('restBox').hidden = false; $('restSum').textContent = 'Other postings, far from your profile (' + rest.length + ')'; const rc = $('restCards'); rc.replaceChildren(); rest.sort(byDate).slice(0, 80).forEach(l => rc.append(card(l, null))); }
 }
 
 function renderWho() {
   const box = $('who'); box.replaceChildren(); if (!S.profile) { box.hidden = true; return; }
   box.hidden = false;
-  const p = S.profile, bits = [p.years ? p.years + ' лет опыта' : '', (p.languages || []).join(', '), p.citizenship ? 'гражданство: ' + p.citizenship : ''].filter(Boolean).join(' · ');
-  box.append(el('span', '', 'Подбор для профиля: ' + (p.themes || []).slice(0, 4).join(', ') + (bits ? ' · ' + bits : '')));
-  const b = el('button', 'linkbtn', S.showProfile ? 'Скрыть профиль' : 'Проверить и поправить профиль'); b.type = 'button';
+  const p = S.profile, bits = [p.years ? p.years + ' years of experience' : '', (p.languages || []).join(', '), p.citizenship ? 'citizenship: ' + p.citizenship : ''].filter(Boolean).join(' · ');
+  box.append(el('span', '', 'Matching for: ' + (p.themes || []).slice(0, 4).join(', ') + (bits ? ' · ' + bits : '')));
+  const b = el('button', 'linkbtn', S.showProfile ? 'Hide profile' : 'Review and edit profile'); b.type = 'button';
   b.onclick = () => { S.showProfile = !S.showProfile; renderAll(); if (S.showProfile) $('profileSec').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   box.append(b);
 }
@@ -438,10 +445,10 @@ function renderMore() {
   const sec = $('moreSec'), sug = S.suggest;
   if (!sug || !sug.length) { sec.hidden = true; return; }
   sec.hidden = false; const box = $('orgs'); box.replaceChildren();
-  sug.forEach(s => { const o = DIRECTORY.find(d => d.name === s.name); if (!o) return; const c = el('div', 'org'); c.append(el('h3', '', o.name), el('p', '', s.reason || o.about)); const a = el('a', '', 'Страница вакансий'); a.href = o.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); box.append(c); });
+  sug.forEach(s => { const o = DIRECTORY.find(d => d.name === s.name); if (!o) return; const c = el('div', 'org'); c.append(el('h3', '', o.name), el('p', '', s.reason || o.about)); const a = el('a', '', 'Careers page'); a.href = o.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); box.append(c); });
 }
 
-function renderAll() { $('profileSec').hidden = !(S.profile && S.showProfile); renderWho(); setSteps(); renderModes(); renderFeed(); renderMore(); }
+function renderAll() { fixNames(); $('profileSec').hidden = !(S.profile && S.showProfile); renderWho(); setSteps(); renderModes(); renderFeed(); renderMore(); }
 
 let saveT = null;
 function save() { if (!db || !uid || !S.profile) return; clearTimeout(saveT); saveT = setTimeout(() => { db.doc('data/users/' + uid + '/profile').set({ profile: S.profile, modes: S.modes, active: S.active, results: S.results, suggest: S.suggest || [] }).catch(() => {}); }, 600); }
@@ -460,17 +467,17 @@ async function readFile(file) {
   throw new Error('type');
 }
 async function onFile(file) {
-  if (!file) return; $('parseErr').textContent = ''; $('fileName').textContent = 'Читаю ' + file.name + '…';
-  try { const t = (await readFile(file)).replace(/\s+\n/g, '\n').trim(); if (t.length < 80) throw new Error('empty'); $('cvText').value = t.slice(0, 20000); $('fileName').textContent = file.name + ', текст прочитан. Нажми «Найти подходящие объявления».'; }
-  catch (e) { $('fileName').textContent = 'PDF, DOCX или TXT'; $('parseErr').textContent = e.message === 'type' ? 'Этот формат не читаю. Загрузи PDF, DOCX или TXT, либо вставь текст.' : 'Не смог прочитать файл (возможно, это скан). Вставь текст резюме в поле ниже.'; }
+  if (!file) return; $('parseErr').textContent = ''; $('fileName').textContent = 'Reading ' + file.name + '…';
+  try { const t = (await readFile(file)).replace(/\s+\n/g, '\n').trim(); if (t.length < 80) throw new Error('empty'); $('cvText').value = t.slice(0, 20000); $('fileName').textContent = file.name + ' read. Now press "Find matching opportunities".'; }
+  catch (e) { $('fileName').textContent = 'PDF, DOCX or TXT'; $('parseErr').textContent = e.message === 'type' ? 'This format is not supported. Upload a PDF, DOCX or TXT file, or paste the text.' : 'Could not read the file (it may be a scan). Paste the CV text into the box below.'; }
 }
 
 const cap = name => (window.claude && typeof window.claude.use === 'function') ? window.claude.use(name) : Promise.resolve(null);
 const within = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]);
-const why = e => e && e.message === 'nosample' ? 'Страница больше минуты ждала доступа к Claude и не получила его. Проверь, что ты вошёл в Claude под тем же аккаунтом, где создан портал, и нажми ещё раз. Если не поможет, открой портал в приложении Claude.' : 'Не получилось' + (e && (e.code || e.message) ? ' (' + String(e.code || e.message).slice(0, 120) + ')' : '') + '. Попробуй ещё раз через минуту.';
+const why = e => e && e.message === 'nosample' ? 'The page waited over a minute for access to Claude and did not get it. Check that you are signed in to Claude in this browser and press the button again. If that does not help, open the portal in the Claude app.' : 'Something went wrong' + (e && (e.code || e.message) ? ' (' + String(e.code || e.message).slice(0, 120) + ')' : '') + '. Please try again in a minute.';
 function pickJson(text) {
   const t = String(text || ''); const a = t.search(/[\[{]/); const b = Math.max(t.lastIndexOf(']'), t.lastIndexOf('}'));
-  if (a < 0 || b <= a) throw new Error('Claude ответил не в том формате');
+  if (a < 0 || b <= a) throw new Error('Claude replied in an unexpected format');
   return JSON.parse(t.slice(a, b + 1));
 }
 async function askJson(prompt) {
@@ -484,14 +491,14 @@ async function askJson(prompt) {
 
 async function parseProfile() {
   const text = $('cvText').value.trim(); $('parseErr').textContent = '';
-  if (text.length < 80) { $('parseErr').textContent = 'Напиши хотя бы пару предложений о своём опыте или загрузи резюме.'; return; }
-  $('parseBtn').disabled = true; $('parseStatus').textContent = sample ? 'Читаю и разбираю, это 10–20 секунд…' : 'Подключаюсь к Claude, это может занять до минуты…';
+  if (text.length < 80) { $('parseErr').textContent = 'Write at least a couple of sentences about your experience or upload a CV.'; return; }
+  $('parseBtn').disabled = true; $('parseStatus').textContent = sample ? 'Reading your text, this takes 10–20 seconds…' : 'Connecting to Claude, this can take up to a minute…';
   try {
-    const p = await askJson('Ты разбираешь резюме для портала подбора работы в международных организациях. Из текста ниже извлеки профиль человека. Ничего не выдумывай: если данных нет, оставь пустую строку или пустой массив. Ответь ТОЛЬКО JSON-объектом с полями: summary (3-4 предложения на русском, от третьего лица, о главном опыте), themes (массив из 6-12 коротких тем и навыков на русском), languages (массив языков на русском, только те, что названы в тексте), years (число лет профессионального опыта), citizenship (страна гражданства на русском или пустая строка), homeCountry (страна проживания на русском или пустая строка).\n\nТЕКСТ:\n' + text.slice(0, 14000));
+    const p = await askJson('You are parsing a CV for a portal that matches people to jobs in international organizations. Extract the profile of the person from the text below. Do not invent anything: if data is missing, leave an empty string or an empty array. The text may be in any language; write your output in English. Reply ONLY with a JSON object with fields: summary (3-4 sentences in English, third person, about the main experience), themes (array of 6-12 short topics and skills in English), languages (array of languages in English, only those named in the text), years (number of years of professional experience), citizenship (country of citizenship in English or empty string), homeCountry (country of residence in English or empty string).\n\nTEXT:\n' + text.slice(0, 14000));
     S.profile = { summary: String(p.summary || ''), themes: Array.isArray(p.themes) ? p.themes.map(String) : [], languages: Array.isArray(p.languages) ? p.languages.map(String) : [], years: Number(p.years) || 0, citizenship: String(p.citizenship || ''), nationalCountries: [p.citizenship || p.homeCountry].filter(Boolean).map(String), onsite: false, source: text.slice(0, 6000) };
     S.results = {}; S.suggest = null;
     fillProfileForm(); renderAll(); save();
-    $('parseStatus').textContent = 'Профиль готов, подбираю объявления. Результат появится ниже.';
+    $('parseStatus').textContent = 'Profile ready, matching postings now. Results will appear below.';
     $('feedSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
     $('parseBtn').disabled = false;
     runMatch();
@@ -501,41 +508,41 @@ async function parseProfile() {
 
 function scorePrompt(batch) {
   const p = S.profile, m = mode();
-  return 'Ты оцениваешь, насколько консультантские задания и штатные вакансии международных организаций подходят конкретному человеку. Уровни ООН: P-2 начальный, P-3 от 5 лет опыта, P-4 от 7, P-5 от 10, D-1 и D-2 руководители; NO-A..NO-E только для граждан страны места службы; FS полевой персонал. Если выдержки из требований нет, оценивай осторожнее и так и скажи в gap. Будь трезвым: не завышай. Процент это соответствие требованиям, а не шанс победить.\n\nПРОФИЛЬ\nО человеке: ' + p.summary + '\nТемы и навыки: ' + p.themes.join(', ') + '\nЯзыки: ' + p.languages.join(', ') + '\nЛет опыта: ' + p.years + '\nГражданство: ' + (p.citizenship || 'не указано') + '\nНациональные позиции допустимы только в странах: ' + (p.nationalCountries.join(', ') || 'нигде') + '\nГотов к работе на месте на полный срок: ' + (p.onsite ? 'да' : 'нет, предпочитает удалённо или короткие выезды') + '\nАкцент режима «' + m.name + '»: ' + (m.focus || 'без особого акцента') + '\nВыдержка из резюме: ' + (p.source || '').slice(0, 2500) + '\n\nПРАВИЛА\n1. Сначала жёсткие условия. Заполни blocker, если: позиция национальная или только для граждан страны, которой нет в списке допустимых; явно требуется язык, которого у человека нет; должность явно требует постоянного присутствия на месте, а человек к этому не готов (административный ассистент, офисный сотрудник PMU и т.п. в чужой стране). Если blocker заполнен, score = 0.\n2. Иначе blocker = null и score от 0 до 100: содержание работы 45, требуемый опыт и образование 25, регион и знание контекста 15, опыт с этой организацией и донорами 10, уровень позиции 5.\n3. advice: apply при 75+, consider при 55-74, stretch при 35-54, skip ниже 35.\n4. match и gap: по одному короткому предложению на русском, конкретно про этого человека и это задание. Без общих слов.\n\nЗАДАНИЯ (JSON):\n' + JSON.stringify(batch.map(l => ({ id: l.id, kind: l.kind === 'V' ? 'штатная вакансия' : 'консультантское задание', title: l.title, organization: l.org, place: l.country, level: l.level || '', type: l.scope, project: l.project || '', requirements: l.req || 'нет выдержки, суди по названию, организации и уровню' }))) + '\n\nОтветь ТОЛЬКО JSON-массивом, по объекту на каждое задание: {"id":"...","blocker":null или строка на русском,"score":число,"advice":"apply|consider|stretch|skip","match":"...","gap":"..."}';
+  return 'You assess how well consultancy assignments and staff vacancies of international organizations fit one specific person. UN levels: P-2 entry, P-3 from 5 years of experience, P-4 from 7, P-5 from 10, D-1 and D-2 senior management; NO-A..NO-E only for nationals of the duty-station country; FS field service. If there is no excerpt of requirements, score more cautiously and say so in gap. Be sober: do not inflate. The percentage is fit to the requirements, not the chance of winning.\n\nPROFILE\nAbout the person: ' + p.summary + '\nTopics and skills: ' + p.themes.join(', ') + '\nLanguages: ' + p.languages.join(', ') + '\nYears of experience: ' + p.years + '\nCitizenship: ' + (p.citizenship || 'not stated') + '\nNational positions are acceptable only in: ' + (p.nationalCountries.join(', ') || 'nowhere') + '\nReady to work on site for the full term: ' + (p.onsite ? 'yes' : 'no, prefers remote work or short missions') + '\nFocus of the mode "' + m.name + '": ' + (m.focus || 'no special focus') + '\nExcerpt from the CV: ' + (p.source || '').slice(0, 2500) + '\n\nRULES\n1. Hard conditions first. Fill blocker if: the position is national or only for nationals of a country that is not in the acceptable list; a language the person does not have is explicitly required; the post clearly requires permanent presence on site and the person is not ready for that (administrative assistant, PMU office staff and the like in a foreign country). If blocker is filled, score = 0.\n2. Otherwise blocker = null and score from 0 to 100: content of the work 45, required experience and education 25, region and knowledge of the context 15, experience with this organization and its donors 10, level of the position 5.\n3. advice: apply at 75+, consider at 55-74, stretch at 35-54, skip below 35.\n4. match and gap: one short sentence each, in English, specific to this person and this posting. No generic wording.\n\nPOSTINGS (JSON):\n' + JSON.stringify(batch.map(l => ({ id: l.id, kind: l.kind === 'V' ? 'staff vacancy' : 'consultancy assignment', title: l.title, organization: l.org, place: l.country, level: l.level || '', type: l.scope, project: l.project || '', requirements: l.req || 'no excerpt; judge by title, organization and level' }))) + '\n\nReply ONLY with a JSON array, one object per posting: {"id":"...","blocker":null or a string in English,"score":number,"advice":"apply|consider|stretch|skip","match":"...","gap":"..."}';
 }
 
 function setBusy(t) { $('matchStatus').textContent = t; $('feedBusy').textContent = t; }
 function profileText() {
   const p = S.profile, m = mode();
-  return 'О человеке: ' + p.summary + '\nТемы и навыки: ' + p.themes.join(', ') + '\nЯзыки: ' + p.languages.join(', ') + '\nЛет опыта: ' + p.years + '\nГражданство: ' + (p.citizenship || 'не указано') + '\nАкцент режима «' + m.name + '»: ' + (m.focus || 'без особого акцента');
+  return 'About the person: ' + p.summary + '\nTopics and skills: ' + p.themes.join(', ') + '\nLanguages: ' + p.languages.join(', ') + '\nYears of experience: ' + p.years + '\nCitizenship: ' + (p.citizenship || 'not stated') + '\nFocus of the mode "' + m.name + '": ' + (m.focus || 'no special focus');
 }
 async function shortlist(list, n) {
   if (list.length <= n) return list;
   const lines = list.map(l => l.id + ' | ' + l.title + ' | ' + l.org + ' | ' + l.country + (l.level ? ' | ' + l.level : ''));
-  const out = await askJson('Из списка объявлений выбери до ' + n + ' самых подходящих этому человеку по содержанию работы, уровню и региону. Не бери позиции явно другой профессии. Если подходящих меньше, верни меньше.\n\nПРОФИЛЬ\n' + profileText() + '\n\nОБЪЯВЛЕНИЯ (id | название | организация | место | уровень):\n' + lines.join('\n') + '\n\nОтветь ТОЛЬКО JSON-массивом id, от самого подходящего к менее подходящему.');
+  const out = await askJson('From the list of postings choose up to ' + n + ' that fit this person best by content of the work, level and region. Do not take positions of a clearly different profession. If fewer fit, return fewer.\n\nPROFILE\n' + profileText() + '\n\nPOSTINGS (id | title | organization | place | level):\n' + lines.join('\n') + '\n\nReply ONLY with a JSON array of ids, from the best fit to the weaker ones.');
   const ids = (Array.isArray(out) ? out : []).map(String);
   const picked = ids.map(id => list.find(l => l.id === id)).filter(Boolean);
   return picked.length ? picked.slice(0, n) : list.slice(0, n);
 }
 async function runMatch() {
   readProfileForm(); $('matchErr').textContent = '';
-  const all = openListings(); if (!all.length) { $('matchErr').textContent = 'Объявления ещё не загрузились. Подожди несколько секунд и нажми ещё раз.'; return; }
+  const all = openListings(); if (!all.length) { $('matchErr').textContent = 'Postings have not loaded yet. Wait a few seconds and press again.'; return; }
   $('matchBtn').disabled = true; S.busy = true; const res = {}; const size = 10;
   try {
-    setBusy('Просматриваю ' + all.length + ' объявлений и отбираю близкие к профилю…');
+    setBusy('Screening ' + all.length + ' postings and picking those close to your profile…');
     renderFeed();
     const pickA = await shortlist(all.filter(l => (l.kind || 'A') === 'A'), 30);
     const pickV = await shortlist(all.filter(l => l.kind === 'V'), 20);
     const list = pickA.concat(pickV);
     for (let i = 0; i < list.length; i += size) {
-      setBusy('Оцениваю подробно: ' + Math.min(i + size, list.length) + ' из ' + list.length + '…');
+      setBusy('Scoring in detail: ' + Math.min(i + size, list.length) + ' of ' + list.length + '…');
       const out = await askJson(scorePrompt(list.slice(i, i + size)));
       (Array.isArray(out) ? out : []).forEach(r => { if (!r || !list.some(l => l.id === r.id)) return; res[r.id] = { blocker: r.blocker ? String(r.blocker) : null, score: Math.max(0, Math.min(100, Math.round(Number(r.score) || 0))), advice: ['apply','consider','stretch','skip'].includes(r.advice) ? r.advice : 'skip', match: String(r.match || ''), gap: String(r.gap || '') }; });
       S.results[S.active] = res; renderFeed(); setSteps();
     }
-    setBusy('Подбираю, куда ещё посмотреть…');
+    setBusy('Picking where else to look…');
     try {
-      const sug = await askJson('ПРОФИЛЬ\n' + profileText() + '\n\nСправочник организаций (JSON): ' + JSON.stringify(DIRECTORY.map(d => ({ name: d.name, about: d.about }))) + '\n\nВыбери от 3 до 5 организаций из справочника, где этому человеку реальнее всего найти работу, с учётом тем, языков и региона. Ответь ТОЛЬКО JSON-массивом: [{"name": точное название из справочника, "reason": одно предложение на русском, почему именно ему туда стоит заглянуть}]');
+      const sug = await askJson('PROFILE\n' + profileText() + '\n\nDirectory of organizations (JSON): ' + JSON.stringify(DIRECTORY.map(d => ({ name: d.name, about: d.about }))) + '\n\nChoose 3 to 5 organizations from the directory where this person is most likely to find work, given topics, languages and region. Reply ONLY with a JSON array: [{"name": exact name from the directory, "reason": one sentence in English on why this person should look there}]');
       S.suggest = (Array.isArray(sug) ? sug : []).filter(s => s && DIRECTORY.some(d => d.name === s.name)).slice(0, 5).map(s => ({ name: s.name, reason: String(s.reason || '') }));
     } catch (e) {}
     S.busy = false; setBusy(''); $('parseStatus').textContent = ''; renderAll(); save();
