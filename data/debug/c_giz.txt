@@ -1,0 +1,5 @@
+url: https://jobs.giz.de/index.php?ac=search_result&language=2
+engine: dom
+first cards: [["https://jobs.giz.de/index.php?ac=jobad&id=78783", "Auszubildende zum Kaufmann für Büromanagement (m/w/d) für 2027", "Auszubildende zum Kaufmann für Büromanagement (m/w/d) für 2027 Eschborn Administration, Office-Management, Translation 2/21/27 Bookmark job ad Share job ad"], ["https://jobs.giz.de/index.php?ac=jobad&id=79961", "Praktikant*in in der Unternehmenskommunikation der GIZ am Standort Berlin", "Praktikant*in in der Unternehmenskommunikation der GIZ am Standort Berlin Berlin Trainees 1/6/27 Bookmark job ad Share job ad"]]
+raw rows: 10
+kept: 1

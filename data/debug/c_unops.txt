@@ -1,0 +1,20 @@
+url: https://careers.unops.org/careersmarketplace/SearchJobs
+engine: dom
+first cards: [["https://careers.unops.org/careersmarketplace/JobDetail/Administration-Associate-Support-Services/5563", "Administration Associate (Support Services)", "Administration Associate (Support Services) Bogota • Associate • 08-Jan-2027"], ["https://careers.unops.org/careersmarketplace/JobDetail/Auxiliar-Administrativo-a-Comunica-o/5562", "Administration Clerk - Communications", "Administration Clerk - Communications Curitiba • Entry Level • 10-Jan-2027"]]
+page 1 -> next via a[aria-label*='next' i]
+page 2 -> next via a[aria-label*='next' i]
+page 3 -> next via a[aria-label*='next' i]
+page 4 -> next via a[aria-label*='next' i]
+page 5 -> next via a[aria-label*='next' i]
+page 6 -> next via a[aria-label*='next' i]
+page 7 -> next via a[aria-label*='next' i]
+page 8 -> next via a[aria-label*='next' i]
+page 9 -> next via a[aria-label*='next' i]
+page 10 -> next via a[aria-label*='next' i]
+page 11 -> next via a[aria-label*='next' i]
+page 12 -> next via a[aria-label*='next' i]
+page 13 -> next via a[aria-label*='next' i]
+page 14 -> next via a[aria-label*='next' i]
+page 15 -> next via a[aria-label*='next' i]
+raw rows: 85
+kept: 82

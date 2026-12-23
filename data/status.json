@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 11:07 UTC",
+ "updated": "2026-12-23 11:56 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 325,
+   "count": 337,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 89,
+   "count": 90,
    "error": ""
   },
   {
@@ -70,7 +70,7 @@
    "name": "Enabel",
    "type": "successfactors",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": ""
   },
   {
@@ -79,6 +79,118 @@
    "type": "successfactors",
    "ok": true,
    "count": 6,
+   "error": ""
+  },
+  {
+   "id": "ilo",
+   "name": "ILO",
+   "type": "browser",
+   "ok": true,
+   "count": 16,
+   "error": ""
+  },
+  {
+   "id": "idb",
+   "name": "Inter-American Development Bank",
+   "type": "browser",
+   "ok": true,
+   "count": 20,
+   "error": ""
+  },
+  {
+   "id": "au",
+   "name": "African Union",
+   "type": "browser",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "id": "fao",
+   "name": "FAO",
+   "type": "browser",
+   "ok": true,
+   "count": 64,
+   "error": ""
+  },
+  {
+   "id": "who",
+   "name": "WHO",
+   "type": "browser",
+   "ok": true,
+   "count": 54,
+   "error": ""
+  },
+  {
+   "id": "iaea",
+   "name": "IAEA",
+   "type": "browser",
+   "ok": true,
+   "count": 13,
+   "error": ""
+  },
+  {
+   "id": "undp",
+   "name": "UNDP",
+   "type": "browser",
+   "ok": true,
+   "count": 112,
+   "error": ""
+  },
+  {
+   "id": "gcf",
+   "name": "Green Climate Fund",
+   "type": "browser",
+   "ok": true,
+   "count": 26,
+   "error": ""
+  },
+  {
+   "id": "wfp",
+   "name": "WFP",
+   "type": "browser",
+   "ok": true,
+   "count": 25,
+   "error": ""
+  },
+  {
+   "id": "imf",
+   "name": "IMF",
+   "type": "browser",
+   "ok": true,
+   "count": 17,
+   "error": ""
+  },
+  {
+   "id": "unicef",
+   "name": "UNICEF",
+   "type": "browser",
+   "ok": true,
+   "count": 62,
+   "error": ""
+  },
+  {
+   "id": "unops",
+   "name": "UNOPS",
+   "type": "browser",
+   "ok": true,
+   "count": 82,
+   "error": ""
+  },
+  {
+   "id": "unfpa",
+   "name": "UNFPA",
+   "type": "browser",
+   "ok": true,
+   "count": 9,
+   "error": ""
+  },
+  {
+   "id": "giz",
+   "name": "GIZ",
+   "type": "browser",
+   "ok": true,
+   "count": 1,
    "error": ""
   }
  ]

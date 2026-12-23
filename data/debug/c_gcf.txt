@@ -1,0 +1,6 @@
+url: https://jobs.greenclimate.fund/en/sites/CX_1001/jobs
+engine: oracle
+total: 57
+first: [{"Id": "3414", "Title": "Climate Investment Analyst – Latin America and the Caribbean Region (Roster)", "PostedDate": "2026-12-16", "PostingEndDate": null, "Language": "US", "PrimaryLocationCountry": "KR", "GeographyId": 100000014521890, "HotJobFlag": false, "WorkplaceTypeCode": null, "JobFamily": null, "JobFunction": null, "WorkerType": null, "ContractType": null, "ManagerLevel": null, "JobSchedule": null, "JobShift": null, "JobType": null, "StudyLevel": null, "DomesticTravelRequired": null, "InternationalTravelRequired": null, "WorkDurationYears": null, "WorkDurationMonths": null, "WorkHours": null, "WorkDays": null, "LegalEmployer": null, "BusinessUnit": null, "Department": null, "Organization": null, "BusinessUnitId": 300000003621906, "LegalEmployerId": 300000003500065, "OrganizationId": 300000003500065, "MediaThumbURL": null, "ShortDescriptionStr": "", "PrimaryLocation": "Incheon, Korea, Republic of", "Distance": 1797379200000, "TrendingFlag": false, "BeFirstToApplyFlag": false, "Relevancy": 7, "WorkplaceType": "", "ExternalQualificationsStr": null, "ExternalResponsibilitiesStr": null, "secondaryLocations": []}]
+raw rows: 57
+kept: 26

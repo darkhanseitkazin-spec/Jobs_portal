@@ -1,0 +1,20 @@
+url: https://jobs.unicef.org/jobs/search
+engine: dom
+first cards: [["https://jobs.unicef.org/jobs/partnerships-reporting-specialist-p-3-ta-364-days-140004-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the", "Partnerships (Reporting) Specialist (P-3), TA (364 days), #140004, Kinshasa, DR of the Congo-WCAR", "Partnerships (Reporting) Specialist (P-3), TA (364 days), #140004, Kinshasa, DR of the Congo-WCAR Democratic Republic of Congo, Bas-Congo Partnerships Temporary Appointment Closing at: 3 Jan 2027 - 23:55 CET"], ["https://jobs.unicef.org/jobs/programme-manager-chief-operating-officer-yuwaah-no-4-fixed-term-position-new-delhi-india-00122686-open-for-indian-nationals-only-india", "Programme Manager (Chief Operating Officer – YuWaah), NO-4, Fixed Term Position, New Delhi, India, #00122686 (Open for Indian Nationals Only)", "Programme Manager (Chief Operating Officer – YuWaah), NO-4, Fixed Term Position, New Delhi, India, #00122686 (Open for Indian Nationals Only) India Adolescent Development Fixed Term Appointment Closing at: 13 Jan 2027 - 23:55 +0530 NO-4"]]
+page 1 -> next via a[rel=next]
+page 2 -> next via a[rel=next]
+page 3 -> next via a[rel=next]
+page 4 -> next via a[rel=next]
+page 5 -> next via a[rel=next]
+page 6 -> next via a[rel=next]
+page 7 -> next via a[rel=next]
+page 8 -> next via a[rel=next]
+page 9 -> next via a[rel=next]
+page 10 -> next via a[rel=next]
+page 11 -> next via a[rel=next]
+page 12 -> next via a[rel=next]
+page 13 -> next via a[rel=next]
+page 14 -> next via a[rel=next]
+page 15 -> next via a[rel=next]
+raw rows: 74
+kept: 62
