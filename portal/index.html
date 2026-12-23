@@ -137,7 +137,20 @@ textarea{min-height:120px;resize:vertical}
 .tabs{display:flex;gap:6px;margin-top:14px;border-bottom:1px solid var(--line)}
 .tab{background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px;cursor:pointer;color:var(--muted);font-weight:500}
 .tab.on{color:var(--ink);border-bottom-color:var(--accent)}
-.cards{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.cards{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.row{border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.row[open]{border-color:var(--accent)}
+.row summary{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none}
+.row summary::-webkit-details-marker{display:none}
+.row summary:hover{background:var(--bg);border-radius:10px}
+.pct{font:700 17px var(--display);font-variant-numeric:tabular-nums}
+.rt b{display:block;font-weight:600;line-height:1.3}
+.ro{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
+.rd{font-size:13.5px;color:var(--muted);white-space:nowrap}
+.row summary .verdict{margin-top:0;white-space:nowrap}
+.rb{padding:2px 14px 14px 78px}
+.hint{font-size:13.5px;margin:10px 0 0}
+@media (max-width:620px){.row summary{grid-template-columns:52px minmax(0,1fr)}.rd,.row summary .verdict{grid-column:2;justify-self:start}.rb{padding-left:14px}}
 .card{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:76px 1fr;gap:16px;background:var(--surface)}
 .score{display:flex;flex-direction:column;align-items:center;gap:4px}
 .ring{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:700 19px var(--display);font-variant-numeric:tabular-nums;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--line) 0)}
@@ -176,6 +189,7 @@ details.out summary{cursor:pointer;font-weight:600}
     <button class="tab on" id="tabA" role="tab">Ассайнменты <span id="cntA"></span></button>
     <button class="tab" id="tabV" role="tab">Вакансии <span id="cntV"></span></button>
   </div>
+  <p class="hint muted">Нажми на строку, чтобы увидеть объяснение и ссылку на оригинал.</p>
   <div class="cards" id="cards"></div>
   <details class="out" id="outBox" hidden>
     <summary id="outSum">Не подходит по жёстким условиям</summary>
@@ -304,35 +318,33 @@ function readProfileForm() {
 const VERDICT = { apply:['Подавайся','v-apply','var(--good)'], consider:['Стоит попробовать','v-consider','var(--accent)'], stretch:['С натяжкой','v-stretch','var(--warn)'], skip:['Не трать время','v-skip','var(--muted)'] };
 
 function card(l, r) {
-  const c = el('article', 'card');
-  const sc = el('div', 'score');
-  if (r && r.blocker) { const ring = el('div', 'ring none', 'нет'); sc.append(ring); }
-  else if (r) { const v = VERDICT[r.advice] || VERDICT.skip; const ring = el('div', 'ring'); ring.style.setProperty('--p', r.score); ring.style.setProperty('--c', v[2]); ring.append(el('span', '', r.score + '%')); sc.append(ring); }
-  else { sc.append(el('div', 'ring none', '?')); }
-  const body = el('div');
-  body.append(el('h3', '', l.title));
+  const d = el('details', 'row'), s = el('summary');
+  const v = r && !r.blocker ? (VERDICT[r.advice] || VERDICT.skip) : null;
+  const pct = el('span', 'pct', r ? (r.blocker ? 'нет' : r.score + '%') : '·');
+  if (v) pct.style.color = v[2]; else pct.style.color = r ? 'var(--bad)' : 'var(--muted)';
+  const main = el('span', 'rt');
+  main.append(el('b', '', l.title), el('span', 'ro', [l.org, l.country].filter(Boolean).join(' · ')));
+  const n = daysLeft(l.deadline);
+  const dl = el('span', 'rd' + (n != null && n <= 3 ? ' soon' : ''), n == null ? 'срок в оригинале' : 'до ' + new Date(l.deadline).toLocaleDateString('ru-RU', {day:'numeric', month:'short'}));
+  const vd = r ? el('span', 'verdict ' + (r.blocker ? 'v-block' : v[1]), r.blocker ? 'Не подходит' : v[0]) : el('span', '');
+  s.append(pct, main, dl, vd);
+  const body = el('div', 'rb');
   const meta = el('div', 'meta');
-  meta.append(el('span', '', l.org), el('span', '', l.country));
   if (l.level && l.level !== 'CON') meta.append(el('span', 'tag', l.level));
   meta.append(el('span', 'tag', l.scope === 'intl' ? 'международная' : l.scope === 'national' ? 'национальная' : 'тип не указан'));
+  if (l.project) meta.append(el('span', '', 'Проект: ' + l.project));
   body.append(meta);
-  if (l.project) body.append(el('div', 'meta', 'Проект: ' + l.project));
-  if (r && r.blocker) {
-    const p = el('p', 'why'); p.append(el('b', '', 'Почему нет: '), document.createTextNode(r.blocker)); body.append(p);
-    body.append(el('span', 'verdict v-block', 'Не подходит по условиям'));
-  } else if (r) {
+  if (r && r.blocker) { const p = el('p', 'why'); p.append(el('b', '', 'Почему нет: '), document.createTextNode(r.blocker)); body.append(p); }
+  else if (r) {
     const p1 = el('p', 'why'); p1.append(el('b', '', 'Совпало: '), document.createTextNode(r.match || '')); body.append(p1);
     const p2 = el('p', 'why'); p2.append(el('b', '', 'Не хватает: '), document.createTextNode(r.gap || '')); body.append(p2);
-    const v = VERDICT[r.advice] || VERDICT.skip; body.append(el('span', 'verdict ' + v[1], v[0]));
-  } else if (l.req) { body.append(el('p', 'why muted', l.req)); }
+  } else if (l.req) body.append(el('p', 'why muted', l.req.slice(0, 400)));
   const foot = el('div', 'foot');
-  const n = daysLeft(l.deadline);
-  if (n == null) foot.append(el('span', 'muted', 'Срок подачи смотри в оригинале'));
-  else foot.append(el('span', n <= 3 ? 'soon' : 'muted', (n <= 3 ? 'Срок на исходе: до ' : 'До ') + new Date(l.deadline).toLocaleDateString('ru-RU', {day:'numeric', month:'long'}) + ', осталось ' + n + ' дн.'));
+  foot.append(el('span', n != null && n <= 3 ? 'soon' : 'muted', n == null ? 'Срок подачи смотри в оригинале' : (n <= 3 ? 'Срок на исходе: осталось ' : 'Осталось ') + n + ' дн.'));
   const a = el('a', '', 'Открыть оригинал'); a.href = (typeof l.url === 'string' && l.url.startsWith('https://')) ? l.url : WB_URL + encodeURIComponent(l.id); a.target = '_blank'; a.rel = 'noopener'; foot.append(a);
   body.append(foot);
-  c.append(sc, body);
-  return c;
+  d.append(s, body);
+  return d;
 }
 
 function renderFeed() {
