@@ -1,0 +1,8 @@
+[
+  {"id": "worldbank", "name": "World Bank", "type": "worldbank_api", "kind": "A"},
+  {"id": "un_careers", "name": "UN Careers", "type": "un_rss", "url": "https://careers.un.org/jobfeed"},
+  {"id": "unido_consult", "name": "UNIDO", "type": "successfactors", "kind": "A", "url": "https://careers.unido.org/go/Consultancy-Opportunities/8954355"},
+  {"id": "unido_staff", "name": "UNIDO", "type": "successfactors", "kind": "V", "url": "https://careers.unido.org/search/?q="},
+  {"id": "ebrd", "name": "EBRD", "type": "successfactors", "kind": "V", "url": "https://jobs.ebrd.com/search/?q="},
+  {"id": "undp_notices", "name": "UNDP", "type": "undp_notices", "kind": "A", "url": "https://procurement-notices.undp.org/"}
+]

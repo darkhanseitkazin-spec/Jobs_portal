@@ -1,0 +1,85 @@
+import re, time, datetime as dt
+import requests
+from bs4 import BeautifulSoup
+
+UA = "JobsPortalCollector/0.1 (+https://github.com/darkhanseitkazin-spec/Jobs_portal; personal job-matching tool)"
+S = requests.Session()
+S.headers.update({"User-Agent": UA, "Accept-Language": "en"})
+
+def get(url, **kw):
+    """Polite GET: one request per second, 3 tries."""
+    last = None
+    for i in range(3):
+        try:
+            time.sleep(1.0)
+            r = S.get(url, timeout=40, **kw)
+            if r.status_code == 200:
+                return r
+            last = "HTTP %s" % r.status_code
+            if r.status_code in (401, 403, 404):
+                break
+        except Exception as e:  # noqa
+            last = repr(e)[:200]
+        time.sleep(3 * (i + 1))
+    raise RuntimeError("GET failed %s: %s" % (url, last))
+
+def text_of(html):
+    return re.sub(r"\s+", " ", BeautifulSoup(html or "", "html.parser").get_text(" ")).strip()
+
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+DATE_RE = re.compile(
+    r"(\d{1,2})(?:st|nd|rd|th)?[\s\-/.,]+([A-Za-z]{3,9})[a-z]*[\s\-/.,]+(20\d{2})"
+    r"|([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})")
+
+def parse_date(s):
+    """First date like '12-Jan-2027' / 'January 12, 2027' / '2027-01-12' / '01/12/2027' -> ISO or ''."""
+    s = s or ""
+    m = re.search(r"(20\d{2})-(\d{2})-(\d{2})", s)
+    if m:
+        return m.group(0)
+    for m in DATE_RE.finditer(s):
+        if m.group(1):
+            d, mon, y = m.group(1), m.group(2), m.group(3)
+        else:
+            mon, d, y = m.group(4), m.group(5), m.group(6)
+        k = MONTHS.get(mon[:3].lower())
+        if k:
+            try:
+                return dt.date(int(y), k, int(d)).isoformat()
+            except ValueError:
+                pass
+    return ""
+
+def find_deadline(text, today=None):
+    """Latest date that follows a deadline-like word; '' if none or implausible (> 150 days ahead)."""
+    today = today or dt.date.today()
+    best = None
+    for m in DATE_RE.finditer(text or ""):
+        ctx = text[max(0, m.start() - 160):m.start()].lower()
+        if not re.search(r"deadline|before|no later|not later|by |until|submitted|delivered|closing", ctx):
+            continue
+        iso = parse_date(m.group(0))
+        if not iso:
+            continue
+        d = dt.date.fromisoformat(iso)
+        if d >= today and (d - today).days <= 150 and (best is None or d > best):
+            best = d
+    return best.isoformat() if best else ""
+
+def scope_from(text):
+    t = (text or "").lower()
+    if re.search(r"nationals? only|for nationals|national consultant|local consultant|national individual", t):
+        return "national"
+    if re.search(r"\binternational\b", t):
+        return "intl"
+    return "unknown"
+
+def item(**kw):
+    base = dict(id="", kind="A", org="", title="", country="", scope="unknown", level="",
+                deadline="", posted="", project="", req="", url="")
+    base.update(kw)
+    for k in ("title", "org", "country", "project"):
+        base[k] = re.sub(r"\s+", " ", str(base[k] or "")).strip()[:200]
+    base["req"] = re.sub(r"\s+", " ", str(base["req"] or "")).strip()[:1500]
+    return base
