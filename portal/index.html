@@ -47,7 +47,14 @@ button,input,textarea{font:inherit;color:inherit}
 .metrics div:last-child{border-right:0}
 .metrics b{display:block;font:400 34px var(--display);color:var(--navy);font-variant-numeric:tabular-nums}
 .metrics span{font-size:13px;color:var(--muted)}
-.covered{padding:14px 0;font-size:13.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+.covered{padding:40px 0 44px;border-bottom:1px solid var(--line)}
+.covered h2{font:600 26px var(--display);color:var(--navy);margin:0 0 6px}
+.covered p{margin:0 0 20px;color:var(--muted);font-size:15px;max-width:720px}
+.ogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.otile{border:1px solid var(--line);border-top:3px solid var(--navy);padding:16px 16px 14px;display:flex;flex-direction:column;gap:4px;background:var(--surface);border-radius:0!important}
+.otile b{font:600 22px var(--display);color:var(--navy);line-height:1.2}
+.otile span{font-size:13.5px;color:var(--muted);line-height:1.4;min-height:38px}
+.otile i{font-style:normal;font-weight:600;font-size:14px;color:var(--accent);margin-top:6px}
 .hiw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:32px 0 0}
 .hiw small{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:600}
 .hiw h3{font:600 16px var(--body);margin:6px 0 6px}
@@ -57,7 +64,7 @@ button,input,textarea{font:inherit;color:inherit}
 </style>
 <nav class="nav">
   <a class="brand" href="#home"><i></i>JOBS ASSIGNMENT</a>
-  <div class="navlinks"><a href="#coverage">Coverage</a><a href="#method">Methodology</a><a class="cta" href="#search">Go to search</a></div>
+  <div class="navlinks"><a href="#">Home</a><a href="#method">Methodology</a><a class="cta" href="#search">Go to search</a></div>
 </nav>
 <section class="home" id="homeView">
   <div class="hero">
@@ -73,7 +80,21 @@ button,input,textarea{font:inherit;color:inherit}
     <div><b id="tO">&hellip;</b><span>Official sources</span></div>
     <div><b>Daily</b><span id="tWhen">Counting open postings</span></div>
   </div>
-  <div class="covered" id="coverage">World Bank &middot; UN Secretariat, UNEP, UN-Habitat, UNCTAD, OCHA, OHCHR, regional commissions &middot; UNESCO &middot; ITU &middot; UNIDO &middot; EBRD &middot; Islamic Development Bank &middot; ICRC &middot; Enabel</div>
+  <div class="covered" id="coverage">
+    <h2>Covered organizations</h2>
+    <p>Postings are read daily from the official careers and procurement pages of these organizations. The portal is independent and not affiliated with them.</p>
+    <div class="ogrid">
+      <div class="otile"><b>World Bank</b><span>Individual consultant notices</span><i id="oc_worldbank">&hellip;</i></div>
+      <div class="otile"><b>United Nations</b><span>Secretariat, UNEP, UN-Habitat, UNCTAD, OCHA, OHCHR</span><i id="oc_un_careers">&hellip;</i></div>
+      <div class="otile"><b>UNIDO</b><span>UN Industrial Development Organization</span><i id="oc_unido">&hellip;</i></div>
+      <div class="otile"><b>UNESCO</b><span>UN Educational, Scientific and Cultural Organization</span><i id="oc_unesco">&hellip;</i></div>
+      <div class="otile"><b>ITU</b><span>International Telecommunication Union</span><i id="oc_itu">&hellip;</i></div>
+      <div class="otile"><b>EBRD</b><span>European Bank for Reconstruction and Development</span><i id="oc_ebrd">&hellip;</i></div>
+      <div class="otile"><b>IsDB</b><span>Islamic Development Bank</span><i id="oc_isdb">&hellip;</i></div>
+      <div class="otile"><b>ICRC</b><span>International Committee of the Red Cross</span><i id="oc_icrc">&hellip;</i></div>
+      <div class="otile"><b>Enabel</b><span>Belgian development agency</span><i id="oc_enabel">&hellip;</i></div>
+    </div>
+  </div>
   <div class="hiw" id="method">
     <div><small>01</small><h3>Direct official sourcing</h3><p>Postings come from the institutions' own portals, collected once a day. Every result links to the official page. Sites that forbid automated access are not collected.</p></div>
     <div><small>02</small><h3>Sector-aware matching</h3><p>Grades, nationality rules, donor experience and working languages are checked before any score is given.</p></div>
@@ -396,7 +417,7 @@ function renderFeed() {
   $('tabA').className = 'tab' + (kind === 'A' ? ' on' : ''); $('tabV').className = 'tab' + (kind === 'V' ? ' on' : ''); $('tabR').className = 'tab' + (kind === 'R' ? ' on' : '');
   const nA = all.filter(l => (l.kind || 'A') === 'A').length, nV = all.length - nA;
   $('cntA').textContent = nA ? '(' + nA + ')' : ''; $('cntV').textContent = nV ? '(' + nV + ')' : '';
-  if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.source || l.org)).size; $('tWhen').textContent = all.length ? 'Updated ' + (S.updated || 'today') : 'Postings did not load'; }
+  if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.source || l.org)).size; const oc = {}; all.forEach(l => { const k = String(l.source || '').replace(/_(consult|staff)$/, ''); oc[k] = (oc[k] || 0) + 1; }); document.querySelectorAll('.otile i').forEach(e => { const n = oc[e.id.slice(3)] || 0; e.textContent = n ? n + ' open postings' : 'no open postings today'; }); $('tWhen').textContent = all.length ? 'Updated ' + (S.updated || 'today') : 'Postings did not load'; }
   $('srcAll').textContent = all.length ? all.length + ' open, data as of ' + (S.updated || 'today') : 'connected';
   const cards = $('cards'); cards.replaceChildren(); $('outBox').hidden = true; $('restBox').hidden = true;
   const rv = kind === 'R'; $('reviewPane').hidden = !rv; $('listHint').hidden = rv;
