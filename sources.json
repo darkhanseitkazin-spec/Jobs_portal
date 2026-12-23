@@ -8,5 +8,19 @@
   {"id": "itu", "name": "ITU", "type": "successfactors", "kind": "V", "url": "https://jobs.itu.int/search/?q="},
   {"id": "icrc", "name": "ICRC", "type": "successfactors", "kind": "V", "url": "https://careers.icrc.org/search/?q="},
   {"id": "enabel", "name": "Enabel", "type": "successfactors", "kind": "V", "url": "https://jobs.enabel.be/search/?q="},
-  {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="}
+  {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="},
+  {"id": "ilo", "name": "ILO", "type": "browser", "engine": "sf_api", "kind": "V", "locale": "en_GB", "url": "https://jobs.ilo.org/search/?q="},
+  {"id": "idb", "name": "Inter-American Development Bank", "type": "browser", "engine": "sf_api", "kind": "V", "locale": "en_US", "url": "https://jobs.iadb.org/search/?q="},
+  {"id": "au", "name": "African Union", "type": "browser", "engine": "sf_api", "kind": "V", "locale": "en_US", "url": "https://jobs.au.int/search/?q="},
+  {"id": "fao", "name": "FAO", "type": "browser", "engine": "taleo", "kind": "V", "url": "https://jobs.fao.org/careersection/fao_external/jobsearch.ftl"},
+  {"id": "who", "name": "WHO", "type": "browser", "engine": "taleo", "kind": "V", "url": "https://careers.who.int/careersection/ex/jobsearch.ftl"},
+  {"id": "iaea", "name": "IAEA", "type": "browser", "engine": "taleo", "kind": "V", "url": "https://iaea.taleo.net/careersection/ex/jobsearch.ftl"},
+  {"id": "undp", "name": "UNDP", "type": "browser", "engine": "oracle", "kind": "V", "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs", "api": "https://estm.fa.em2.oraclecloud.com", "site": "CX_1", "job_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/%s"},
+  {"id": "gcf", "name": "Green Climate Fund", "type": "browser", "engine": "oracle", "kind": "V", "url": "https://jobs.greenclimate.fund/en/sites/CX_1001/jobs", "api": "https://iaayou.fa.ocs.oraclecloud.com", "site": "CX_1001", "job_url": "https://jobs.greenclimate.fund/en/sites/CX_1001/job/%s"},
+  {"id": "wfp", "name": "WFP", "type": "browser", "engine": "workday", "kind": "V", "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings", "api": "/wday/cxs/wfp/job_openings/jobs", "job_base": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings"},
+  {"id": "imf", "name": "IMF", "type": "browser", "engine": "workday", "kind": "V", "url": "https://imf.wd5.myworkdayjobs.com/IMF", "api": "/wday/cxs/imf/IMF/jobs", "job_base": "https://imf.wd5.myworkdayjobs.com/en-US/IMF"},
+  {"id": "unicef", "name": "UNICEF", "type": "browser", "engine": "dom", "kind": "V", "url": "https://jobs.unicef.org/jobs/search", "pattern": "jobs\\.unicef\\.org/jobs/(?!search)[a-z0-9-]{15,}$"},
+  {"id": "unops", "name": "UNOPS", "type": "browser", "engine": "dom", "kind": "V", "url": "https://careers.unops.org/careersmarketplace/SearchJobs", "pattern": "/JobDetail/"},
+  {"id": "unfpa", "name": "UNFPA", "type": "browser", "engine": "dom", "kind": "V", "url": "https://www.unfpa.org/jobs", "pattern": "unfpa\\.org/jobs/(?!contract-types|FAQS|why-UNFPA|dei)[A-Za-z0-9%_-]{12,}$"},
+  {"id": "giz", "name": "GIZ", "type": "browser", "engine": "dom", "kind": "V", "url": "https://jobs.giz.de/index.php?ac=search_result&language=2", "pattern": "ac=jobad&id=\\d+"}
 ]
