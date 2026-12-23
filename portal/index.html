@@ -129,6 +129,7 @@ button,input,textarea{font:inherit;color:inherit}
 .drop .note{display:block;margin-top:4px}
 .drop.over{border-color:var(--accent);background:var(--accent-soft)}
 .drop input{display:none}
+.demoline{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
 .or{display:flex;align-items:center;gap:14px;margin:20px 0 0;font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
 .opt{display:flex;align-items:center;gap:10px;margin:18px 0 8px;font-weight:600;color:var(--navy)}
@@ -156,6 +157,7 @@ textarea{min-height:120px;resize:vertical}
     <span class="note muted" id="parseStatus"></span>
   </div>
   <p class="err" id="parseErr" aria-live="polite"></p>
+  <p class="demoline" id="demoLine" hidden>No Claude account, or just want a quick look? <button class="linkbtn" id="demoBtn" type="button">See an example with a sample profile</button></p>
 </section>
 
 <style>
@@ -346,7 +348,7 @@ const DIRECTORY = [
   {name:'Asian Development Bank', about:'Asia and the Pacific. Consultants register in the bank system.', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'}
 ];
 
-const S = { showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Main', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
+const S = { demo: null, isDemo: false, showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Main', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
 let db = null, uid = null, sample = null;
 
 const daysLeft = d => { if (!d) return null; const ms = new Date(d + 'T23:59:59') - new Date(); return Math.ceil(ms / 864e5); };
@@ -448,7 +450,8 @@ function renderWho() {
   const box = $('who'); box.replaceChildren(); if (!S.profile) { box.hidden = true; return; }
   box.hidden = false;
   const p = S.profile, bits = [p.years ? p.years + ' years of experience' : '', (p.languages || []).join(', '), p.citizenship ? 'citizenship: ' + p.citizenship : ''].filter(Boolean).join(' · ');
-  box.append(el('span', '', 'Matching for: ' + (p.themes || []).slice(0, 4).join(', ') + (bits ? ' · ' + bits : '')));
+  box.append(el('span', '', (S.isDemo ? 'Example for a fictional sample profile, not your CV: ' : 'Matching for: ') + (p.themes || []).slice(0, 4).join(', ') + (bits ? ' · ' + bits : '')));
+  if (S.isDemo) return;
   const b = el('button', 'linkbtn', S.showProfile ? 'Close' : 'Edit'); b.type = 'button';
   b.onclick = () => { S.showProfile = !S.showProfile; renderAll(); if (S.showProfile) fillProfileForm(); };
   box.append(b);
@@ -460,10 +463,10 @@ function renderMore() {
   sug.forEach(s => { const o = DIRECTORY.find(d => d.name === s.name); if (!o) return; const c = el('div', 'org'); c.append(el('h3', '', o.name), el('p', '', s.reason || o.about)); const a = el('a', '', 'Careers page'); a.href = o.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); box.append(c); });
 }
 
-function renderAll() { fixNames(); $('profileSec').hidden = !(S.profile && S.showProfile); renderWho(); setSteps(); renderModes(); renderFeed(); renderMore(); }
+function renderAll() { fixNames(); $('demoLine').hidden = !S.demo; $('profileSec').hidden = !(S.profile && S.showProfile); renderWho(); setSteps(); renderModes(); renderFeed(); renderMore(); }
 
 let saveT = null;
-function save() { if (!db || !uid || !S.profile) return; clearTimeout(saveT); saveT = setTimeout(() => { db.doc('data/users/' + uid + '/profile').set({ profile: S.profile, modes: S.modes, active: S.active, results: S.results, suggest: S.suggest || [] }).catch(() => {}); }, 600); }
+function save() { if (!db || !uid || !S.profile || S.isDemo) return; clearTimeout(saveT); saveT = setTimeout(() => { db.doc('data/users/' + uid + '/profile').set({ profile: S.profile, modes: S.modes, active: S.active, results: S.results, suggest: S.suggest || [] }).catch(() => {}); }, 600); }
 
 async function readFile(file) {
   const name = file.name.toLowerCase();
@@ -486,7 +489,7 @@ async function onFile(file) {
 
 const cap = name => (window.claude && typeof window.claude.use === 'function') ? window.claude.use(name) : Promise.resolve(null);
 const within = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]);
-const why = e => e && e.message === 'nosample' ? 'The page waited over a minute for access to Claude and did not get it. Check that you are signed in to Claude in this browser and press the button again. If that does not help, open the portal in the Claude app.' : 'Something went wrong' + (e && (e.code || e.message) ? ' (' + String(e.code || e.message).slice(0, 120) + ')' : '') + '. Please try again in a minute.';
+const why = e => e && e.message === 'nosample' ? 'The page waited over a minute for access to Claude and did not get it. Check that you are signed in to Claude in this browser and press the button again. If that does not help, open the portal in the Claude app. To see how matching looks without Claude, press "See an example with a sample profile".' : 'Something went wrong' + (e && (e.code || e.message) ? ' (' + String(e.code || e.message).slice(0, 120) + ')' : '') + '. Please try again in a minute.';
 function pickJson(text) {
   const t = String(text || ''); const a = t.search(/[\[{]/); const b = Math.max(t.lastIndexOf(']'), t.lastIndexOf('}'));
   if (a < 0 || b <= a) throw new Error('Claude replied in an unexpected format');
@@ -508,7 +511,7 @@ async function parseProfile() {
   try {
     const p = await askJson('You are parsing a CV for a portal that matches people to jobs in international organizations. Extract the profile of the person from the text below. Do not invent anything: if data is missing, leave an empty string or an empty array. The text may be in any language; write your output in English. Reply ONLY with a JSON object with fields: summary (3-4 sentences in English, third person, about the main experience), themes (array of 6-12 short topics and skills in English), languages (array of languages in English, only those named in the text), years (number of years of professional experience), citizenship (country of citizenship in English or empty string), homeCountry (country of residence in English or empty string).\n\nTEXT:\n' + text.slice(0, 14000));
     S.profile = { summary: String(p.summary || ''), themes: Array.isArray(p.themes) ? p.themes.map(String) : [], languages: Array.isArray(p.languages) ? p.languages.map(String) : [], years: Number(p.years) || 0, citizenship: String(p.citizenship || ''), nationalCountries: [p.citizenship || p.homeCountry].filter(Boolean).map(String), onsite: false, source: text.slice(0, 6000) };
-    S.results = {}; S.suggest = null;
+    S.results = {}; S.suggest = null; S.isDemo = false;
     fillProfileForm(); renderAll(); save();
     $('parseStatus').textContent = 'Profile ready, matching postings now. Results will appear below.';
     $('feedSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -625,6 +628,7 @@ $('tabA').addEventListener('click', () => { S.tab = 'A'; renderFeed(); });
 $('tabV').addEventListener('click', () => { S.tab = 'V'; renderFeed(); });
 $('tabR').addEventListener('click', () => { S.tab = 'R'; renderFeed(); renderReview(); });
 $('rvBtn').addEventListener('click', runReview);
+$('demoBtn').addEventListener('click', () => { if (!S.demo) return; S.isDemo = true; S.profile = JSON.parse(JSON.stringify(S.demo.profile)); S.results = { [S.active]: JSON.parse(JSON.stringify(S.demo.results)) }; S.suggest = null; S.showProfile = false; S.tab = 'A'; $('parseErr').textContent = ''; renderAll(); $('feedSec').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 ['pThemes','pLangs','pCitizen'].forEach(id => $(id).addEventListener('change', () => { readProfileForm(); renderModes(); save(); }));
 
 const hot = window.claude?.hot;
@@ -641,11 +645,11 @@ renderAll();
     db = await use('db');
     if (db) {
       const col = await db.collection('catalog').get(); const items = [];
-      (col.docs || []).forEach(s => { const d = s.data() || {}; if (Array.isArray(d.items)) items.push(...d.items); if (d.updated) S.updated = String(d.updated); });
+      (col.docs || []).forEach(s => { const d = s.data() || {}; if (Array.isArray(d.items)) items.push(...d.items); if (d.updated) S.updated = String(d.updated); if (d.demo && d.demo.profile && d.demo.results) S.demo = JSON.parse(JSON.stringify(d.demo)); });
       S.listings = items;
     }
   } catch (e) {}
-  clearTimeout(timer); S.loaded = true; renderFeed();
+  clearTimeout(timer); S.loaded = true; renderAll();
   try {
     const user = await use('user'); uid = user ? await user.id() : null;
     if (db && uid) { const ps = await db.doc('data/users/' + uid + '/profile').get(); if (ps.exists) { const d = ps.data(); if (d.profile) { S.profile = JSON.parse(JSON.stringify(d.profile)); S.modes = JSON.parse(JSON.stringify(d.modes || S.modes)); S.active = d.active || S.modes[0].id; S.results = JSON.parse(JSON.stringify(d.results || {})); S.suggest = JSON.parse(JSON.stringify(d.suggest || [])); fillProfileForm(); renderAll(); } } }
