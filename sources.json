@@ -4,5 +4,18 @@
   {"id": "unido_consult", "name": "UNIDO", "type": "successfactors", "kind": "A", "url": "https://careers.unido.org/go/Consultancy-Opportunities/8954355"},
   {"id": "unido_staff", "name": "UNIDO", "type": "successfactors", "kind": "V", "url": "https://careers.unido.org/search/?q="},
   {"id": "ebrd", "name": "EBRD", "type": "successfactors", "kind": "V", "url": "https://jobs.ebrd.com/search/?q="},
-  {"id": "undp_notices", "name": "UNDP", "type": "undp_notices", "kind": "A", "url": "https://procurement-notices.undp.org/"}
+  {"id": "undp_notices", "name": "UNDP", "type": "undp_notices", "kind": "A", "url": "https://procurement-notices.undp.org/"},
+  {"id": "unesco", "name": "UNESCO", "type": "successfactors", "kind": "V", "url": "https://careers.unesco.org/search/?q="},
+  {"id": "ilo", "name": "ILO", "type": "successfactors", "kind": "V", "url": "https://jobs.ilo.org/search/?q="},
+  {"id": "itu", "name": "ITU", "type": "successfactors", "kind": "V", "url": "https://jobs.itu.int/search/?q="},
+  {"id": "iadb", "name": "Inter-American Development Bank", "type": "successfactors", "kind": "V", "url": "https://jobs.iadb.org/search/?q="},
+  {"id": "au", "name": "African Union", "type": "successfactors", "kind": "V", "url": "https://jobs.au.int/search/?q="},
+  {"id": "icrc", "name": "ICRC", "type": "successfactors", "kind": "V", "url": "https://careers.icrc.org/search/?q="},
+  {"id": "giz", "name": "GIZ", "type": "successfactors", "kind": "V", "url": "https://jobs.giz.de/search/?q="},
+  {"id": "enabel", "name": "Enabel", "type": "successfactors", "kind": "V", "url": "https://jobs.enabel.be/search/?q="},
+  {"id": "gcf", "name": "Green Climate Fund", "type": "successfactors", "kind": "V", "url": "https://jobs.greenclimate.fund/search/?q="},
+  {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="},
+  {"id": "ifad", "name": "IFAD", "type": "successfactors", "kind": "V", "url": "https://job.ifad.org/search/?q="},
+  {"id": "kfw", "name": "KfW", "type": "successfactors", "kind": "V", "url": "https://jobs.kfw.de/search/?q="},
+  {"id": "afdb_consult", "name": "African Development Bank", "type": "afdb", "kind": "A", "url": "https://www.afdb.org/en/about-us/careers/current-vacancies/consultants"}
 ]

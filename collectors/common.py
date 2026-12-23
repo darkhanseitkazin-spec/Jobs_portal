@@ -6,8 +6,32 @@ UA = "JobsPortalCollector/0.1 (+https://github.com/darkhanseitkazin-spec/Jobs_po
 S = requests.Session()
 S.headers.update({"User-Agent": UA, "Accept-Language": "en"})
 
+from urllib import robotparser
+from urllib.parse import urlsplit
+_ROBOTS = {}
+
+def allowed(url):
+    """Respect robots.txt: if the site disallows this path for our agent, we do not fetch it."""
+    parts = urlsplit(url)
+    host = parts.scheme + "://" + parts.netloc
+    if host not in _ROBOTS:
+        rp = robotparser.RobotFileParser()
+        try:
+            r = S.get(host + "/robots.txt", timeout=20)
+            if r.status_code == 200 and "<html" not in r.text[:300].lower():
+                rp.parse(r.text.splitlines())
+            else:
+                rp = None
+        except Exception:
+            rp = None
+        _ROBOTS[host] = rp
+    rp = _ROBOTS[host]
+    return True if rp is None else rp.can_fetch(UA, url)
+
 def get(url, **kw):
-    """Polite GET: one request per second, 3 tries."""
+    """Polite GET: one request per second, 3 tries, robots.txt respected."""
+    if not allowed(url):
+        raise RuntimeError("robots.txt disallows " + url)
     last = None
     for i in range(3):
         try:
