@@ -4,7 +4,6 @@
   {"id": "unido_consult", "name": "UNIDO", "type": "successfactors", "kind": "A", "url": "https://careers.unido.org/go/Consultancy-Opportunities/8954355"},
   {"id": "unido_staff", "name": "UNIDO", "type": "successfactors", "kind": "V", "url": "https://careers.unido.org/search/?q="},
   {"id": "ebrd", "name": "EBRD", "type": "successfactors", "kind": "V", "url": "https://jobs.ebrd.com/search/?q="},
-  {"id": "undp_notices", "name": "UNDP", "type": "undp_notices", "kind": "A", "url": "https://procurement-notices.undp.org/"},
   {"id": "unesco", "name": "UNESCO", "type": "successfactors", "kind": "V", "url": "https://careers.unesco.org/search/?q="},
   {"id": "ilo", "name": "ILO", "type": "successfactors", "kind": "V", "url": "https://jobs.ilo.org/search/?q="},
   {"id": "itu", "name": "ITU", "type": "successfactors", "kind": "V", "url": "https://jobs.itu.int/search/?q="},
