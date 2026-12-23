@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 08:46 UTC",
+ "updated": "2026-12-23 09:41 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -45,9 +45,113 @@
    "id": "undp_notices",
    "name": "UNDP",
    "type": "undp_notices",
-   "ok": true,
+   "ok": false,
    "count": 67,
+   "error": "RuntimeError: robots.txt disallows https://procurement-notices.undp.org/"
+  },
+  {
+   "id": "unesco",
+   "name": "UNESCO",
+   "type": "successfactors",
+   "ok": true,
+   "count": 86,
    "error": ""
+  },
+  {
+   "id": "ilo",
+   "name": "ILO",
+   "type": "successfactors",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "itu",
+   "name": "ITU",
+   "type": "successfactors",
+   "ok": true,
+   "count": 55,
+   "error": ""
+  },
+  {
+   "id": "iadb",
+   "name": "Inter-American Development Bank",
+   "type": "successfactors",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "au",
+   "name": "African Union",
+   "type": "successfactors",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "icrc",
+   "name": "ICRC",
+   "type": "successfactors",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "giz",
+   "name": "GIZ",
+   "type": "successfactors",
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: GET failed https://jobs.giz.de/search/?q=: HTTP 404"
+  },
+  {
+   "id": "enabel",
+   "name": "Enabel",
+   "type": "successfactors",
+   "ok": true,
+   "count": 15,
+   "error": ""
+  },
+  {
+   "id": "gcf",
+   "name": "Green Climate Fund",
+   "type": "successfactors",
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: GET failed https://jobs.greenclimate.fund/search/?q=: HTTP 500"
+  },
+  {
+   "id": "isdb",
+   "name": "Islamic Development Bank",
+   "type": "successfactors",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "ifad",
+   "name": "IFAD",
+   "type": "successfactors",
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: GET failed https://job.ifad.org/search/?q=: HTTP 403"
+  },
+  {
+   "id": "kfw",
+   "name": "KfW",
+   "type": "successfactors",
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: GET failed https://jobs.kfw.de/search/?q=: HTTP 404"
+  },
+  {
+   "id": "afdb_consult",
+   "name": "African Development Bank",
+   "type": "afdb",
+   "ok": false,
+   "count": 0,
+   "error": "RuntimeError: GET failed https://www.afdb.org/en/about-us/careers/current-vacancies/consultants: HTTP 403"
   }
  ]
 }
