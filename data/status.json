@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:58 UTC",
+ "updated": "2026-12-23 10:01 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -46,7 +46,7 @@
    "name": "UNESCO",
    "type": "successfactors",
    "ok": true,
-   "count": 86,
+   "count": 5,
    "error": ""
   },
   {
@@ -86,16 +86,8 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "giz",
-   "name": "GIZ",
-   "type": "successfactors",
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: GET failed https://jobs.giz.de/search/?q=: HTTP 404"
+   "count": 89,
+   "error": ""
   },
   {
    "id": "enabel",
@@ -106,96 +98,16 @@
    "error": ""
   },
   {
-   "id": "gcf",
-   "name": "Green Climate Fund",
-   "type": "successfactors",
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: GET failed https://jobs.greenclimate.fund/search/?q=: HTTP 500"
-  },
-  {
    "id": "isdb",
    "name": "Islamic Development Bank",
    "type": "successfactors",
    "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
+   "count": 6,
+   "error": ""
   },
   {
-   "id": "ifad",
-   "name": "IFAD",
-   "type": "successfactors",
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: GET failed https://job.ifad.org/search/?q=: HTTP 403"
-  },
-  {
-   "id": "kfw",
-   "name": "KfW",
-   "type": "successfactors",
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: GET failed https://jobs.kfw.de/search/?q=: HTTP 404"
-  },
-  {
-   "id": "afdb_consult",
-   "name": "African Development Bank",
-   "type": "afdb",
-   "ok": false,
-   "count": 0,
-   "error": "RuntimeError: GET failed https://www.afdb.org/en/about-us/careers/current-vacancies/consultants: HTTP 403"
-  },
-  {
-   "id": "p_ilo",
-   "name": "p_ilo",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_iadb",
-   "name": "p_iadb",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_au",
-   "name": "p_au",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_icrc",
-   "name": "p_icrc",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_isdb",
-   "name": "p_isdb",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_adb",
-   "name": "p_adb",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_giz",
-   "name": "p_giz",
+   "id": "p_unops",
+   "name": "p_unops",
    "type": "probe",
    "ok": true,
    "count": 0,
@@ -210,72 +122,8 @@
    "error": "0 items parsed"
   },
   {
-   "id": "p_unops",
-   "name": "p_unops",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_who",
-   "name": "p_who",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_unhcr",
-   "name": "p_unhcr",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_gcf",
-   "name": "p_gcf",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_fao",
-   "name": "p_fao",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_afdb",
-   "name": "p_afdb",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_ungm",
-   "name": "p_ungm",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_wfp",
-   "name": "p_wfp",
-   "type": "probe",
-   "ok": true,
-   "count": 0,
-   "error": "0 items parsed"
-  },
-  {
-   "id": "p_imf",
-   "name": "p_imf",
+   "id": "p_giz",
+   "name": "p_giz",
    "type": "probe",
    "ok": true,
    "count": 0,
