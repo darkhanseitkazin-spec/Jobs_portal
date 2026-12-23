@@ -20,7 +20,7 @@
   {"id": "wfp", "name": "WFP", "type": "browser", "engine": "workday", "kind": "V", "url": "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings", "api": "/wday/cxs/wfp/job_openings/jobs", "job_base": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings"},
   {"id": "imf", "name": "IMF", "type": "browser", "engine": "workday", "kind": "V", "url": "https://imf.wd5.myworkdayjobs.com/IMF", "api": "/wday/cxs/imf/IMF/jobs", "job_base": "https://imf.wd5.myworkdayjobs.com/en-US/IMF"},
   {"id": "unicef", "name": "UNICEF", "type": "browser", "engine": "dom", "kind": "V", "url": "https://jobs.unicef.org/jobs/search", "pattern": "jobs\\.unicef\\.org/jobs/(?!search)[a-z0-9-]{15,}$"},
-  {"id": "unops", "name": "UNOPS", "type": "browser", "engine": "dom", "kind": "V", "url": "https://careers.unops.org/careersmarketplace/SearchJobs", "pattern": "/JobDetail/"},
+  {"id": "unops", "name": "UNOPS", "type": "browser", "engine": "dom", "kind": "V", "url": "https://careers.unops.org/careersmarketplace/SearchJobs", "pattern": "/JobDetail/", "card_date": "deadline"},
   {"id": "unfpa", "name": "UNFPA", "type": "browser", "engine": "dom", "kind": "V", "url": "https://www.unfpa.org/jobs", "pattern": "unfpa\\.org/jobs/(?!contract-types|FAQS|why-UNFPA|dei)[A-Za-z0-9%_-]{12,}$"},
-  {"id": "giz", "name": "GIZ", "type": "browser", "engine": "dom", "kind": "V", "url": "https://jobs.giz.de/index.php?ac=search_result&language=2", "pattern": "ac=jobad&id=\\d+"}
+  {"id": "giz", "name": "GIZ", "type": "browser", "engine": "dom", "kind": "V", "url": "https://jobs.giz.de/index.php?ac=search_result&language=2", "pattern": "ac=jobad&id=\\d+", "card_date": "deadline"}
 ]

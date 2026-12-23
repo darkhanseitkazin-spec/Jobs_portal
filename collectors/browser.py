@@ -128,7 +128,7 @@ def _sf_api(src, page, note):
         data = _call(page, base + "/services/recruiting/v1/jobs", "POST", body)
         rows = data.get("jobSearchResult") or []
         if n == 0:
-            note.append("top keys: %s" % sorted(k for k in data if k != "jobSearchResult"))
+            note.append("totalJobs: %s" % data.get("totalJobs"))
             note.append("first: " + json.dumps(rows[:1], ensure_ascii=False)[:1500])
         new = 0
         for row in rows:
@@ -241,12 +241,13 @@ def _oracle(src, page, note):
 
 def _workday(src, page, note):
     base = _origin(src["url"])
-    out, seen = [], set()
+    out, seen, total = [], set(), 0
     for off in range(0, 1000, 20):
         data = _call(page, base + src["api"], "POST", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": ""})
         rows = data.get("jobPostings") or []
         if off == 0:
-            note.append("total: %s" % data.get("total"))
+            total = data.get("total") or 0
+            note.append("total: %s" % total)
             note.append("first: " + json.dumps(rows[:1], ensure_ascii=False)[:800])
         new = 0
         for r in rows:
@@ -259,7 +260,7 @@ def _workday(src, page, note):
                      " ".join(str(x) for x in (r.get("bulletFields") or [])[1:]))
             if it:
                 out.append(it)
-        if not new or len(seen) >= (data.get("total") or 0):
+        if not new or (total and len(seen) >= total):
             break
     note.append("raw rows: %d" % len(seen))
     return out
@@ -275,9 +276,9 @@ CARDS = """(pat) => { const re = new RegExp(pat, 'i'); const out = [];
     out.push([a.href, t, (c.innerText || '').replace(/\\s+/g, ' ').slice(0, 600)]);
   } return out; }"""
 NEXT = ["a[rel=next]", "a[aria-label*='next' i]", "button[aria-label*='next' i]", "li.next a", "a.next", "a:has-text('Next')",
-        "button:has-text('Next')", "a:has-text('Nächste')", "button:has-text('Load more')", "button:has-text('Show more')",
+        "button:has-text('Next')", "[title*='next page' i]", "[aria-label*='next page' i]", "text=/^\\s*Next page\\s*$/i", "a:has-text('Nächste')", "button:has-text('Load more')", "button:has-text('Show more')",
         "a:has-text('Load more')", "a:has-text('View more')"]
-CLOSE = re.compile(r"(closing date|post end date|end date|deadline|apply by|closes on|application period|apply before)\W{0,6}(.{0,45})", re.I)
+CLOSE = re.compile(r"(closing date|closing at|post end date|end date|deadline|apply by|closes on|application period|apply before)\W{0,6}(.{0,45})", re.I)
 PLACE = re.compile(r"(duty station\(s\)|duty station|location)\W{0,4}(.{0,60}?)(?= seniority| staff grade| contract| post end| closing| apply|$)", re.I)
 
 
@@ -296,8 +297,13 @@ def _dom(src, page, note):
             m = CLOSE.search(card)
             deadline = parse_date(m.group(2)) if m else ""
             p = PLACE.search(card)
+            rest = card.replace(title, " ", 1)
+            if not deadline and src.get("card_date") == "deadline":
+                nm = re.search(r"\b\d{1,2}/\d{1,2}/\d{2,4}\b", rest)
+                deadline = parse_date(rest) or (_num_date(nm.group(0), "en_US") if nm else "")
+            place = p.group(2).strip() if p else (rest.split("\u2022")[0].strip()[:80] if "\u2022" in rest else "")
             jid = re.sub(r"[^A-Za-z0-9]+", "-", href.rstrip("/").rsplit("/", 1)[-1].split("id=")[-1])[-60:]
-            it = _mk(src, jid, title, href, p.group(2).strip() if p else "", deadline, card.replace(title, " ")[:300])
+            it = _mk(src, jid, title, href, place, deadline, rest[:300])
             if it:
                 out.append(it)
         if not new:
