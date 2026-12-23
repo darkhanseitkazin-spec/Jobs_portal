@@ -4,31 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Подбор вакансий и ассайнментов</title>
-<meta name="claude:search" content="Портал подбора консультантских заданий и вакансий в международных организациях. Человек загружает резюме или пишет о себе, проверяет профиль и получает список объявлений с процентом схожести, объяснением и советом, подаваться или нет. Светлая спокойная страница с карточками объявлений, тремя шагами и переключателем режимов. Job matching, consultancy assignments, World Bank procurement notices.">
+<meta name="claude:search" content="Jobs Assignment: institutional landing page with live counts of open postings, then a search view. Портал подбора консультантских заданий и вакансий в международных организациях. Человек загружает резюме или пишет о себе, проверяет профиль и получает список объявлений с процентом схожести, объяснением и советом, подаваться или нет. Светлая спокойная страница с карточками объявлений, тремя шагами и переключателем режимов. Job matching, consultancy assignments, World Bank procurement notices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Onest:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
-/* layout: one calm column, three numbered steps on top, cards below; teal accent, semantic colours only on verdicts */
-:root{--bg:#f3f6f5;--surface:#ffffff;--ink:#13211f;--muted:#5a6a67;--line:#d9e1df;--accent:#0b6b5d;--accent-soft:#dcf0eb;--good:#1c7a3e;--good-soft:#e2f3e6;--warn:#9a5b00;--warn-soft:#fbeed3;--bad:#a2382a;--bad-soft:#f9e3df;--display:"Onest","Golos Text",system-ui,sans-serif;--body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1716;--surface:#17211f;--ink:#e8efed;--muted:#9aaba7;--line:#2b3936;--accent:#5fd0bb;--accent-soft:#16332e;--good:#6fd08e;--good-soft:#17301f;--warn:#f0b65a;--warn-soft:#33270f;--bad:#f09283;--bad-soft:#361b17}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1716;--surface:#17211f;--ink:#e8efed;--muted:#9aaba7;--line:#2b3936;--accent:#5fd0bb;--accent-soft:#16332e;--good:#6fd08e;--good-soft:#17301f;--warn:#f0b65a;--warn-soft:#33270f;--bad:#f09283;--bad-soft:#361b17}
+/* layout: institutional two-view page: editorial landing, then a workspace with CV input and ranked rows; navy ink, one restrained blue for actions, hairlines, near-square corners */
+:root{color-scheme:light;--bg:#FFFFFF;--surface:#FFFFFF;--panel:#F5F7FA;--ink:#0F172A;--navy:#051C2C;--muted:#475569;--line:#D9E1E8;--accent:#0066B2;--accent-soft:#E6F0F8;--good:#166534;--good-soft:#E7F3EA;--warn:#92400E;--warn-soft:#FBF0DD;--bad:#9F2D2D;--bad-soft:#F9E6E6;--display:"Source Serif 4",Georgia,"Times New Roman",serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 main{max-width:860px;margin:0 auto;padding:28px 18px 80px;display:flex;flex-direction:column;gap:22px}
-h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.2}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.2;color:var(--navy);font-weight:600}
+.panel,.btn,.drop,textarea,input,.row,.row summary:hover,.org,.chip,.who,.steps li,.verdict,.tag,.empty{border-radius:3px!important}
+[hidden]{display:none!important}
 button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
 .muted{color:var(--muted)}
-.btn{background:var(--accent);color:var(--surface);border:0;border-radius:10px;padding:11px 18px;font-weight:600;cursor:pointer}
+.btn{background:var(--accent);color:#FFFFFF;border:0;border-radius:10px;padding:11px 18px;font-weight:600;cursor:pointer}
 .btn[disabled]{opacity:.5;cursor:default}
 .btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main>
+<style>
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 28px;border-bottom:1px solid var(--line);background:var(--surface)}
+.brand{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;color:var(--navy);text-decoration:none}
+.brand i{display:inline-block;width:14px;height:14px;background:var(--navy)}
+.navlinks{display:flex;gap:22px;align-items:center;font-size:14px}
+.navlinks a{color:var(--muted);text-decoration:none}
+.navlinks a.cta{border:1px solid var(--navy);color:var(--navy);padding:6px 12px;border-radius:2px}
+.home{max-width:1040px;margin:0 auto;padding:0 28px 64px}
+.hero{padding:64px 0 48px;max-width:760px}
+.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:600}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.12;margin:16px 0 18px;font-weight:400}
+.hero p{font-size:17px;line-height:1.6;color:var(--muted);max-width:56ch;margin:0 0 28px}
+.hero .btn{font-size:16px;padding:13px 22px;border-radius:2px}
+.hero .sub{display:inline-block;margin-left:18px;color:var(--accent);font-size:15px;text-decoration:none}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.metrics div{padding:20px 22px;border-right:1px solid var(--line)}
+.metrics div:last-child{border-right:0}
+.metrics b{display:block;font:400 34px var(--display);color:var(--navy);font-variant-numeric:tabular-nums}
+.metrics span{font-size:13px;color:var(--muted)}
+.covered{padding:14px 0;font-size:13.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+.hiw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:32px 0 0}
+.hiw small{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:600}
+.hiw h3{font:600 16px var(--body);margin:6px 0 6px}
+.hiw p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.foot2{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media (max-width:720px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics div:nth-child(2){border-right:0}.metrics div:nth-child(-n+2){border-bottom:1px solid var(--line)}.hiw{grid-template-columns:1fr}.navlinks a:not(.cta){display:none}.hero .sub{display:block;margin:14px 0 0}}
+</style>
+<nav class="nav">
+  <a class="brand" href="#home"><i></i>JOBS ASSIGNMENT</a>
+  <div class="navlinks"><a href="#coverage">Coverage</a><a href="#method">Methodology</a><a class="cta" href="#search">Go to search</a></div>
+</nav>
+<section class="home" id="homeView">
+  <div class="hero">
+    <div class="eyebrow">INTERNATIONAL DEVELOPMENT INTELLIGENCE</div>
+    <h1>Official vacancies and consultancy assignments, matched to your expertise.</h1>
+    <p>Built for individual specialists, consultants and policy advisers working in international development. The portal reads open postings from official institutional sources and shows where you fit, with the reasons.</p>
+    <a class="btn" href="#search" style="text-decoration:none;display:inline-block">Find matching opportunities &rarr;</a>
+    <a class="sub" href="#coverage">Explore covered organizations</a>
+  </div>
+  <div class="metrics" id="today" aria-live="polite">
+    <div><b id="tA">&hellip;</b><span>Individual consultancies</span></div>
+    <div><b id="tV">&hellip;</b><span>Staff vacancies</span></div>
+    <div><b id="tO">&hellip;</b><span>Official sources</span></div>
+    <div><b>Daily</b><span id="tWhen">Counting open postings</span></div>
+  </div>
+  <div class="covered" id="coverage">World Bank &middot; UN Secretariat, UNEP, UN-Habitat, UNCTAD, OCHA, OHCHR, regional commissions &middot; UNESCO &middot; ITU &middot; UNIDO &middot; EBRD &middot; Islamic Development Bank &middot; ICRC &middot; Enabel</div>
+  <div class="hiw" id="method">
+    <div><small>01</small><h3>Direct official sourcing</h3><p>Postings come from the institutions' own portals, collected once a day. Every result links to the official page. Sites that forbid automated access are not collected.</p></div>
+    <div><small>02</small><h3>Sector-aware matching</h3><p>Grades, nationality rules, donor experience and working languages are checked before any score is given.</p></div>
+    <div><small>03</small><h3>Transparent rationale</h3><p>Each score comes with what matched and what is missing. It measures fit with the requirements. It is not a forecast of the outcome.</p></div>
+  </div>
+  <div class="foot2">Independent discovery portal. It links directly to official institutional sources and is not affiliated with them.</div>
+</section>
+<main id="appView" hidden>
 
 <style>
 .top h1{font-size:30px;font-weight:700}
@@ -43,14 +96,6 @@ button,input,textarea{font:inherit;color:inherit}
 .steps li.now{border-color:var(--accent)}
 </style>
 <header class="top">
-  <h1>Подбор вакансий и ассайнментов</h1>
-  <p class="muted">Расскажи о себе один раз. Портал сам прочитает открытые объявления международных организаций и покажет, где у тебя хорошие шансы и почему.</p>
-  <div class="today" id="today" aria-live="polite">
-    <span><b id="tA">…</b>ассайнментов</span>
-    <span><b id="tV">…</b>вакансий</span>
-    <span><b id="tO">…</b>организаций</span>
-    <span class="when muted" id="tWhen">считаю открытые объявления</span>
-  </div>
   <ol class="steps" id="steps">
     <li id="st1" class="now"><b>1</b><span>Резюме или пара абзацев о себе</span></li>
     <li id="st2"><b>2</b><span>Портал сам сравнит тебя с базой</span></li>
@@ -60,11 +105,11 @@ button,input,textarea{font:inherit;color:inherit}
 
 <style>
 .about h2,.profile h2,.feed h2,.more h2,.how h2{font-size:20px;font-weight:700;margin-bottom:6px}
-.drop{margin-top:14px;border:1.5px dashed var(--line);border-radius:12px;padding:18px;text-align:center;cursor:pointer;background:var(--bg)}
+.drop{margin-top:14px;border:1.5px dashed #9FB0C0;border-radius:12px;padding:18px;text-align:center;cursor:pointer;background:var(--panel)}
 .drop.over{border-color:var(--accent);background:var(--accent-soft)}
 .drop input{display:none}
 .or{margin:12px 0 8px;font-size:14px}
-textarea,input[type=text],input[type=number]{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea,input[type=text],input[type=number]{width:100%;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 textarea{min-height:120px;resize:vertical}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
 .note{font-size:14px;margin:0}
@@ -94,7 +139,7 @@ textarea{min-height:120px;resize:vertical}
 .grid small{font-weight:400;color:var(--muted)}
 .check{flex-direction:row!important;align-items:center;gap:8px!important}
 .modes{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
 .chip.on{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}
 .modeBox{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
 .modeBox h3{font-size:16px}
@@ -142,7 +187,7 @@ textarea{min-height:120px;resize:vertical}
 .row[open]{border-color:var(--accent)}
 .row summary{display:grid;grid-template-columns:52px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:10px 14px;cursor:pointer;list-style:none}
 .row summary::-webkit-details-marker{display:none}
-.row summary:hover{background:var(--bg);border-radius:10px}
+.row summary:hover{background:var(--panel);border-radius:10px}
 .pct{font:700 17px var(--display);font-variant-numeric:tabular-nums}
 .rt b{display:block;font-weight:600;line-height:1.3}
 .ro{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
@@ -158,14 +203,14 @@ textarea{min-height:120px;resize:vertical}
 .ring.none{background:var(--line);color:var(--muted);font-size:15px}
 .card h3{font-size:17px;font-weight:700}
 .meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:5px}
-.tag{font-size:12.5px;border-radius:6px;padding:2px 8px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tag{font-size:12.5px;border-radius:6px;padding:2px 8px;background:var(--panel);border:1px solid var(--line);color:var(--muted)}
 .why{margin:10px 0 0;font-size:15px}
 .why b{font-weight:600}
 .verdict{display:inline-block;border-radius:8px;padding:3px 10px;font-size:13.5px;font-weight:600;margin-top:10px}
 .v-apply{background:var(--good-soft);color:var(--good)}
 .v-consider{background:var(--accent-soft);color:var(--accent)}
 .v-stretch{background:var(--warn-soft);color:var(--warn)}
-.v-skip{background:var(--bg);color:var(--muted)}
+.v-skip{background:var(--panel);color:var(--muted)}
 .v-block{background:var(--bad-soft);color:var(--bad)}
 .card a{color:var(--accent);font-weight:600;font-size:14.5px}
 .foot{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px}
@@ -353,7 +398,7 @@ function renderFeed() {
   $('tabA').className = 'tab' + (kind === 'A' ? ' on' : ''); $('tabV').className = 'tab' + (kind === 'V' ? ' on' : '');
   const nA = all.filter(l => (l.kind || 'A') === 'A').length, nV = all.length - nA;
   $('cntA').textContent = nA ? '(' + nA + ')' : ''; $('cntV').textContent = nV ? '(' + nV + ')' : '';
-  if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.org)).size; $('tWhen').textContent = all.length ? 'открыто на сегодня, обновлено ' + (S.updated || 'сегодня') : 'объявления не загрузились'; }
+  if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.source || l.org)).size; $('tWhen').textContent = all.length ? 'Updated ' + (S.updated || 'today') : 'Postings did not load'; }
   $('srcAll').textContent = all.length ? all.length + ' открытых, данные от ' + (S.updated || 'сегодня') : 'подключены';
   const cards = $('cards'); cards.replaceChildren(); $('outBox').hidden = true; $('restBox').hidden = true;
   if (!S.loaded) { $('feedSub').textContent = 'Загружаю объявления…'; return; }
@@ -514,6 +559,8 @@ const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ cv: $('cvText').value }));
 hot?.ready?.(d => { if (d && d.cv && !$('cvText').value) $('cvText').value = d.cv; });
 
+function showView() { const app = location.hash === '#search'; $('appView').hidden = !app; $('homeView').hidden = app; if (app) { window.scrollTo(0, 0); return; } const t = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null; if (t && t.id !== 'homeView') t.scrollIntoView({ block: 'start' }); else window.scrollTo(0, 0); }
+addEventListener('hashchange', showView); showView();
 renderAll();
 (async () => {
   const use = cap; const timer = setTimeout(() => { if (!S.loaded) { S.loaded = true; renderFeed(); } }, 10000);
