@@ -1,0 +1,40 @@
+url: https://www.unfpa.org/jobs
+robots_allowed: True
+status: 200
+final_url: https://www.unfpa.org/jobs
+title: Jobs | United Nations Population Fund
+anchors: 299
+job-like links: 28
+Skip to main content -> https://www.unfpa.org/jobs#main-content
+Job search -> https://www.unfpa.org/jobs
+Job contract types -> https://www.unfpa.org/jobs/contract-types
+Job FAQs and resources -> https://www.unfpa.org/jobs/FAQS
+Why UNFPA? -> https://www.unfpa.org/jobs/why-UNFPA
+Admin/Finance Associate G7 | Djibouti CO -> https://www.unfpa.org/jobs/adminfinance-associate-g7-djibouti-co
+CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTI -> https://www.unfpa.org/jobs/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la
+CONSULTANT(E) EXPERT(E) NATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTION D' -> https://www.unfpa.org/jobs/consultante-experte-nationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la
+NATIONAL CONSULTANT : Individual Consultancy to conduct comprehensive Population Situation Analysis (PSA) of G -> https://www.unfpa.org/jobs/national-consultant-individual-consultancy-conduct-comprehensive-population-situation-analysis
+Administrative and Finance Associate, Office of the Executive Director (OED), New York, G-6 -> https://www.unfpa.org/jobs/administrative-and-finance-associate-office-executive-director-oed-new-york-g-6-0
+TEMPORARY APPOINTMENT: Quality Assurance Reporting and Compliance Analyst, Office of Audit and Investigations  -> https://www.unfpa.org/jobs/temporary-appointment-quality-assurance-reporting-and-compliance-analyst-office-audit-and
+National Position: Driver, Abuja, Nigeria - Local Service Contract (LSC) - LSC-2 -> https://www.unfpa.org/jobs/national-position-driver-abuja-nigeria-local-service-contract-lsc-lsc-2
+Individual Consultant: International Legal Expert -> https://www.unfpa.org/jobs/individual-consultant-international-legal-expert
+Individual Consultant: National Legal Expert -> https://www.unfpa.org/jobs/individual-consultant-national-legal-expert
+Individual Consultant: National Evaluation Team Member_Gender Equality and Women’s Empowerment Expert -> https://www.unfpa.org/jobs/individual-consultant-national-evaluation-team-membergender-equality-and-women%E2%80%99s-empowerment
+Individual Consultancy: Comprehensive Cost Estimation and Financial Modeling for Kenya's National Free Sanitar -> https://www.unfpa.org/jobs/individual-consultancy-comprehensive-cost-estimation-and-financial-modeling-kenyas-national
+National Consultant Communications and Media -> https://www.unfpa.org/jobs/national-consultant-communications-and-media
+International Consultant - Emergency Response Coordinator -> https://www.unfpa.org/jobs/international-consultant-emergency-response-coordinator
+Supply Chain, Logistics and Programme Support Assistant -> https://www.unfpa.org/jobs/supply-chain-logistics-and-programme-support-assistant
+NATIONAL POST: Monitoring and Evaluation (M&E) Associate, Yangon, Myanmar, G7, FTA -> https://www.unfpa.org/jobs/national-post-monitoring-and-evaluation-me-associate-yangon-myanmar-g7-fta
+Individual Consultant: International Evaluation Team Leader -> https://www.unfpa.org/jobs/individual-consultant-international-evaluation-team-leader
+CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) EN INFORMATIQUE POUR LE MONTAGE D’UN DOSSIER D’APPEL D'OFFRE EN VUE D -> https://www.unfpa.org/jobs/consultante-experte-internationale-en-informatique-pour-le-montage-d%E2%80%99un-dossier-d%E2%80%99appel-doffre
+CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) EN LOGISTIQUE ET PASSATION DES MARCHÉS POUR L’ÉLABORATION DU DOSSIER  -> https://www.unfpa.org/jobs/consultante-experte-internationale-en-logistique-et-passation-des-march%C3%A9s-pour-l%E2%80%99%C3%A9laboration
+CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LE RENFORC -> https://www.unfpa.org/jobs/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-le
+CONSULTANT(E) EXPERT(E) NATIONAL(E) EN LOGISTIQUE ET PASSATION DES MARCHÉS POUR L’ÉLABORATION DU DOSSIER D’APP -> https://www.unfpa.org/jobs/consultante-experte-nationale-en-logistique-et-passation-des-march%C3%A9s-pour-l%E2%80%99%C3%A9laboration-du
+Finance Consultant -> https://www.unfpa.org/jobs/finance-consultant-0
+Social Media Specialist -> https://www.unfpa.org/jobs/social-media-specialist-0
+UNFPA Privacy Notice -> https://www.unfpa.org/unfpa-privacy-notice
+--- json calls (2) ---
+GET https://www.unfpa.org/api/fru-us-redirects [6361] post= :: {"form":{"yemen":"https:\/\/www.usaforunfpa.org\/donate\/?form=FUNSUEGPBPD","sudan-appeal":"https:\/\/www.usaforunfpa.org\/?form=FUNMAZZQXLZ","gazaappeal":"https:\/\/www.usaforunfpa.org\/gaza\/?form=FUNLHNSALBG","funtxvdcmbm":"https:\/\/www.usaforunfpa.org\/donate\/?form=FUNSUEGPBPD"},"element":{"xbkzglpp":"https:\/\/www.usaforunfpa.org\/unfpas-work\/humanitarian-response\/?form=FUNVDBWPPFN","xnpqpnns":"https:\/\/www.usaforunfpa.org\/unfpas-work\/humanitarian-response\/?form=FUNVDBWPPFN","xqraye
+GET https://v1.api.service.cmp.usercentrics.eu/latest/1/cmp/en/US/4dn1ubIekGfr9-/18.7.82/18.7.82?isOutsideRegion=true [35385] post= :: {"ui":{"closedView":"none","theme":"uc","language":"en","reshowAfterDays":365,"dpsDisplayFormat":"SHORT","poweredByLogo":"UC","lifecycleStatus":"active","gpcSignalHonoured":false,"informationOnlyLayer":{"isBannerEnabled":false,"variant":"BOTTOM_LEFT","trigger":"LINK","moreInformationRedirect":"BANNER","bannerMessage":"This site uses third-party website tracking technologies to provide and continually improve our services, and to display advertisements according to users' interests. I agree and m
+--- body text ---
+Skip to main content EN ES FR AR United Nations Population Fund Who we are What we do Where we work Emergencies Latest Data Donate Main navigation Job search Mission: to deliver a world in which every pregnancy is wanted, every childbirth is safe, and every young person’s potential is fulfilled. Are you in? Job search Job contract types Job FAQs and resources Why UNFPA? DEI at UNFPA Current Jobs Current Jobs Past Jobs All grades/levels All contract types All job categories Admin/Finance Associate G7 | Djibouti CO Closing date 23 December 2026 10:00(America/New_York) Location Djibouti Staff grade/level G-7 Contract type Fixed Term Appointment Apply View Job CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTION D'UNE FIRME DE GESTION DES RESSOURCES HUMAINES (RECRUTEMENT, SUIVI DES PRESENCES ET PAIE) Closing date 23 December 2026 17:59(America/New_York) Location Kinshasa Staff grade/level Consultant Contract type Consultancy Apply View Job CONSULTANT(E) EXPERT(E) NATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTION D'UNE FIRME DE GESTION DES RESSOURCES HUMAINES (RECRUTEMENT, SUIVI DES PRESENCES ET PAIE) Closing date 23 December 2026 17:59(America/New_York) Location Kinshasa Staff grade/level Consultant Contract type Consultancy Apply View Job NATIONAL CONSULTANT : Individual Consultancy to conduct comprehensive Population Situation Analysis (PSA) of Ghana Closing date 23 December 2026 19:00(America/New_York) Location Accra Staff grade/level Consultant Contract type Consultancy Apply View Job Administrative and Finance Associate, Office of the Executive Director (OED), New York, G-6 Closing date 23 December 2026 23:59(America/New_York) Location New York Staff grade/level G-6 Contract t

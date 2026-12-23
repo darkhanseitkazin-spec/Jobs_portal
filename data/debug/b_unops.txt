@@ -1,0 +1,32 @@
+url: https://jobs.unops.org/Pages/ViewVacancy/VAListing.aspx
+robots_allowed: True
+status: 200
+final_url: https://careers.unops.org/
+title: Find Jobs - Careers Marketplace
+anchors: 149
+job-like links: 22
+Open Positions -> https://careers.unops.org/careersmarketplace/SearchJobs
+Administration Associate (Support Services) -> https://careers.unops.org/careersmarketplace/JobDetail/Administration-Associate-Support-Services/5563
+Administration Clerk - Communications -> https://careers.unops.org/careersmarketplace/JobDetail/Auxiliar-Administrativo-a-Comunica-o/5562
+Administration Officer -> https://careers.unops.org/careersmarketplace/JobDetail/Administration-Officer/5603
+Administration Senior Associate -> https://careers.unops.org/careersmarketplace/JobDetail/Administration-Senior-Associate-Maternity-Cover/5544
+Advisor, Harmonized System (HS) Codes Revision -> https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Harmonized-System-HS-Codes-Revision/5441
+Advisor, Innovations -> https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Innovation-Retainer/5426
+Advisor, Institutional Development -> https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Institutional-Development/5234
+Advisor, International Shari’ah Curriculum -> https://careers.unops.org/careersmarketplace/JobDetail/Advisor-International-Shari-ah-Curriculum/5238
+Advisor, Partnerships -> https://careers.unops.org/careersmarketplace/JobDetail/Partnerships-Advisor/5456
+Advisor, Technical Assistance and Capacity Building - (Retainer) -> https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Technical-Assistance-and-Capacity-Building/5518
+Analyste Senior en Hygiène, Santé, Sécurité et Environnement -> https://careers.unops.org/careersmarketplace/JobDetail/Analyste-Senior-en-Hygi-ne-Sant-S-curit-et-Environnement/5408
+Asesor/a Cartera de Proyectos -> https://careers.unops.org/careersmarketplace/JobDetail/Asesor-a-de-Cartera-de-Proyectos/5349
+Asistente de Educación en el Riesgo de Artefactos Explosivos (ERAE) -> https://careers.unops.org/careersmarketplace/JobDetail/Asistente-de-Educaci-n-en-el-Riesgo-de-Artefactos-Explosivos-ERAE/5335
+Asistente senior de apoyo a la gestión de proyectos (Anticorrupción) -> https://careers.unops.org/careersmarketplace/JobDetail/Asistente-senior-de-apoyo-a-la-gesti-n-de-proyectos-Anticorrupci-n/5490
+Asociado de soporte en gestión de proyectos (Activos Virtuales) -> https://careers.unops.org/careersmarketplace/JobDetail/Asociado-de-soporte-en-gesti-n-de-proyectos-Activos-Virtuales/5505
+Assistant.e logistique (Magasinier.e) -> https://careers.unops.org/careersmarketplace/JobDetail/Assistant-e-logistique-Magasinier-e/5554
+Auxiliar de Gestión de Proyectos (Enlaces Territoriales) -> https://careers.unops.org/careersmarketplace/JobDetail/Auxiliar-de-Gesti-n-de-Proyectos-Enlaces-Territoriales/5454
+Capacity Building Specialist -> https://careers.unops.org/careersmarketplace/JobDetail/Capacity-Building-Specialist/5399
+Catalytic Finance Specialist, India (Re-advertisement) -> https://careers.unops.org/careersmarketplace/JobDetail/Catalytic-Finance-Specialist-India/5501
+Change Management Specialist -> https://careers.unops.org/careersmarketplace/JobDetail/Change-Management-Specialist/5384
+Child Safeguarding Specialist ( Retainer ) -> https://careers.unops.org/careersmarketplace/JobDetail/Child-Safeguarding-Specialist-Retainer/5476
+--- json calls (0) ---
+--- body text ---
+This website makes use of cookies to enhance browser experience and provide additional functionality. Details Accept all Reject all Skip to content UNOPS Open Positions How To Apply Joining UNOPS Login Careers to build the future Search for open positions Keywords Country Duty Station Job Family Search Not sure where to start? Get Recommendations or See All Open Positions Open Positions View All Administration Associate (Support Services) Duty station(s): Bogota Seniority Level: Associate Post End date: 08-Jan-2027 Apply Share Administration Clerk - Communications Duty station(s): Curitiba Seniority Level: Entry Level Post End date: 10-Jan-2027 Apply Share Administration Officer Duty station(s): Islamabad Seniority Level: Associate Post End date: 27-Dec-2026 Apply Share Administration Senior Associate Duty station(s): Mogadishu Seniority Level: Associate Post End date: 29-Dec-2026 Apply Share Advisor, Harmonized System (HS) Codes Revision Duty station(s): Home based Seniority Level: Senior Level Post End date: 06-Jan-2027 Apply Share Advisor, Innovations Duty station(s): Home based Seniority Level: Senior Level Post End date: 04-Jan-2027 Apply Share Advisor, Institutional Development Duty station(s): Cotabato City Seniority Level: Senior Level Post End date: 31-Dec-2026 Apply Share Advisor, International Shari’ah Curriculum Duty station(s): Home based Seniority Level: Senior Level Post End date: 31-Dec-2026 Apply Share Advisor, Partnerships Duty station(s): Panama City Seniority Level: Senior Level Post End date: 10-Jan-2027 Apply Share Advisor, Technical Assistance and Capacity Building - (Retainer) Duty station(s): Home based Seniority Level: Senior Level Post End date: 26-Dec-2026 Apply Share Analyste Senior en Hygiène, Santé, Sécurité et Environnement Duty station(s

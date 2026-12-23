@@ -1,0 +1,23 @@
+url: https://jobs.unicef.org/en-us/listing/
+robots_allowed: True
+status: 200
+final_url: https://jobs.unicef.org/jobs/search
+title: Search Page | unicef Careers
+anchors: 56
+job-like links: 12
+Skip to main content -> https://jobs.unicef.org/jobs/search#main
+Search jobs -> https://jobs.unicef.org/
+Candidate login -> https://jobs.unicef.org/me/settings
+Skip to jobs search results -> https://jobs.unicef.org/jobs/search#jobs_search_results_3e22935cb0c0a0b2f86b761ecc0f3139
+Partnerships (Reporting) Specialist (P-3), TA (364 days), #140004, Kinshasa, DR of the Congo-WCAR -> https://jobs.unicef.org/jobs/partnerships-reporting-specialist-p-3-ta-364-days-140004-kinshasa-dr-of-the-congo-wcar-democratic-republic-of-congo-bas-congo-congo-the-democratic-republic-of-the
+Programme Manager (Chief Operating Officer – YuWaah), NO-4, Fixed Term Position, New Delhi, India, #00122686 ( -> https://jobs.unicef.org/jobs/programme-manager-chief-operating-officer-yuwaah-no-4-fixed-term-position-new-delhi-india-00122686-open-for-indian-nationals-only-india
+Child Protection Specialist (P-3), TA (364 days), #139954, Dakar, Senegal - WCAR -> https://jobs.unicef.org/jobs/child-protection-specialist-p-3-ta-364-days-139954-dakar-senegal-wcar-senegal-dakar
+Budget Officer (NO-1), TA (364 days), #00139983, Maputo, Mozambique, East and South Africa Region (ESAR) -> https://jobs.unicef.org/jobs/budget-officer-no-1-ta-364-days-00139983-maputo-mozambique-east-and-south-africa-region-esar-mozambique
+Operations Manager (P-3), TA (364 days), #139912, Kano, Nigeria - WCAR -> https://jobs.unicef.org/jobs/operations-manager-p-3-ta-364-days-139912-kano-nigeria-wcar-nigeria
+Beware of fraudulent job offers -> https://www.unicef.org/careers/beware-fraudulent-job-offers
+Job categories -> https://www.unicef.org/careers/unicef-job-categories
+Candidate Details -> https://jobs.unicef.org/v1/candidate_details
+--- json calls (1) ---
+POST https://583ec472ee7d.edge.sdk.awswaf.com/583ec472ee7d/ff2b87c263f8/telemetry?region=us-west-1 [1529] post={"existing_token":"aa0ef01c-9551-49e4-a998-87431db8accf:EwoAkdcDG75cGgAA:vzK4b8Vi/kPlFAwJP3jMU8Ijlj9KNHCu2x67GlfXR2nnLrKO1ul91SL5FrN02aCVZa70VCW7Jf981KV5lZKtmBPSK4PkTqFfG+6Smn+t3FheoirksAzFpedbeI0COx8taXWt2SB32jsa2UBHU3ND7mu2fqvGo/a0KWpDPF6yFANF/A3cdIWoSf4cvXlZXE43FF7ZGv0c/qDaF3nweeQDGomdw2yuEyxM2WF :: {"token":"aa0ef01c-9551-49e4-a998-87431db8accf:EwoA/f0DKsxxGgAA:GSnr+wva0ibdj39jphbBan/9tqZG4Xd20ZrT9OgvW/+673WR7GTih8ncCpsWxChry1mJx7cgxG777YVqH7g26mWZ0qddw3HoxSJh4sTAhouyMNOib68oL6sprd1QLamxTq149uG1vCYwRxV0UP6jDt762j70fzmdnbXu7QY36J1hceqKFVIKH1BoYijUgazwF5/qQa37CpEqe8FAHerbGrDVWWTkSDT+0lC4oKPaVQ5YXdWTzTcW6mO6+3L4tAiG6YsSYTgItq3AvskLKQ1Kut/cdlySiZkvi/R/Qbl2YQfilQQPBXTC8oeoFzgQ6In62mT1S4y+5Vu1iIOKDRYWXEn+/wEI89dCDPY8B/G061mxuTP8tRs2BMGrs7ujyxC1ixmu98N0AaRhk2AK+9LHOKZxolM4Wfs=","next_interval":32
+--- body text ---
+Skip to main content Explore UNICEF Search jobs Candidate login Search Jobs Search by job title, location, department, category, etc. Search by job title, location, department, category, etc. Search Jobs near me Skip to jobs search results Filters Clear Filters Category Search categories 32 filter options found Category Administration (5 items) 5 Adolescent Development (13 items) 13 Child Protection (27 items) 27 Communication (6 items) 6 Disability (7 items) 7 Early Childhood Development (11 items) 11 Education (24 items) 24 Emergency (10 items) 10 Executive Management (4 items) 4 Financial Management (5 items) 5 Fund Raising (7 items) 7 Gender Development (7 items) 7 Health (23 items) 23 Health and Nutrition (19 items) 19 HIV/AIDS (7 items) 7 Human Resources (10 items) 10 Information Communication Technology (11 items) 11 Innovation (8 items) 8 Knowledge Management (7 items) 7 Nutrition (18 items) 18 Operations (11 items) 11 Partnerships (18 items) 18 Programme Management (25 items) 25 Research, Planning, Monitoring and Evaluation (11 items) 11 Security (4 items) 4 Senior Leadership Vacancies (3 items) 3 Social and Behavior Change (11 items) 11 Social Policy (12 items) 12 Supply Management (13 items) 13 Transportation (2 items) 2 UN Volunteer (7 items) 7 WASH (Water, Sanitation and Hygiene) (24 items) 24 Contract Type Search employment types 4 filter options found Employment Type Consultant (48 items) 48 Fixed Term Appointment (106 items) 106 Internship (3 items) 3 Temporary Appointment (67 items) 67 Country Search countries 72 filter options found Country Afghanistan (1 items) 1 Algeria (1 items) 1 Armenia (1 items) 1 Bangladesh (9 items) 9 Belgium (2 items) 2 Benin (1 items) 1 Brazil (4 items) 4 Cambodia (2 items) 2 Cameroon (2 items) 2 Central African Republic (2 i

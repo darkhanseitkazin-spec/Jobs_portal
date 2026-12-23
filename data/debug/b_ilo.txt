@@ -1,0 +1,31 @@
+url: https://jobs.ilo.org/search/?q=
+robots_allowed: True
+status: 200
+final_url: https://jobs.ilo.org/search/?q=
+title: International Labour Organization Jobs
+anchors: 73
+job-like links: 20
+Job Categories -> https://jobs.ilo.org/search/?q=#
+International -> https://jobs.ilo.org/go/International/2843001/
+Development Cooperation -> https://jobs.ilo.org/go/Development-Cooperation/2842701/
+Temporary -> https://jobs.ilo.org/go/Temporary/2843901/
+Junior Professional Officers -> https://jobs.ilo.org/go/Junior-Professional-Officers/2843301/
+Internships -> https://jobs.ilo.org/go/Internships/9589701/
+Consultancies -> https://www.ilo.org/about-ilo/individual-consultant-opportunities
+Working at the ILO -> https://jobs.ilo.org/content/Working-at-the-ILO/?locale=en_GB
+English (United Kingdom) -> https://jobs.ilo.org/search/?q=&locale=en_GB
+Español (España) -> https://jobs.ilo.org/search/?q=&locale=es_ES
+Français (France) -> https://jobs.ilo.org/search/?q=&locale=fr_FR
+National Project Coordinator -> https://jobs.ilo.org/job/National-Project-Coordinator/13970-en_GB
+Project Manager, IRIS -> https://jobs.ilo.org/job/Project-Manager%2C-IRIS/13956-en_GB
+Director Social Security Development Branch -> https://jobs.ilo.org/job/Director-Social-Security-Development-Branch/13862-en_GB
+Senior Administrative and Finance Assistant -> https://jobs.ilo.org/job/Senior-Administrative-and-Finance-Assistant/13545-en_GB
+National Project Coordinator - NOA -> https://jobs.ilo.org/job/National-Project-Coordinator-NOA/13965-en_GB
+Senior Administrative and Finance Assistant - G6 -> https://jobs.ilo.org/job/Senior-Administrative-and-Finance-Assistant-G6/13964-en_GB
+Senior Finance and Administrative Assistant -> https://jobs.ilo.org/job/Senior-Finance-and-Administrative-Assistant/13980-en_GB
+Senior Project Assistant -> https://jobs.ilo.org/job/Senior-Project-Assistant/13978-en_GB
+Senior Finance and Administrative Assistant, Lao PDR -> https://jobs.ilo.org/job/Senior-Finance-and-Administrative-Assistant%2C-Lao-PDR/13989-en_GB
+--- json calls (1) ---
+POST https://jobs.ilo.org/services/recruiting/v1/jobs [5249] post={"locale":"en_GB","pageNumber":0,"sortBy":"","keywords":"","location":"","facetFilters":{},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""} :: {"jobSearchResult":[{"response":{"jobLocationShort":["Ashkhabad, Turkmenistan "],"unifiedStandardEnd":"25/12/2026","supportedLocales":["en_GB"],"unifiedUrlTitle":"National-Project-Coordinator","unifiedStandardStart":"26/11/2026","unifiedStandardTitle":"National Project Coordinator","filter3":["Fixed Term"],"id":"13970","filter4":["NOA"],"filter6":["Development Cooperation"],"jobLocationShortWithCoordinates":[{"value":"Ashkhabad, Turkmenistan ","key":"37.9600766,58.3260629"}],"urlTitle":"National
+--- body text ---
+ Working at the ILO Job Categories Language Sign in / View profile Search Jobs Refine your search Refine your search Functional Area Job Type Contract Type Grade Region Country Duty Station 1 to 10 of 31 results 1 to 10 of 31 results Sort by National Project Coordinator Ashkhabad, Turkmenistan 13970 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeNOA Project Manager, IRIS Vientiane, Lao People’s Democratic Republic 13956 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeP4 Director Social Security Development Branch Geneva, Switzerland 13862 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeD1 Senior Administrative and Finance Assistant Mount Hagen, Papua New Guinea 13545 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG6 Driver Juba, South Sudan 13981 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG2 National Project Coordinator - NOA Cairo, Egypt 13965 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeNOA Senior Administrative and Finance Assistant - G6 Cairo, Egypt 13964 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG6 Senior Finance and Administrative Assistant Juba, South Sudan 13980 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG6 Senior Project Assistant Apia, Samoa 13978 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG6 Senior Finance and Administrative Assistant, Lao PDR Vientiane, Lao People’s Democratic Republic 13989 Job TypeDevelopment Cooperation Contract TypeFixed Term GradeG6 1 2 3 4 Next Tips for Applicants ILO website Fraud Alert Disclaimer Privacy Policy Copyright Data Privacy Consent Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab.

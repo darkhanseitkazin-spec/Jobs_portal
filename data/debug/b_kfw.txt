@@ -1,0 +1,44 @@
+url: https://jobs.kfw.de/index.php?ac=search_result&language=2
+robots_allowed: True
+status: 200
+final_url: https://jobs.kfw.de/index.php?ac=search_result&search_criterion_channel%5B%5D=12&language=2
+title: Unsere Stellenangebote | Karriereportal | KfW Bankengruppe - Karriereportal
+anchors: 74
+job-like links: 36
+Zum Inhalt -> https://jobs.kfw.de/index.php?ac=search_result&search_criterion_channel%5B%5D=12&language=2#skip-to-main-heading
+Zur Navigation -> https://jobs.kfw.de/index.php?ac=search_result&search_criterion_channel%5B%5D=12&language=2#skip-to-mainnav-heading
+Zur Startseite | Karriereportal | BEESITE STELLENMARKT WL RECRUITING EDITION - milch & zucker GmbH -> https://jobs.kfw.de/index.php
+Stellenangebote (aktuell) -> https://jobs.kfw.de/index.php?ac=search_result
+Meine Karriere -> https://jobs.kfw.de/index.php?ac=statuspage&uid=0
+Übersicht -> https://jobs.kfw.de/index.php?ac=statuspage
+Bewerbungsübersicht -> https://jobs.kfw.de/index.php?ac=applicationstate
+Korrespondenz -> https://jobs.kfw.de/index.php?ac=messages
+Zugangsdaten -> https://jobs.kfw.de/index.php?ac=logindata
+Job Merker -> https://jobs.kfw.de/index.php?ac=job_merker
+Talent-Profil -> https://jobs.kfw.de/index.php?ac=profile_application
+DE - DEUTSCH - SPRACHE WECHSELN -> https://jobs.kfw.de/(!'uid=lang');
+Deutsch (aktuell) -> https://jobs.kfw.de/index.php?ac=search_result&restoreLastSearch=1&language=1
+English - Englisch -> https://jobs.kfw.de/index.php?ac=search_result&restoreLastSearch=1&language=2
+Benutzername vergessen? -> https://jobs.kfw.de/index.php?ac=lost_username
+Passwort vergessen? -> https://jobs.kfw.de/index.php?ac=lost_password
+Registrieren -> https://jobs.kfw.de/index.php?ac=register
+Zum Suchergebnis -> https://jobs.kfw.de/index.php?ac=search_result&search_criterion_channel%5B%5D=12&language=2#skip-to-search-result-heading
+Automation Expert (w/m/d) Ansible -> https://jobs.kfw.de/index.php?ac=jobad&id=13931
+Risikocontroller (w/m/d) Non-Financial Risk mit Schwerpunkt IKT-Risikomanagement und KI-Risikogovernance (befr -> https://jobs.kfw.de/index.php?ac=jobad&id=13963
+Werkstudent (w/m/d) im Bereich IT - SAP Services -> https://jobs.kfw.de/index.php?ac=jobad&id=13967
+Werkstudent (w/m/d) im Bereich IT - Identity and Access Management -> https://jobs.kfw.de/index.php?ac=jobad&id=13947
+Werkstudent (w/m/d) - im Bereich Zentrale Services – Raum- und Umzugsplanung -> https://jobs.kfw.de/index.php?ac=jobad&id=13946
+Werkstudent (w/m/d) im Bereich Konzernkommunikation - Content & Social Media -> https://jobs.kfw.de/index.php?ac=jobad&id=13958
+Werkstudent (w/m/d) im Bereich IT - IT-Produkte Finance & Servicebereiche -> https://jobs.kfw.de/index.php?ac=jobad&id=13954
+Kundenberater (w/m/d) Bildungsförderung - befristet für 24 Monate -> https://jobs.kfw.de/index.php?ac=jobad&id=13951
+Werkstudent (w/m/d) im Bereich Konzernentwicklung – Portfolio Strategy -> https://jobs.kfw.de/index.php?ac=jobad&id=13945
+Bereichskoordinator OpRisk, RepRisk, BCM (w/m/d) -> https://jobs.kfw.de/index.php?ac=jobad&id=13960
+Teilen über LinkedIn -> https://www.linkedin.com/?shareActive=true&text=ZZZZZ_JS_JOBAD_TITLE_ENCODED_ZZZZZ&shareUrl=ZZZZZ_JS_LINK_TO_SHARE_ZZZZZ
+Teilen über X -> https://x.com/share?text=ZZZZZ_JS_JOBAD_TITLE_ENCODED_ZZZZZ&url=ZZZZZ_JS_LINK_TO_SHARE_ZZZZZ
+--- json calls (4) ---
+GET https://jobs.kfw.de/assets/js/jobboard.config.json [14810] post= :: { "configGMFlashMessage": { "loadingGifPath": "assets/images/load.gif", "basePath": "", "infoBox": { "closeIconPath": "assets/images/map/cross.svg", "pixelOffsetSingleX": -210, "pixelOffsetSingleY": 0, "pixelOffsetCircleX": -210, "pixelOffsetCircleY": -0, "pixelOffsetMultiX": -210, "pixelOffsetMultiY": -7, "closeMargin": "15px 15px 0 0", "closeMarginWithDistance": "3px 6px 0 0" } }, "configWidgetMapOpenstreet": { "render": { "locationMarker": false, 
+GET https://jobs.kfw.de/assets/locales/dev/gjbClient.json [3641] post= :: { "leafletLocatecontrol": { "title": "Zeige mir, wo ich bin", "popup": "Du bist innerhalb von {distance} {unit} von diesem Punkt entfernt", "outsideMapBoundsMsg": "Du scheinst außerhalb der Grenzen der Karte zu sein" }, "GMFlashMessage": { "general_browse": "Umkreissuche", "general_distance_unit": "KM", "general_with": "mit", "general_physical_location": "Standort" }, "gjbCriterion": { "default": "Bitte wählen", "selected": "ausgewählt", "openDropdown": "Dropdown öffnen"
+GET https://jobs.kfw.de/assets/locales/de/gjbClient.json [4828] post= :: { "GMFlashMessage": { "general_browse": "Umkreissuche", "general_distance_unit": "KM", "general_with": "mit", "general_physical_location": "Standort", "general_entry_level_as": "Einstiegsart" }, "gjbCriterion": { "default": "Bitte wählen", "selected": "ausgewählt", "openDropdown": "Dropdown öffnen", "activity_level": "Alle Tätigkeitsbereiche", "entry_level": "Alle Einstiegsarten", "organization": "Alle Gesellschaften", "location": "Alle Standorte", "countr
+POST https://kfw-beesite-production-gjb.app.beesite.de/search/ [8387] post={"LanguageCode":"DE","SearchParameters":{"FirstItem":1,"CountItem":10,"Sort":[{"Criterion":"PublicationStartDate","Direction":"DESC"}],"MatchedObjectDescriptor":["ID","PositionTitle","PositionURI","PositionShortURI","PositionLocation.CountryName","PositionLocation.CityName","PositionLocation.Longitu :: {"LanguageCode":"DE","SearchParameters":{"Sort":[{"Criterion":"PublicationStartDate","Direction":"DESC"}]},"SearchResult":{"SearchResultCount":10,"SearchResultCountAll":76,"SearchResultItems":[{"MatchedObjectId":"13931","MatchedObjectDescriptor":{"ID":"13931","PositionTitle":"Automation Expert (w\/m\/d) Ansible","PublicationCode":"a44a7671882d34f829dad867c8046295","PositionURI":"https:\/\/jobs.kfw.de\/index.php?ac=jobad&id=13931","PositionShortURI":"\/index.php?ac=jobad&id=13931","PublicationCha
+--- body text ---
+Zum Inhalt Anmelden Zur Navigation Zur Startseite | Karriereportal | BEESITE STELLENMARKT WL RECRUITING EDITION - milch & zucker GmbH Zur Startseite | Karriereportal | BEESITE STELLENMARKT WL RECRUITING EDITION - milch & zucker GmbH Zur Startseite | Karriereportal | BEESITE STELLENMARKT WL RECRUITING EDITION - milch & zucker GmbH Hauptnavigation Stellenangebote (aktuell) Meine Karriere Job Abo DE - DEUTSCH - SPRACHE WECHSELN Anmelden StartseiteStellenangebote Suchergebnis: 76 Treffer Zum Suchergebnis Suchkriterien Stichwort Funktion Einstiegslevel Gesellschaft Standort 76 Stellenangebote anzeigen Zurücksetzen Suchergebnisse Seite 1 von 8 Treffer pro Seite 10 Seiten Vorherige Seite 1 Aktuelle Seite 1 2 Wechseln zu Seite 2 3 Wechseln zu Seite 3 4 Wechseln zu Seite 4 5 Wechseln zu Seite 5 Nächste Seite sortierbar Stellentitel Standort Tätigkeitsbereich Veröffentlichung Aktionen Automation Expert (w/m/d) Ansible Palmengartenstr. 5-9 60325 Frankfurt am Main IT 23.12.26 Stellenanzeige merken Stellenanzeige teilen Risikocontroller (w/m/d) Non-Financial Risk mit Schwerpunkt IKT-Risikomanagement und KI-Risikogovernance (befristet auf 2 Jahre) Palmengartenstr. 5-9 60325 Frankfurt am Main Risiko / Recht / Compliance / Revision 23.12.26 Stellenanzeige merken Stellenanzeige teilen Werkstudent (w/m/d) im Bereich IT - SAP Services Charlottenstraße 33/33a 10117 Berlin IT 23.12.26 Stellenanzeige merken Stellenanzeige teilen Werkstudent (w/m/d) im Bereich IT - Identity and Access Management Charlottenstraße 33/33a 10117 Berlin IT 22.12.26 Stellenanzeige merken Stellenanzeige teilen Werkstudent (w/m/d) - im Bereich Zentrale Services – Raum- und Umzugsplanung Palmengartenstr. 5-9 60325 Frankfurt am Main Facility Management 22.12.26 Stellenanzeige merken Stellenanzeige teilen Werkstudent (w

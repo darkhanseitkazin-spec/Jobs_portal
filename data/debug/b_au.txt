@@ -1,0 +1,24 @@
+url: https://jobs.au.int/search/?q=
+robots_allowed: True
+status: 200
+final_url: https://jobs.au.int/search/?q=
+title: African Union Jobs
+anchors: 93
+job-like links: 13
+AVAILABLE JOBS -> https://jobs.au.int/go/All-Jobs/9831757/
+Internship Program -> https://jobs.au.int/job/Internship-Program/1506-en_US
+Director, Information and Communication -> https://jobs.au.int/job/Director%2C-Information-and-Communication/3140-en_US
+Human Resources Officer (Recruitment) -> https://jobs.au.int/job/Human-Resources-Officer-%28Recruitment%29/3142-en_US
+Finance Officer - Certification (AfCFTA) 1 -> https://jobs.au.int/job/Finance-Officer-Certification-%28AfCFTA%29-1/3144-en_US
+Recruitment Assistant (HRM) -> https://jobs.au.int/job/Recruitment-Assistant-%28HRM%29/3141-en_US
+Security Control Room Operation Assistant (Africa CDC) -> https://jobs.au.int/job/Security-Control-Room-Operation-Assistant-%28Africa-CDC%29/3151-en_US
+Security Patrol and Intervention Assistant (Africa CDC) -> https://jobs.au.int/job/Security-Patrol-and-Intervention-Assistant-%28Africa-CDC%29/3152-en_US
+Control Room Operations - Team Lead (Africa CDC) -> https://jobs.au.int/job/Control-Room-Operations-Team-Lead-%28Africa-CDC%29/3150-en_US
+Financial Review and Monitoring Officer -> https://jobs.au.int/job/Financial-Review-and-Monitoring-Officer/3149-en_US
+Health Economist (Africa CDC) -> https://jobs.au.int/job/Health-Economist-%28Africa-CDC%29/3143-en_US
+Legal Notice -> https://au.int/en/legal_notice
+Official Warning -> https://au.int/en/notice
+--- json calls (1) ---
+POST https://jobs.au.int/services/recruiting/v1/jobs [5021] post={"locale":"en_US","pageNumber":0,"sortBy":"","keywords":"","location":"","facetFilters":{},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""} :: {"jobSearchResult":[{"response":{"cus_enddate":"December 31, 2026","supportedLocales":["en_US"],"mfield1":["Ethiopia"],"unifiedStandardEnd":"12/31/26","legalEntity_obj":["The African Union Commission"],"jobGrade":"Internship","unifiedUrlTitle":"Internship-Program","unifiedStandardStart":"2/16/26","currency":["USD"],"id":"1506","cus_endtime":"11:59 PM EAT","cus_postingdate":"February 16, 2026","unifiedStandardTitle":"Internship Program","status":["Open"],"urlTitle":"Internship-Program"}},{"respon
+--- body text ---
+ANNOUNCEMENT Open Data Portal and Accelerated Regional Development Language: English | Français LOGIN HOME WHO WE ARE AGENDA 2063 AVAILABLE JOBS Search We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies. Modify Cookie Preferences Reject All Cookies Accept All Cookies Employee Login Search Jobs Refine your search Refine your search Job Location (country) AU Organ Level of Experience 1 to 10 of 10 results 1 to 10 of 10 results Sort by Internship Program 1506 Internship Ethiopia Posting DateFebruary 16, 2026 2/16/26 End DateDecember 31, 2026 11:59 PM EAT The African Union Commission StatusOpen Director, Information and Communication 3140 D01 Ethiopia Posting DateNovember 18, 2026 11/18/26 End DateJanuary 1, 2027 11:59 PM EAT The African Union Commission StatusOpen Human Resources Officer (Recruitment) 3142 P2 Ethiopia Posting Date15 December, 2026 12/15/26 End Date12 January, 2027 11:59 PM EAT The African Union Commission StatusOpen Finance Officer - Certification (AfCFTA) 1 3144 P02 Ghana 12/15/26 End Date15 January 2027 23:59 PM GMT AfCFTA Secretariat StatusOpen Recruitment Assistant (HRM) 3141 GA5 Ethiopia Posting Date15 December, 2026 12/15/26 End Date29 December, 2026 11:59 PM EAT The African Union Commission StatusOpen Security Control Room Operation Assistant (Africa CDC) 3151 GSB5 Ethiopia 1

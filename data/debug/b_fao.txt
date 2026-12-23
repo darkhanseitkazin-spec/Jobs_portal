@@ -1,0 +1,41 @@
+url: https://jobs.fao.org/careersection/fao_external/jobsearch.ftl
+robots_allowed: True
+status: 200
+final_url: https://jobs.fao.org/careersection/fao_external/jobsearch.ftl
+title: Job Search
+anchors: 92
+job-like links: 30
+Sign In / Create Profile -> https://jobs.fao.org/careersection/fao_external/jobsearch.ftl?ftlcompclass=LoginComponent
+Job Search -> https://jobs.fao.org/careersection/fao_external/jobsearch.ftl
+My Jobpage -> https://jobs.fao.org/careersection/fao_external/mysubmissions.ftl
+Access my profile -> https://jobs.fao.org/careersection/profile.jss?type=1&portal=8105120163
+View All Jobs -> https://jobs.fao.org/careersection/fao_external/jobsearch.ftl#
+Advanced Search -> https://jobs.fao.org/careersection/fao_external/moresearch.ftl
+Programme Specialist (Agricultural systems) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602567&tz=GMT%2B00%3A00&tzname=UTC
+Driver (Specialized in Heavy Duty Vehicles - Armoured Vehicles - AVs) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602566&tz=GMT%2B00%3A00&tzname=UTC
+National Expert on Freshwater Aquaculture -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602562&tz=GMT%2B00%3A00&tzname=UTC
+Senior Human Resources Officer (Organizational Design and Strategic Workforce Planning) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602536&tz=GMT%2B00%3A00&tzname=UTC
+Forestry Officier -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602559&tz=GMT%2B00%3A00&tzname=UTC
+Fishery Officer (Fisheries Management) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602558&tz=GMT%2B00%3A00&tzname=UTC
+Special Adviser at the Assistant Director-General level -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602556&tz=GMT%2B00%3A00&tzname=UTC
+Value Chain Development Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602555&tz=GMT%2B00%3A00&tzname=UTC
+Special Adviser (Assistant Director-General level) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602554&tz=GMT%2B00%3A00&tzname=UTC
+Junior Professional Officer (Nutrition-Sensitive Agrifood System) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602553&tz=GMT%2B00%3A00&tzname=UTC
+Finance Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602157&tz=GMT%2B00%3A00&tzname=UTC
+Project Assistant -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602549&tz=GMT%2B00%3A00&tzname=UTC
+GEF Project Evaluation Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602548&tz=GMT%2B00%3A00&tzname=UTC
+Production Specialist - Black Soldier Fly -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602545&tz=GMT%2B00%3A00&tzname=UTC
+Agricultural Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602544&tz=GMT%2B00%3A00&tzname=UTC
+National Climate-Smart Agriculture (CSA) Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602542&tz=GMT%2B00%3A00&tzname=UTC
+Fishery and Aquaculture Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602541&tz=GMT%2B00%3A00&tzname=UTC
+National Procurement Assistant -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602539&tz=GMT%2B00%3A00&tzname=UTC
+Anticipatory Action Monitoring, Evaluation and Learning Specialist -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602538&tz=GMT%2B00%3A00&tzname=UTC
+Junior Payroll and Benefits Assistant (Insurance) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602533&tz=GMT%2B00%3A00&tzname=UTC
+Technical Adviser (Agrometeorology) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602528&tz=GMT%2B00%3A00&tzname=UTC
+Natural Resources and Land Degradation Neutrality Expert -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602511&tz=GMT%2B00%3A00&tzname=UTC
+Senior Agricultural Officer (Plant Production And Protection) -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602024&tz=GMT%2B00%3A00&tzname=UTC
+Technical Advisor -> https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602518&tz=GMT%2B00%3A00&tzname=UTC
+--- json calls (1) ---
+POST https://jobs.fao.org/careersection/rest/jobboard/searchjobs?lang=en&portal=8105120163 [13907] post={"multilineEnabled":true,"sortingSelection":{"sortBySelectionParam":"1","ascendingSortingOrder":"false"},"fieldData":{"fields":{"KEYWORD":"","LOCATION":"","JOB_TITLE":""},"valid":true},"filterSelectionParam":{"searchFilterSelections":[{"id":"JOB_TYPE","selectedValues":[]},{"id":"LOCATION","selectedV :: {"requisitionList":[{"hotJob":false,"addedToJobCart":false,"draft":false,"alreadyAppliedOn":false,"toReApply":false,"jobId":"4091733","contestNo":"2602567","column":["Programme Specialist (Agricultural systems)","2602567","Non-staff opportunities","NPP (National Project Personnel)","[\"Egypt-Cairo\"]","22/Dec/2026","30/Dec/2026, 10:59:00 PM"],"linkedColumn":0,"locationsColumns":[4]},{"hotJob":false,"addedToJobCart":false,"draft":false,"alreadyAppliedOn":false,"toReApply":false,"jobId":"4091720",
+--- body text ---
+Jobs at FAO Welcome. You are not signed in. Sign In / Create Profile Job Search My Jobpage Instructions for candidates Keyword Location Job Title View All Jobs Advanced Search Job Openings 1 - 25 of 78 RSS: Job Type Non-staff opportunities(52) Staff position(19) Internship(7) Location Country Country Italy(26) Various Locations(18) Home-Based(6) Timor-Leste(4) City City Rome(26) Show more... See all locations Job Field Category Category Programme Evaluation and Management(22) Administration and Finance(10) Agriculture(9) Fishery and Aquaculture(7) Environment, Natural Resources and Climate Change(6) Show more... See all job fields Posting Date Today Yesterday Last 7 Days Last 14 Days Last 21 Days Last 28 Days Job list in single line view. Press ENTER to switch to multi line view. Single-line Sort by Posting Date Relevancy Job Title Location Closure Date Order Ascending Descending Jobs available in: English (78) French (24) Spanish (29) The list of jobs has reloaded. 1 – 25 of 78. Page 1 Programme Specialist (Agricultural systems) (2602567) Job Type: Non-staff opportunities Type of Requisition: NPP (National Project Personnel) Location: Egypt-Cairo Posting Date: 22/Dec/2026 Closure Date: 30/Dec/2026, 10:59:00 PM Apply Driver (Specialized in Heavy Duty Vehicles - Armoured Vehicles - AVs) (2602566) Job Type: Non-staff opportunities Type of Requisition: NPP (National Project Personnel) Location: Various Locations-Various Locations Posting Date: 22/Dec/2026 Closure Date: 30/Dec/2026, 10:59:00 PM Apply National Expert on Freshwater Aquaculture (2602562) Job Type: Non-staff opportunities Type of Requisition: PSA (Personal Services Agreement) Location: Home-Based Posting Date: 21/Dec/2026 Closure Date: 30/Dec/2026, 10:59:00 PM Apply Senior Human Resources Officer (Organizationa

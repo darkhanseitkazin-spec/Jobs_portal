@@ -1,0 +1,27 @@
+url: https://jobs.iadb.org/search/?q=
+robots_allowed: True
+status: 200
+final_url: https://jobs.iadb.org/search/?q=
+title: interameri Jobs
+anchors: 56
+job-like links: 16
+Our Life and Culture -> https://www.iadb.org/en/how-we-can-work-together/opportunities-job-seekers/life-idb-group
+Types of opportunities -> https://www.iadb.org/en/how-we-can-work-together/opportunities-job-seekers/shape-impactful-career-us
+How we hire -> https://www.iadb.org/en/how-we-can-work-together/opportunities-job-seekers/how-we-hire
+English (United States) -> https://jobs.iadb.org/search/?q=&locale=en_US
+View Profile -> https://jobs.iadb.org/search/?q=#
+Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas -> https://jobs.iadb.org/job/Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas/3764-en_US
+IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay -> https://jobs.iadb.org/job/IDB-Invest-Investment-Officer-Infra-&amp;-Energy-Sector-Paraguay/3856-en_US
+Fiscal Equity and Efficiency Consultant -> https://jobs.iadb.org/job/Fiscal-Equity-and-Efficiency-Consultant/3882-en_US
+IDB Invest - Gender and Social Inclusion Managing Director -> https://jobs.iadb.org/job/IDB-Invest-Gender-and-Social-Inclusion-Managing-Director/3802-en_US
+Senior Partnership Specialist - Liaison with IDB Invest -> https://jobs.iadb.org/job/Senior-Partnership-Specialist-Liaison-with-IDB-Invest/3885-en_US
+General Manager (CEO) Inter-American Investment Corporation (IDB Invest) -> https://jobs.iadb.org/job/General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29/3811-en_US
+Equity Investments Consultant -> https://jobs.iadb.org/job/Equity-Investments-Consultant/3867-en_US
+IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division) -> https://jobs.iadb.org/job/IDB-Lab-Private-Finance-Operations-Specialist-%28Ecosystem-Building-and-Acceleration-Division%29/3892-en_US
+IDB Invest - Risk Management Lead Officer - Infrastructure and Energy -> https://jobs.iadb.org/job/IDB-Invest-Risk-Management-Lead-Officer-Infrastructure-and-Energy/3862-en_US
+Division Chief - Competitiveness, Technology and Innovation (PTI/CTI) -> https://jobs.iadb.org/job/Division-Chief-Competitiveness%2C-Technology-and-Innovation-%28PTICTI%29/3877-en_US
+Privacy Notice -> https://www.iadb.org/en/terms-conditions-and-notices/privacy-notice/job-applicant-privacy-notice
+--- json calls (1) ---
+POST https://jobs.iadb.org/services/recruiting/v1/jobs [6775] post={"locale":"en_US","pageNumber":0,"sortBy":"","keywords":"","location":"","facetFilters":{},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""} :: {"jobSearchResult":[{"response":{"jobLocationShort":["Costa Rica San Jose "],"supportedLocales":["en_US"],"unifiedUrlTitle":"Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas","unifiedStandardStart":"11/12/26","id":"3764","unifiedStandardTitle":"Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas","cust_workModality":["Remote"],"jobLocationShortWithCoordinates":[{"value":"Costa Rica San Jose ","key":"9.9280
+--- body text ---
+We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve website's performance, as well as cookies used to display content tailored to your interests. Your experience of the site and the services we are able to offer may be impacted if you do not accept all cookies. Modify Cookie Preferences Reject All Cookies Accept All Cookies Our Life and Culture Types of opportunities Internships How we hire All Jobs View Profile Staff/CNS Login Search Jobs Refine your search Refine your search City Company Job Contract Work Modality 1 to 10 of 21 results 1 to 10 of 21 results Sort by Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas Costa Rica San Jose Remote Costa Rica San Jose IDB Invest - Investment Officer - Infra & Energy Sector - Paraguay Paraguay Asuncion On site Paraguay Asuncion Fiscal Equity and Efficiency Consultant United States Washington D.C. On site United States Washington D.C. IDB Invest - Gender and Social Inclusion Managing Director United States Washington D.C. On site United States Washington D.C. Senior Partnership Specialist - Liaison with IDB Invest United States Washington D.C. On site United States Washington D.C. General Manager (CEO) Inter-American Investment Corporation (IDB Invest) United States Washington D.C. On site United States Washington D.C. Equity Investments Consultant Multiple Locations On site Paraguay Asuncion , Guatemala Guatemala City , Bolivia (Plurinational State of) La Paz , Peru Lima , Uruguay Montevideo , Panama Panamá , Ecuador 

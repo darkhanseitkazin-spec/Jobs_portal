@@ -1,0 +1,31 @@
+url: https://iaea.taleo.net/careersection/ex/jobsearch.ftl
+robots_allowed: True
+status: 200
+final_url: https://iaea.taleo.net/careersection/ex/jobsearch.ftl
+title: Job Search
+anchors: 95
+job-like links: 20
+Job Search -> https://iaea.taleo.net/careersection/ex/jobsearch.ftl
+View All Jobs -> https://iaea.taleo.net/careersection/ex/jobsearch.ftl#
+Save this Search -> https://iaea.taleo.net/careersection/ex/jobsearch.ftl?ftlcompclass=LoginComponent&restore=true
+Network Engineer(P4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0537%20(006994)&tz=GMT%2B00%3A00&tzname=UTC
+Laboratory Technician (Plant Breeding and Genetics Lab)(G4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0514%20(020221)&tz=GMT%2B00%3A00&tzname=UTC
+Internship - Nuclear Medicine and Diagnostic Imaging Database -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=TAL-NAHU20261218-001&tz=GMT%2B00%3A00&tzname=UTC
+Business Analyst (SG)(P3) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0453%20(010322)&tz=GMT%2B00%3A00&tzname=UTC
+Laboratory Technician (FSCL)(G5) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0466%20(080497)&tz=GMT%2B00%3A00&tzname=UTC
+Senior Laboratory Technician (Stable Isotopes)(TERC)(G6) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0137%20(219008)&tz=GMT%2B00%3A00&tzname=UTC
+Research Scientist (Marine Organic Contaminants)(P3) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0101%20(005490)&tz=GMT%2B00%3A00&tzname=UTC
+Consultant (home-based) - Fusion Data Lake Development and Stakeholder Engagement -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=TAL-NAPC20261113-001&tz=GMT%2B00%3A00&tzname=UTC
+Innovative Nuclear Technology Transport Safety Specialist(P4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0197%20(020185)&tz=GMT%2B00%3A00&tzname=UTC
+Analytical Chemist (Terrestrial Environment Laboratory)(P3) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0526%20(218999)&tz=GMT%2B00%3A00&tzname=UTC
+Radiotherapy Medical Physicist(P4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0139%20(018563)&tz=GMT%2B00%3A00&tzname=UTC
+Legal Officer (General Legal)(P3) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0202%20(018574)&tz=GMT%2B00%3A00&tzname=UTC
+Instrumentation Specialist(P4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0491%20(007461)&tz=GMT%2B00%3A00&tzname=UTC
+Nuclear Engineer (PRIS)(P4) -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=2026/0410%20(013200)&tz=GMT%2B00%3A00&tzname=UTC
+Expert/Lecturer Technical Cooperation Programme -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=PIP-TC-002&tz=GMT%2B00%3A00&tzname=UTC
+Pipeline for short assignments - Consultant (Legal) - Nuclear Law -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=PIP-NTL-OLA-SSA-001&tz=GMT%2B00%3A00&tzname=UTC
+Pipeline for Nuclear Fuel Cycle and Materials Professionals and Experts-Short-Term Consultancy -> https://iaea.taleo.net/careersection/ex/jobdetail.ftl?job=PIP-NE-008&tz=GMT%2B00%3A00&tzname=UTC
+--- json calls (1) ---
+POST https://iaea.taleo.net/careersection/rest/jobboard/searchjobs?lang=en&portal=8105100373 [9731] post={"multilineEnabled":false,"sortingSelection":{"sortBySelectionParam":"3","ascendingSortingOrder":"false"},"fieldData":{"fields":{"KEYWORD":"","LOCATION":""},"valid":true},"filterSelectionParam":{"searchFilterSelections":[{"id":"POSTING_DATE","selectedValues":[]},{"id":"LOCATION","selectedValues":[]} :: {"requisitionList":[{"hotJob":false,"addedToJobCart":false,"draft":false,"alreadyAppliedOn":false,"toReApply":false,"jobId":"1391671","contestNo":"2026/0537 (006994)","column":["Network Engineer(P4)","[\"Austria-Vienna-Vienna-IAEA Headquarters\"]","2027-01-12, 10:59:00 PM"],"linkedColumn":0,"locationsColumns":[1]},{"hotJob":false,"addedToJobCart":false,"draft":false,"alreadyAppliedOn":false,"toReApply":false,"jobId":"1385015","contestNo":"2026/0514 (020221)","column":["Laboratory Technician (Pla
+--- body text ---
+Welcome. You are not signed in. Sign In Job Search My Jobpage Keyword Location View All Jobs Advanced Search Job Openings 1 - 18 of 18 RSS: Posting Date Today Yesterday Last 7 Days Last 14 Days Last 21 Days Last 28 Days Location Country Country Austria(15) State/Region State/Region Vienna(11) Lower Austria(4) City City Vienna(11) Duty Station Duty Station IAEA Headquarters(11) Show more... See all locations Job Field Job Family Job Family Bio, Animal and Natural Sciences(8) Management and Administrative Support(6) Engineering(4) Job Function Job Function Natural Science(7) Nuclear Engineering(3) Show more... See all job fields Job Type Staff(13) Consultant(3) Intern(1) Expert/Lecturer(1) Job Schedule Full-time(17) Part-time(1) Job Level Professional(9) Senior Professional(6) General Services(3) Save this Search Job list in multi line view. Press ENTER to switch to single line view. Multi-line Sort by Job Title Location Relevancy Closing Date Posting Date Schedule Order Ascending Descending The list of jobs has reloaded. 1 – 18 of 18. Page 1 Icons Requisition Title Location Closing Date Actions Network Engineer(P4) Austria-Vienna-Vienna-IAEA Headquarters 2027-01-12, 10:59:00 PM Apply‌ Laboratory Technician (Plant Breeding and Genetics Lab)(G4) Austria-Lower Austria-Seibersdorf-IAEA Laboratories in Seibersdorf 2027-01-11, 10:59:00 PM Apply‌ Internship - Nuclear Medicine and Diagnostic Imaging Database Austria-Vienna-Vienna-IAEA Headquarters 2026-12-28, 10:59:00 PM Apply‌ Business Analyst (SG)(P3) Austria-Vienna-Vienna-IAEA Headquarters 2026-12-30, 10:59:00 PM Apply‌ Laboratory Technician (FSCL)(G5) Austria-Lower Austria-Seibersdorf-IAEA Laboratories in Seibersdorf 2027-01-10, 10:59:00 PM Apply‌ Senior Laboratory Technician (Stable Isotopes)(TERC)(G6) Austria-Lower Austria

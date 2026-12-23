@@ -1,0 +1,2 @@
+url: https://selfservice.adb.org/OA_HTML/adb/csrn/jsp/ADBCsrnFwdPg.jsp?param=open
+robots_allowed: False
