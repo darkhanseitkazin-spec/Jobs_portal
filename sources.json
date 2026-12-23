@@ -16,5 +16,22 @@
   {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="},
   {"id": "ifad", "name": "IFAD", "type": "successfactors", "kind": "V", "url": "https://job.ifad.org/search/?q="},
   {"id": "kfw", "name": "KfW", "type": "successfactors", "kind": "V", "url": "https://jobs.kfw.de/search/?q="},
-  {"id": "afdb_consult", "name": "African Development Bank", "type": "afdb", "kind": "A", "url": "https://www.afdb.org/en/about-us/careers/current-vacancies/consultants"}
+  {"id": "afdb_consult", "name": "African Development Bank", "type": "afdb", "kind": "A", "url": "https://www.afdb.org/en/about-us/careers/current-vacancies/consultants"},
+  {"id": "p_ilo", "name": "p_ilo", "type": "probe", "url": "https://jobs.ilo.org/search/?q="},
+  {"id": "p_iadb", "name": "p_iadb", "type": "probe", "url": "https://jobs.iadb.org/search/?q="},
+  {"id": "p_au", "name": "p_au", "type": "probe", "url": "https://jobs.au.int/search/?q="},
+  {"id": "p_icrc", "name": "p_icrc", "type": "probe", "url": "https://careers.icrc.org/search/?q="},
+  {"id": "p_isdb", "name": "p_isdb", "type": "probe", "url": "https://careers.isdb.org/search/?q="},
+  {"id": "p_adb", "name": "p_adb", "type": "probe", "url": "https://csrn.adb.org/"},
+  {"id": "p_giz", "name": "p_giz", "type": "probe", "url": "https://jobs.giz.de/"},
+  {"id": "p_unicef", "name": "p_unicef", "type": "probe", "url": "https://jobs.unicef.org/jobs/"},
+  {"id": "p_unops", "name": "p_unops", "type": "probe", "url": "https://careers.unops.org/"},
+  {"id": "p_who", "name": "p_who", "type": "probe", "url": "https://careers.who.int/careersection/ex/jobsearch.ftl"},
+  {"id": "p_unhcr", "name": "p_unhcr", "type": "probe", "url": "https://unhcr.wd3.myworkdayjobs.com/External"},
+  {"id": "p_gcf", "name": "p_gcf", "type": "probe", "url": "https://jobs.greenclimate.fund/"},
+  {"id": "p_fao", "name": "p_fao", "type": "probe", "url": "https://jobs.fao.org/careersection/fao_external/jobsearch.ftl"},
+  {"id": "p_afdb", "name": "p_afdb", "type": "probe", "url": "https://www.afdb.org/en/about-us/careers/current-vacancies"},
+  {"id": "p_ungm", "name": "p_ungm", "type": "probe", "url": "https://www.ungm.org/Public/Notice"},
+  {"id": "p_wfp", "name": "p_wfp", "type": "probe", "url": "https://www.wfp.org/careers/job-openings"},
+  {"id": "p_imf", "name": "p_imf", "type": "probe", "url": "https://imf.wd5.myworkdayjobs.com/IMF"}
 ]
