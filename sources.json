@@ -5,16 +5,8 @@
   {"id": "unido_staff", "name": "UNIDO", "type": "successfactors", "kind": "V", "url": "https://careers.unido.org/search/?q="},
   {"id": "ebrd", "name": "EBRD", "type": "successfactors", "kind": "V", "url": "https://jobs.ebrd.com/search/?q="},
   {"id": "unesco", "name": "UNESCO", "type": "successfactors", "kind": "V", "url": "https://careers.unesco.org/search/?q="},
-  {"id": "ilo", "name": "ILO", "type": "successfactors", "kind": "V", "url": "https://jobs.ilo.org/go/All-Jobs/2842101/"},
   {"id": "itu", "name": "ITU", "type": "successfactors", "kind": "V", "url": "https://jobs.itu.int/search/?q="},
-  {"id": "iadb", "name": "Inter-American Development Bank", "type": "successfactors", "kind": "V", "url": "https://jobs.iadb.org/go/All-Jobs/9638000/"},
-  {"id": "au", "name": "African Union", "type": "successfactors", "kind": "V", "url": "https://jobs.au.int/go/All-Jobs/9831757/"},
   {"id": "icrc", "name": "ICRC", "type": "successfactors", "kind": "V", "url": "https://careers.icrc.org/search/?q="},
   {"id": "enabel", "name": "Enabel", "type": "successfactors", "kind": "V", "url": "https://jobs.enabel.be/search/?q="},
-  {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="},
-  {"id": "p_unesco", "name": "p_unesco", "type": "probe", "url": "https://careers.unesco.org/search/?q="},
-  {"id": "p_unesco2", "name": "p_unesco2", "type": "probe", "url": "https://careers.unesco.org/search/?q=&startrow=25"},
-  {"id": "p_ilo", "name": "p_ilo", "type": "probe", "url": "https://jobs.ilo.org/go/All-Jobs/2842101/"},
-  {"id": "p_iadb", "name": "p_iadb", "type": "probe", "url": "https://jobs.iadb.org/go/All-Jobs/9638000/"},
-  {"id": "p_icrc", "name": "p_icrc", "type": "probe", "url": "https://careers.icrc.org/search/?q="}
+  {"id": "isdb", "name": "Islamic Development Bank", "type": "successfactors", "kind": "V", "url": "https://careers.isdb.org/search/?q="}
 ]
