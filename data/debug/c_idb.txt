@@ -1,6 +1,6 @@
 url: https://jobs.iadb.org/search/?q=
 engine: sf_api
-top keys: ['totalJobs']
+totalJobs: 21
 first: [{"response": {"jobLocationShort": ["United States Washington D.C. "], "unifiedStandardEnd": "12/31/26", "supportedLocales": ["en_US"], "unifiedUrlTitle": "General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29", "unifiedStandardStart": "12/7/26", "currency": ["USD"], "id": "3811", "unifiedStandardTitle": "General Manager (CEO) Inter-American Investment Corporation (IDB Invest)", "cust_workModality": ["On site"], "jobLocationShortWithCoordinates": [{"value": "United States Washington D.C. ", "key": "38.8991695,-77.0304901"}], "urlTitle": "General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29"}}]
 raw rows: 20
 kept: 20

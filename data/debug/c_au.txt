@@ -1,6 +1,6 @@
 url: https://jobs.au.int/search/?q=
 engine: sf_api
-top keys: ['totalJobs']
+totalJobs: 10
 first: [{"response": {"cus_enddate": "December 31, 2026", "supportedLocales": ["en_US"], "mfield1": ["Ethiopia"], "unifiedStandardEnd": "12/31/26", "legalEntity_obj": ["The African Union Commission"], "jobGrade": "Internship", "unifiedUrlTitle": "Internship-Program", "unifiedStandardStart": "2/16/26", "currency": ["USD"], "id": "1506", "cus_endtime": "11:59 PM EAT", "cus_postingdate": "February 16, 2026", "unifiedStandardTitle": "Internship Program", "status": ["Open"], "urlTitle": "Internship-Program"}}]
 raw rows: 10
 kept: 9

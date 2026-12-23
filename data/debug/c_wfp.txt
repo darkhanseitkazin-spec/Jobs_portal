@@ -2,5 +2,5 @@ url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
 total: 95
 first: [{"title": "Programme Assistant / Business Support Assistant (SC5)", "externalPath": "/job/Colombo-Sri-Lanka-DemSocRep-Of/Programme-Assistant---Business-Support-Assistant--SC5-_JR129559", "locationsText": "Colombo, Sri Lanka, Dem.Soc.Rep. Of", "postedOn": "Posted Today", "bulletFields": ["JR129559"]}]
-raw rows: 40
-kept: 25
+raw rows: 95
+kept: 70
