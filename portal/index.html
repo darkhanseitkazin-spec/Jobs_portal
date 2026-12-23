@@ -53,10 +53,12 @@ button,input,textarea{font:inherit;color:inherit}
 .ogrid{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:0 40px;border-top:3px solid var(--navy)}
 .ocol h3{font:600 12.5px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:18px 0 6px}
 .ocol ul{list-style:none;margin:0;padding:0}
-.ocol li{font:600 18px/1.3 var(--display);color:var(--navy);padding:9px 0;border-bottom:1px solid var(--line)}
+.ocol li{font:600 17px/1.3 var(--display);color:var(--navy);padding:8px 0;border-bottom:1px solid var(--line)}
 .opipe{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:28px;font-size:14px;color:var(--muted)}
 .opipe b{font:600 12.5px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:6px}
-.opipe span{border:1px solid var(--line);padding:4px 10px;background:var(--panel)}
+.opipe a{border:1px solid var(--line);padding:4px 10px;background:var(--panel);color:var(--navy);text-decoration:none}
+.opipe a:hover{border-color:var(--accent);color:var(--accent)}
+.opipe em{font-style:normal;flex-basis:100%;font-size:13.5px}
 @media (max-width:820px){.ogrid{grid-template-columns:1fr}}
 .hiw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:32px 0 0}
 .hiw small{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:600}
@@ -87,11 +89,11 @@ button,input,textarea{font:inherit;color:inherit}
     <h2>Covered organizations</h2>
     <p>Postings are read daily from the official careers and procurement pages of these organizations. The portal is independent and not affiliated with them.</p>
     <div class="ogrid">
-      <div class="ocol"><h3>Development banks</h3><ul><li>World Bank</li><li>European Bank for Reconstruction and Development (EBRD)</li><li>Islamic Development Bank (IsDB)</li></ul></div>
-      <div class="ocol"><h3>United Nations system</h3><ul><li>UN Secretariat departments and offices</li><li>UN Environment Programme (UNEP)</li><li>Human Rights Office (OHCHR)</li><li>Humanitarian Affairs (OCHA)</li><li>UN Office on Drugs and Crime (UNODC)</li><li>UN Trade and Development (UNCTAD)</li><li>International Trade Centre (ITC)</li><li>UN-Habitat</li><li>Disaster Risk Reduction (UNDRR)</li><li>UNRWA</li><li>Regional commissions: ECA, ECE, ECLAC, ESCAP, ESCWA</li><li>Peace operations and political missions</li></ul></div>
-      <div class="ocol"><h3>Specialized agencies and others</h3><ul><li>UNESCO</li><li>UNIDO</li><li>International Telecommunication Union (ITU)</li><li>International Committee of the Red Cross (ICRC)</li><li>Enabel, Belgian development agency</li></ul></div>
+      <div class="ocol"><h3>Development banks and funds</h3><ul><li>World Bank</li><li>European Bank for Reconstruction and Development (EBRD)</li><li>Inter-American Development Bank (IDB)</li><li>Islamic Development Bank (IsDB)</li><li>International Monetary Fund (IMF)</li><li>Green Climate Fund (GCF)</li></ul></div>
+      <div class="ocol"><h3>United Nations system</h3><ul><li>UN Secretariat departments and offices</li><li>UN Development Programme (UNDP)</li><li>UNICEF</li><li>UN Population Fund (UNFPA)</li><li>UNOPS</li><li>World Food Programme (WFP)</li><li>UN Environment Programme (UNEP)</li><li>Human Rights Office (OHCHR)</li><li>Humanitarian Affairs (OCHA)</li><li>UN Office on Drugs and Crime (UNODC)</li><li>UN Trade and Development (UNCTAD)</li><li>UN-Habitat</li><li>Regional commissions: ECA, ECE, ECLAC, ESCAP, ESCWA</li><li>Peace operations and political missions</li></ul></div>
+      <div class="ocol"><h3>Specialized agencies and others</h3><ul><li>World Health Organization (WHO)</li><li>Food and Agriculture Organization (FAO)</li><li>International Labour Organization (ILO)</li><li>UNESCO</li><li>UNIDO</li><li>International Telecommunication Union (ITU)</li><li>International Atomic Energy Agency (IAEA)</li><li>African Union</li><li>GIZ, German development agency</li><li>Enabel, Belgian development agency</li><li>International Committee of the Red Cross (ICRC)</li></ul></div>
     </div>
-    <div class="opipe"><b>In the pipeline</b><span>Asian Development Bank</span><span>GIZ</span><span>ILO</span><span>Inter-American Development Bank</span><span>WHO</span><span>FAO</span><span>WFP</span><span>UNICEF</span><span>UNOPS</span><span>UNDP</span><span>IOM</span><span>UNFPA</span><span>Green Climate Fund</span><span>African Union</span></div>
+    <div class="opipe"><b>Check directly</b><a href="https://www.adb.org/work-with-us/careers" target="_blank" rel="noopener">Asian Development Bank</a><a href="https://www.afdb.org/en/about-us/careers" target="_blank" rel="noopener">African Development Bank</a><a href="https://job.ifad.org/" target="_blank" rel="noopener">IFAD</a><a href="https://www.iom.int/careers" target="_blank" rel="noopener">IOM</a><a href="https://www.unhcr.org/careers" target="_blank" rel="noopener">UNHCR</a><em>Their sites do not allow automated reading, so the portal does not collect them.</em></div>
   </div>
   </div>
   <div class="hiw" id="method">
@@ -316,9 +318,9 @@ details.out summary{cursor:pointer;font-weight:600}
     <li>The score is based on the title, organization, location and an excerpt of requirements where one is available. Read the full original text before applying, and check the deadline there too.</li>
   </ul>
   <div class="src" id="srcList">
-    <div><span><i class="dot live"></i>World Bank, UN Careers (UN Secretariat, UNEP, UN-Habitat, UNCTAD, OCHA, OHCHR, regional commissions), UNESCO, ITU, UNIDO, EBRD, ICRC, IsDB, Enabel</span><span class="muted" id="srcAll">connected</span></div>
-    <div><span><i class="dot"></i>ADB, GIZ, ILO, IDB, African Union, UNICEF, UNHCR, WFP, WHO, FAO, UNOPS</span><span class="muted">not connected yet</span></div>
-    <div><span class="muted">The database is refreshed automatically once a day. Websites that forbid automated reading are not collected.</span><span></span></div>
+    <div><span><i class="dot live"></i>World Bank, UN Careers, UNDP, UNICEF, UNFPA, UNOPS, WFP, WHO, FAO, ILO, UNESCO, UNIDO, ITU, IAEA, EBRD, IDB, IsDB, IMF, Green Climate Fund, African Union, GIZ, Enabel, ICRC</span><span class="muted" id="srcAll">connected</span></div>
+    <div><span><i class="dot"></i>ADB, African Development Bank, IFAD, IOM, UNHCR</span><span class="muted">not collected: sites do not allow automated reading</span></div>
+    <div><span class="muted">The database is refreshed automatically once a day.</span><span></span></div>
   </div>
 </section>
 
@@ -334,18 +336,12 @@ const split = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean)
 const WB_URL = 'https://projects.worldbank.org/en/projects-operations/procurement-detail/';
 
 const DIRECTORY = [
-  {name:'UNIDO', about:'Industry, innovation, small business. Consultants on projects worldwide.', url:'https://careers.unido.org/go/Consultancy-Opportunities/8954355'},
   {name:'UNDP procurement notices', about:'Individual contracts of country offices: governance, climate, economy, project evaluation.', url:'https://procurement-notices.undp.org'},
-  {name:'UN Careers', about:'UN Secretariat, UNEP, UN-Habitat, UNCTAD, regional commissions. Has a consultants section.', url:'https://careers.un.org'},
-  {name:'UNICEF', about:'Children, education, health, social protection. Many consultancies, some remote.', url:'https://jobs.unicef.org/jobs/'},
-  {name:'EBRD', about:'Finance, infrastructure, green economy. Central Asia, Caucasus, Eastern Europe. Russian is an asset.', url:'https://jobs.ebrd.com'},
+  {name:'Asian Development Bank', about:'Asia and the Pacific. Consultants register in the bank system (CSRN).', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'},
   {name:'African Development Bank', about:'Projects in Africa. The consultancy list states whether a notice is for individuals or firms. English and French.', url:'https://www.afdb.org/en/about-us/careers/current-vacancies/consultants'},
-  {name:'Islamic Development Bank', about:'IsDB member countries, including Central Asia. Finance, infrastructure, social sector. Arabic and French are an asset.', url:'https://careers.isdb.org'},
   {name:'UNHCR', about:'Refugees and humanitarian work. International and national consultants.', url:'https://unhcr.wd3.myworkdayjobs.com/External'},
-  {name:'WHO', about:'Health, epidemiology, medicines. Many consultant positions.', url:'https://careers.who.int'},
   {name:'IOM', about:'Migration. Some postings are on country office websites.', url:'https://www.iom.int/careers'},
-  {name:'Inter-American Development Bank', about:'Latin America and the Caribbean. Spanish and Portuguese. Check citizenship requirements.', url:'https://jobs.iadb.org'},
-  {name:'Asian Development Bank', about:'Asia and the Pacific. Consultants register in the bank system.', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'}
+  {name:'IFAD', about:'Rural development and agriculture finance. Staff posts and consultancies.', url:'https://job.ifad.org/'}
 ];
 
 const S = { demo: null, isDemo: false, showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Main', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
@@ -531,13 +527,19 @@ function profileText() {
   const p = S.profile, m = mode();
   return 'About the person: ' + p.summary + '\nTopics and skills: ' + p.themes.join(', ') + '\nLanguages: ' + p.languages.join(', ') + '\nYears of experience: ' + p.years + '\nCitizenship: ' + (p.citizenship || 'not stated') + '\nFocus of the mode "' + m.name + '": ' + (m.focus || 'no special focus');
 }
-async function shortlist(list, n) {
-  if (list.length <= n) return list;
+async function shortlistPart(list, n) {
   const lines = list.map(l => l.id + ' | ' + l.title + ' | ' + l.org + ' | ' + l.country + (l.level ? ' | ' + l.level : ''));
   const out = await askJson('From the list of postings choose up to ' + n + ' that fit this person best by content of the work, level and region. Do not take positions of a clearly different profession. If fewer fit, return fewer.\n\nPROFILE\n' + profileText() + '\n\nPOSTINGS (id | title | organization | place | level):\n' + lines.join('\n') + '\n\nReply ONLY with a JSON array of ids, from the best fit to the weaker ones.');
   const ids = (Array.isArray(out) ? out : []).map(String);
-  const picked = ids.map(id => list.find(l => l.id === id)).filter(Boolean);
-  return picked.length ? picked.slice(0, n) : list.slice(0, n);
+  return ids.map(id => list.find(l => l.id === id)).filter(Boolean).slice(0, n);
+}
+async function shortlist(list, n) {
+  if (list.length <= n) return list;
+  const size = 320, parts = Math.ceil(list.length / size);
+  if (parts === 1) { const one = await shortlistPart(list, n); return one.length ? one : list.slice(0, n); }
+  const per = Math.ceil(n / parts) + 3; let picked = [];
+  for (let i = 0; i < parts; i++) { setBusy('Screening postings: part ' + (i + 1) + ' of ' + parts + '…'); picked = picked.concat(await shortlistPart(list.slice(i * size, (i + 1) * size), per)); }
+  return picked.length ? picked.slice(0, n + 8) : list.slice(0, n);
 }
 async function runMatch() {
   readProfileForm(); $('matchErr').textContent = '';
@@ -557,7 +559,7 @@ async function runMatch() {
     }
     setBusy('Picking where else to look…');
     try {
-      const sug = await askJson('PROFILE\n' + profileText() + '\n\nDirectory of organizations (JSON): ' + JSON.stringify(DIRECTORY.map(d => ({ name: d.name, about: d.about }))) + '\n\nChoose 3 to 5 organizations from the directory where this person is most likely to find work, given topics, languages and region. Reply ONLY with a JSON array: [{"name": exact name from the directory, "reason": one sentence in English on why this person should look there}]');
+      const sug = await askJson('PROFILE\n' + profileText() + '\n\nDirectory of organizations (JSON): ' + JSON.stringify(DIRECTORY.map(d => ({ name: d.name, about: d.about }))) + '\n\nChoose 2 to 4 organizations from the directory where this person is most likely to find work, given topics, languages and region. Reply ONLY with a JSON array: [{"name": exact name from the directory, "reason": one sentence in English on why this person should look there}]');
       S.suggest = (Array.isArray(sug) ? sug : []).filter(s => s && DIRECTORY.some(d => d.name === s.name)).slice(0, 5).map(s => ({ name: s.name, reason: String(s.reason || '') }));
     } catch (e) {}
     S.busy = false; setBusy(''); $('parseStatus').textContent = ''; renderAll(); save();
