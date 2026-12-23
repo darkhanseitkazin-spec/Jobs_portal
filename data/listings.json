@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23 11:01 UTC",
+"updated": "2026-12-23 11:07 UTC",
 "count": 725,
 "items": [
 {
@@ -2388,21 +2388,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN284783",
-"kind": "A",
-"org": "United Nations Office at Geneva",
-"title": "Tour Guide Visitors' Service",
-"country": "Geneva",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2027-01-10",
-"posted": "",
-"project": "",
-"req": "Public Information",
-"url": "https://careers.un.org/jobSearchDescription/284783?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290764",
 "kind": "A",
 "org": "Office of the High Commissioner for Human Rights",
@@ -2415,6 +2400,21 @@
 "project": "",
 "req": "Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290764?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN284783",
+"kind": "A",
+"org": "United Nations Office at Geneva",
+"title": "Tour Guide Visitors' Service",
+"country": "Geneva",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2027-01-10",
+"posted": "",
+"project": "",
+"req": "Public Information",
+"url": "https://careers.un.org/jobSearchDescription/284783?language=en",
 "source": "un_careers"
 },
 {
@@ -3108,21 +3108,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290208",
-"kind": "V",
-"org": "United Nations Interim Force in Lebanon",
-"title": "FIXED ASSET MANAGEMENT OFFICER",
-"country": "Naqoura",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
-"url": "https://careers.un.org/jobSearchDescription/290208?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290230",
 "kind": "A",
 "org": "Economic Commission for Europe",
@@ -3135,6 +3120,21 @@
 "project": "",
 "req": "Programme Management",
 "url": "https://careers.un.org/jobSearchDescription/290230?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290208",
+"kind": "V",
+"org": "United Nations Interim Force in Lebanon",
+"title": "FIXED ASSET MANAGEMENT OFFICER",
+"country": "Naqoura",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2026-12-26",
+"posted": "",
+"project": "",
+"req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
+"url": "https://careers.un.org/jobSearchDescription/290208?language=en",
 "source": "un_careers"
 },
 {
@@ -3363,21 +3363,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290747",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination)",
-"country": "Port-Au-Prince",
-"scope": "intl",
-"level": "P-2",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290747?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290602",
 "kind": "V",
 "org": "International Court of Justice",
@@ -3390,6 +3375,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Telecommunications Technology",
 "url": "https://careers.un.org/jobSearchDescription/290602?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290747",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination)",
+"country": "Port-Au-Prince",
+"scope": "intl",
+"level": "P-2",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290747?language=en",
 "source": "un_careers"
 },
 {
@@ -3903,21 +3903,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290679",
-"kind": "A",
-"org": "Economic Commission for Africa",
-"title": "Treasury Assistant",
-"country": "Addis Ababa",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-24",
-"posted": "",
-"project": "",
-"req": "Finance",
-"url": "https://careers.un.org/jobSearchDescription/290679?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290946",
 "kind": "A",
 "org": "Economic and Social Commission for Western Asia",
@@ -3930,6 +3915,21 @@
 "project": "",
 "req": "Statistics",
 "url": "https://careers.un.org/jobSearchDescription/290946?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290679",
+"kind": "A",
+"org": "Economic Commission for Africa",
+"title": "Treasury Assistant",
+"country": "Addis Ababa",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-24",
+"posted": "",
+"project": "",
+"req": "Finance",
+"url": "https://careers.un.org/jobSearchDescription/290679?language=en",
 "source": "un_careers"
 },
 {
@@ -3948,21 +3948,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290660",
-"kind": "V",
-"org": "Office of the High Commissioner for Human Rights",
-"title": "ASSISTANT HUMAN RIGHTS OFFICER (PUBLIC POLICY) TJO",
-"country": "Bogota",
-"scope": "national",
-"level": "NO-A",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290660?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290075",
 "kind": "V",
 "org": "United Nations Relief and Works Agency (UNRWA)",
@@ -3975,6 +3960,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290075?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290660",
+"kind": "V",
+"org": "Office of the High Commissioner for Human Rights",
+"title": "ASSISTANT HUMAN RIGHTS OFFICER (PUBLIC POLICY) TJO",
+"country": "Bogota",
+"scope": "national",
+"level": "NO-A",
+"deadline": "2026-12-31",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290660?language=en",
 "source": "un_careers"
 },
 {
@@ -3993,21 +3993,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290656",
-"kind": "V",
-"org": "Department of Political Affairs",
-"title": "Political Affairs Officer (Temporary Job Opening)",
-"country": "New York",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2026-12-27",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Political Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290656?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN289186",
 "kind": "V",
 "org": "Resident Coordinator System",
@@ -4020,6 +4005,21 @@
 "project": "",
 "req": "Economic, Social and Development / Sustainable Development",
 "url": "https://careers.un.org/jobSearchDescription/289186?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290656",
+"kind": "V",
+"org": "Department of Political Affairs",
+"title": "Political Affairs Officer (Temporary Job Opening)",
+"country": "New York",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Political Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290656?language=en",
 "source": "un_careers"
 },
 {
@@ -4188,6 +4188,21 @@
 "source": "un_careers"
 },
 {
+"id": "UN290241",
+"kind": "A",
+"org": "International Trade Centre",
+"title": "International Consultant: Agribusiness Investment and Finance Consultant for Pilot FCF Case",
+"country": "Geneva",
+"scope": "intl",
+"level": "CON",
+"deadline": "2027-01-10",
+"posted": "",
+"project": "",
+"req": "Programme Management",
+"url": "https://careers.un.org/jobSearchDescription/290241?language=en",
+"source": "un_careers"
+},
+{
 "id": "UN290680",
 "kind": "A",
 "org": "United Nations Office at Vienna",
@@ -4215,21 +4230,6 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Aviation",
 "url": "https://careers.un.org/jobSearchDescription/288792?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN290241",
-"kind": "A",
-"org": "International Trade Centre",
-"title": "International Consultant: Agribusiness Investment and Finance Consultant for Pilot FCF Case",
-"country": "Geneva",
-"scope": "intl",
-"level": "CON",
-"deadline": "2027-01-10",
-"posted": "",
-"project": "",
-"req": "Programme Management",
-"url": "https://careers.un.org/jobSearchDescription/290241?language=en",
 "source": "un_careers"
 },
 {
@@ -4398,21 +4398,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290864",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team",
-"country": "Havana",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-20",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290864?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290464",
 "kind": "A",
 "org": "International Trade Centre",
@@ -4425,6 +4410,21 @@
 "project": "",
 "req": "Programme Management",
 "url": "https://careers.un.org/jobSearchDescription/290464?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290864",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team",
+"country": "Havana",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2027-01-20",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290864?language=en",
 "source": "un_careers"
 },
 {
@@ -6198,21 +6198,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290703",
-"kind": "V",
-"org": "Department of Management Strategy, Policy and Compliance Office of the Under-Secretary-General",
-"title": "Management and Programme Analyst",
-"country": "New York",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2027-02-03",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Management and Analysis",
-"url": "https://careers.un.org/jobSearchDescription/290703?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290756",
 "kind": "V",
 "org": "Office for the Coordination of Humanitarian Affairs",
@@ -6225,6 +6210,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Humanitarian Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290756?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290703",
+"kind": "V",
+"org": "Department of Management Strategy, Policy and Compliance Office of the Under-Secretary-General",
+"title": "Management and Programme Analyst",
+"country": "New York",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2027-02-03",
+"posted": "",
+"project": "",
+"req": "Management and Administration / Management and Analysis",
+"url": "https://careers.un.org/jobSearchDescription/290703?language=en",
 "source": "un_careers"
 },
 {
@@ -6588,21 +6588,6 @@
 "source": "unido_staff"
 },
 {
-"id": "unido_staff-1381891555",
-"kind": "V",
-"org": "UNIDO",
-"title": "Expert(e) en durabilité des entreprises - Côte d'Ivoire",
-"country": "Home Based, Home Based",
-"scope": "national",
-"level": "ISA-NOC",
-"deadline": "2027-01-11",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.unido.org/job/Home-Based-Expert%28e%29-en-durabilit%C3%A9-des-entreprises-C%C3%B4te-d&apos;Ivoire/1381891555/",
-"source": "unido_staff"
-},
-{
 "id": "unido_staff-1381875855",
 "kind": "V",
 "org": "UNIDO",
@@ -6615,6 +6600,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unido.org/job/Vienna-Industrial-Development-Officer/1381875855/",
+"source": "unido_staff"
+},
+{
+"id": "unido_staff-1381891555",
+"kind": "V",
+"org": "UNIDO",
+"title": "Expert(e) en durabilité des entreprises - Côte d'Ivoire",
+"country": "Home Based, Home Based",
+"scope": "national",
+"level": "ISA-NOC",
+"deadline": "2027-01-11",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.unido.org/job/Home-Based-Expert%28e%29-en-durabilit%C3%A9-des-entreprises-C%C3%B4te-d&apos;Ivoire/1381891555/",
 "source": "unido_staff"
 },
 {
@@ -6723,21 +6723,6 @@
 "source": "unido_staff"
 },
 {
-"id": "unido_staff-1379716955",
-"kind": "V",
-"org": "UNIDO",
-"title": "National Communication Consultant",
-"country": "Cairo, Egypt",
-"scope": "national",
-"level": "ISA-NOB",
-"deadline": "2027-01-04",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.unido.org/job/Cairo-National-Communication-Consultant/1379716955/",
-"source": "unido_staff"
-},
-{
 "id": "unido_staff-1379730555",
 "kind": "V",
 "org": "UNIDO",
@@ -6750,6 +6735,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unido.org/job/Vienna-Team-Assistant-%28HR-Data-&-Operations%29/1379730555/",
+"source": "unido_staff"
+},
+{
+"id": "unido_staff-1379716955",
+"kind": "V",
+"org": "UNIDO",
+"title": "National Communication Consultant",
+"country": "Cairo, Egypt",
+"scope": "national",
+"level": "ISA-NOB",
+"deadline": "2027-01-04",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.unido.org/job/Cairo-National-Communication-Consultant/1379716955/",
 "source": "unido_staff"
 },
 {
