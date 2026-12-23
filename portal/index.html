@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Подбор вакансий и ассайнментов</title>
+<meta name="claude:search" content="Портал подбора консультантских заданий и вакансий в международных организациях. Человек загружает резюме или пишет о себе, проверяет профиль и получает список объявлений с процентом схожести, объяснением и советом, подаваться или нет. Светлая спокойная страница с карточками объявлений, тремя шагами и переключателем режимов. Job matching, consultancy assignments, World Bank procurement notices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Onest:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* layout: one calm column, three numbered steps on top, cards below; teal accent, semantic colours only on verdicts */
+:root{--bg:#f3f6f5;--surface:#ffffff;--ink:#13211f;--muted:#5a6a67;--line:#d9e1df;--accent:#0b6b5d;--accent-soft:#dcf0eb;--good:#1c7a3e;--good-soft:#e2f3e6;--warn:#9a5b00;--warn-soft:#fbeed3;--bad:#a2382a;--bad-soft:#f9e3df;--display:"Onest","Golos Text",system-ui,sans-serif;--body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1716;--surface:#17211f;--ink:#e8efed;--muted:#9aaba7;--line:#2b3936;--accent:#5fd0bb;--accent-soft:#16332e;--good:#6fd08e;--good-soft:#17301f;--warn:#f0b65a;--warn-soft:#33270f;--bad:#f09283;--bad-soft:#361b17}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1716;--surface:#17211f;--ink:#e8efed;--muted:#9aaba7;--line:#2b3936;--accent:#5fd0bb;--accent-soft:#16332e;--good:#6fd08e;--good-soft:#17301f;--warn:#f0b65a;--warn-soft:#33270f;--bad:#f09283;--bad-soft:#361b17}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+main{max-width:860px;margin:0 auto;padding:28px 18px 80px;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;line-height:1.2}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.muted{color:var(--muted)}
+.btn{background:var(--accent);color:var(--surface);border:0;border-radius:10px;padding:11px 18px;font-weight:600;cursor:pointer}
+.btn[disabled]{opacity:.5;cursor:default}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.top h1{font-size:30px;font-weight:700}
+.top p{margin:8px 0 0;max-width:60ch}
+.today{display:flex;gap:10px 28px;flex-wrap:wrap;align-items:baseline;margin-top:16px;padding:14px 18px;background:var(--accent-soft);border-radius:12px}
+.today b{font:700 26px var(--display);color:var(--accent);font-variant-numeric:tabular-nums;margin-right:6px}
+.today .when{margin-left:auto;font-size:14px}
+.steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;padding:0;list-style:none}
+.steps li{flex:1 1 180px;display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px}
+.steps b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--line);font-size:13px;font-weight:600;flex:none}
+.steps li.done b{background:var(--accent);color:var(--surface)}
+.steps li.now{border-color:var(--accent)}
+</style>
+<header class="top">
+  <h1>Подбор вакансий и ассайнментов</h1>
+  <p class="muted">Расскажи о себе один раз. Портал сам прочитает открытые объявления международных организаций и покажет, где у тебя хорошие шансы и почему.</p>
+  <div class="today" id="today" aria-live="polite">
+    <span><b id="tA">…</b>ассайнментов</span>
+    <span><b id="tV">…</b>вакансий</span>
+    <span><b id="tO">…</b>организаций</span>
+    <span class="when muted" id="tWhen">считаю открытые объявления</span>
+  </div>
+  <ol class="steps" id="steps">
+    <li id="st1" class="now"><b>1</b><span>Резюме или пара абзацев о себе</span></li>
+    <li id="st2"><b>2</b><span>Портал сам сравнит тебя с базой</span></li>
+    <li id="st3"><b>3</b><span>Смотри подборку с процентом</span></li>
+  </ol>
+</header>
+
+<style>
+.about h2,.profile h2,.feed h2,.more h2,.how h2{font-size:20px;font-weight:700;margin-bottom:6px}
+.drop{margin-top:14px;border:1.5px dashed var(--line);border-radius:12px;padding:18px;text-align:center;cursor:pointer;background:var(--bg)}
+.drop.over{border-color:var(--accent);background:var(--accent-soft)}
+.drop input{display:none}
+.or{margin:12px 0 8px;font-size:14px}
+textarea,input[type=text],input[type=number]{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+textarea{min-height:120px;resize:vertical}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.note{font-size:14px;margin:0}
+.err{color:var(--bad);font-size:14px;margin:8px 0 0;min-height:1em}
+</style>
+<section class="panel about" id="aboutSec">
+  <h2>1. Расскажи о себе</h2>
+  <p class="note muted">Подойдёт резюме в PDF или Word, выгрузка профиля LinkedIn в PDF или просто текст своими словами: чем занимался, сколько лет, в каких странах, какие языки.</p>
+  <label class="drop" id="drop" for="fileIn">
+    <input type="file" id="fileIn" accept=".pdf,.docx,.txt,.md">
+    <strong>Перетащи файл сюда</strong> или нажми, чтобы выбрать<br><span class="muted note" id="fileName">PDF, DOCX или TXT</span>
+  </label>
+  <p class="or muted">или напиши текстом</p>
+  <textarea id="cvText" placeholder="Например: 11 лет управлял грантовыми программами для стартапов и науки в Казахстане на проектах Всемирного банка. Свободно говорю на русском, казахском и английском..."></textarea>
+  <div class="row">
+    <button class="btn" id="parseBtn">Найти подходящие объявления</button>
+    <span class="note muted" id="parseStatus"></span>
+  </div>
+  <p class="err" id="parseErr" aria-live="polite"></p>
+</section>
+
+<style>
+.profile[hidden]{display:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.grid .wide{grid-column:1/-1}
+.grid label{display:flex;flex-direction:column;gap:5px;font-size:14px;font-weight:500}
+.grid small{font-weight:400;color:var(--muted)}
+.check{flex-direction:row!important;align-items:center;gap:8px!important}
+.modes{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:600}
+.modeBox{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.modeBox h3{font-size:16px}
+@media (max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="panel profile" id="profileSec" hidden>
+  <h2>Твой профиль</h2>
+  <p class="note muted">Так портал тебя понял. Поправь, если что-то не так: от этого зависит подборка.</p>
+  <div class="grid">
+    <label class="wide">Коротко о тебе<textarea id="pSummary" style="min-height:84px"></textarea></label>
+    <label class="wide">Темы и навыки <small>через запятую</small><input type="text" id="pThemes"></label>
+    <label>Языки <small>через запятую</small><input type="text" id="pLangs"></label>
+    <label>Лет опыта<input type="number" id="pYears" min="0" max="60"></label>
+    <label>Гражданство<input type="text" id="pCitizen"></label>
+    <label>Национальные позиции показывать в странах <small>через запятую</small><input type="text" id="pNational"></label>
+    <label class="wide check"><input type="checkbox" id="pOnsite"> Готов к работе на месте на полный срок, не только удалённо</label>
+  </div>
+  <div class="modeBox">
+    <h3>Режим подбора</h3>
+    <p class="note muted">Один профиль, разные акценты. Например, отдельно «инновации и гранты» и отдельно «адаптация и safeguards».</p>
+    <div class="modes" id="modes"></div>
+    <div class="grid" id="modeEdit">
+      <label>Название режима<input type="text" id="mName"></label>
+      <label>На чём сделать акцент<input type="text" id="mFocus" placeholder="например: гранты, стартапы, акселераторы"></label>
+    </div>
+  </div>
+  <div class="row">
+    <button class="btn" id="matchBtn">Пересчитать подборку</button>
+    <button class="btn ghost" id="redoBtn">Изменить текст о себе</button>
+    <span class="note muted" id="matchStatus"></span>
+  </div>
+  <p class="err" id="matchErr" aria-live="polite"></p>
+</section>
+
+<style>
+.who{margin-top:12px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;font-size:14.5px;display:flex;gap:8px 16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.who[hidden]{display:none}
+.linkbtn{background:none;border:0;padding:0;color:var(--accent);font-weight:600;cursor:pointer;font-size:14.5px}
+.feedHead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;margin-top:14px;border-bottom:1px solid var(--line)}
+.tab{background:none;border:0;border-bottom:2px solid transparent;padding:8px 12px;cursor:pointer;color:var(--muted);font-weight:500}
+.tab.on{color:var(--ink);border-bottom-color:var(--accent)}
+.cards{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;grid-template-columns:76px 1fr;gap:16px;background:var(--surface)}
+.score{display:flex;flex-direction:column;align-items:center;gap:4px}
+.ring{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:700 19px var(--display);font-variant-numeric:tabular-nums;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--line) 0)}
+.ring span{width:50px;height:50px;border-radius:50%;background:var(--surface);display:grid;place-items:center}
+.ring.none{background:var(--line);color:var(--muted);font-size:15px}
+.card h3{font-size:17px;font-weight:700}
+.meta{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-top:5px}
+.tag{font-size:12.5px;border-radius:6px;padding:2px 8px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.why{margin:10px 0 0;font-size:15px}
+.why b{font-weight:600}
+.verdict{display:inline-block;border-radius:8px;padding:3px 10px;font-size:13.5px;font-weight:600;margin-top:10px}
+.v-apply{background:var(--good-soft);color:var(--good)}
+.v-consider{background:var(--accent-soft);color:var(--accent)}
+.v-stretch{background:var(--warn-soft);color:var(--warn)}
+.v-skip{background:var(--bg);color:var(--muted)}
+.v-block{background:var(--bad-soft);color:var(--bad)}
+.card a{color:var(--accent);font-weight:600;font-size:14.5px}
+.foot{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.soon{color:var(--warn);font-weight:600}
+.empty{padding:22px;text-align:center;border:1px dashed var(--line);border-radius:12px;margin-top:16px}
+details.out{margin-top:18px}
+details.out summary{cursor:pointer;font-weight:600}
+@media (max-width:520px){.card{grid-template-columns:1fr}.score{flex-direction:row}}
+</style>
+<section class="panel feed" id="feedSec">
+  <div class="feedHead">
+    <div>
+      <h2 id="feedTitle">Открытые объявления</h2>
+      <p class="note muted" id="feedSub">Загружаю объявления…</p>
+      <p class="note" id="feedBusy" aria-live="polite" style="color:var(--accent);font-weight:600"></p>
+    </div>
+    <div class="modes" id="feedModes"></div>
+  </div>
+  <div class="who" id="who" hidden></div>
+  <div class="tabs" role="tablist">
+    <button class="tab on" id="tabA" role="tab">Ассайнменты <span id="cntA"></span></button>
+    <button class="tab" id="tabV" role="tab">Вакансии <span id="cntV"></span></button>
+  </div>
+  <div class="cards" id="cards"></div>
+  <details class="out" id="outBox" hidden>
+    <summary id="outSum">Не подходит по жёстким условиям</summary>
+    <div class="cards" id="outCards"></div>
+  </details>
+  <details class="out" id="restBox" hidden>
+    <summary id="restSum">Остальные объявления</summary>
+    <div class="cards" id="restCards"></div>
+  </details>
+</section>
+
+<style>
+.more[hidden]{display:none}
+.orgs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:14px}
+.org{border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.org h3{font-size:16px}
+.org p{margin:0;font-size:14.5px}
+.org a{color:var(--accent);font-weight:600;font-size:14.5px;margin-top:auto}
+</style>
+<section class="panel more" id="moreSec" hidden>
+  <h2>Куда ещё посмотреть</h2>
+  <p class="note muted">Эти организации портал пока не читает сам. По твоему профилю туда стоит заглянуть вручную.</p>
+  <div class="orgs" id="orgs"></div>
+</section>
+
+<style>
+.how ul{margin:10px 0 0;padding-left:20px}
+.how li{margin:4px 0}
+.src{display:flex;flex-direction:column;gap:6px;margin-top:12px;font-size:14.5px}
+.src div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--line);margin-right:8px}
+.dot.live{background:var(--good)}
+</style>
+<section class="panel how">
+  <h2>Как это работает</h2>
+  <ul>
+    <li>Портал собирает открытые объявления с официальных сайтов: консультантские задания и штатные вакансии. Тендеры для фирм не показывает.</li>
+    <li>Сначала отсекает то, куда тебе нельзя: чужие национальные позиции, обязательные языки, которых у тебя нет.</li>
+    <li>Остальное сравнивает с профилем и ставит процент. Это оценка соответствия требованиям, а не вероятность победы.</li>
+    <li>Сначала из всей базы отбираются объявления, близкие к профилю, и только они оцениваются подробно. Остальные лежат внизу списка без процента.</li>
+    <li>Оценка строится по названию, организации, месту и выдержке из требований, где она есть. Перед подачей читай полный текст в оригинале, срок подачи тоже сверяй там.</li>
+  </ul>
+  <div class="src" id="srcList">
+    <div><span><i class="dot live"></i>Всемирный банк, UN Careers (Секретариат ООН, ЮНЕП, ООН-Хабитат, ЮНКТАД, УКГВ, УВКПЧ, региональные комиссии), ПРООН, ЮНИДО, ЕБРР</span><span class="muted" id="srcAll">подключены</span></div>
+    <div><span><i class="dot"></i>ЮНИСЕФ, Африканский банк развития, УВКБ, ВПП, ВОЗ, ЮНОПС</span><span class="muted">следующие в очереди</span></div>
+    <div><span class="muted">База обновляется автоматически раз в сутки.</span><span></span></div>
+  </div>
+</section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js" defer></script>
+<script type="module">
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const split = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean);
+const WB_URL = 'https://projects.worldbank.org/en/projects-operations/procurement-detail/';
+
+const DIRECTORY = [
+  {name:'ЮНИДО', about:'Промышленность, инновации, малый бизнес. Консультанты на проектах по всему миру.', url:'https://careers.unido.org/go/Consultancy-Opportunities/8954355'},
+  {name:'ПРООН, закупки', about:'Индивидуальные контракты страновых офисов: управление, климат, экономика, оценка проектов.', url:'https://procurement-notices.undp.org'},
+  {name:'UN Careers', about:'Секретариат ООН, ЮНЕП, ООН-Хабитат, ЮНКТАД, региональные комиссии. Есть раздел консультантов.', url:'https://careers.un.org'},
+  {name:'ЮНИСЕФ', about:'Дети, образование, здоровье, соцзащита. Много консультаций, часть удалённых.', url:'https://jobs.unicef.org/jobs/'},
+  {name:'ЕБРР', about:'Финансы, инфраструктура, зелёная экономика. Центральная Азия, Кавказ, Восточная Европа. Русский язык помогает.', url:'https://jobs.ebrd.com'},
+  {name:'Африканский банк развития', about:'Проекты в Африке. В списке консультаций отмечено, для индивидуалов или для фирм. Английский и французский.', url:'https://www.afdb.org/en/about-us/careers/current-vacancies/consultants'},
+  {name:'Исламский банк развития', about:'Страны-члены ИБР, включая Центральную Азию. Финансы, инфраструктура, социальный сектор. Арабский и французский в плюс.', url:'https://careers.isdb.org'},
+  {name:'УВКБ ООН', about:'Беженцы и гуманитарная работа. Международные и национальные консультанты.', url:'https://unhcr.wd3.myworkdayjobs.com/External'},
+  {name:'ВОЗ', about:'Здравоохранение, эпидемиология, лекарства. Много консультантских позиций.', url:'https://careers.who.int'},
+  {name:'МОМ', about:'Миграция. Часть объявлений на сайтах страновых офисов.', url:'https://www.iom.int/careers'},
+  {name:'Межамериканский банк развития', about:'Латинская Америка и Карибы. Испанский и португальский. Проверь требования к гражданству.', url:'https://jobs.iadb.org'},
+  {name:'Азиатский банк развития', about:'Азия и Тихий океан. Консультанты регистрируются в системе банка.', url:'https://www.adb.org/business/how-to/how-can-i-become-adb-consultant'}
+];
+
+const S = { showProfile: false, busy: false, listings: [], updated: '', loaded: false, profile: null, modes: [{id:'m1', name:'Основной', focus:''}], active: 'm1', results: {}, suggest: null, tab: 'A' };
+let db = null, uid = null, sample = null;
+
+const daysLeft = d => { if (!d) return null; const ms = new Date(d + 'T23:59:59') - new Date(); return Math.ceil(ms / 864e5); };
+const mode = () => S.modes.find(m => m.id === S.active) || S.modes[0];
+const openListings = () => S.listings.filter(l => { const n = daysLeft(l.deadline); return n == null || n >= 1; });
+
+function setSteps() {
+  const has = !!S.profile, res = !!S.results[S.active];
+  $('st1').className = has ? 'done' : 'now';
+  $('st2').className = res ? 'done' : (has ? 'now' : '');
+  $('st3').className = res ? 'now' : '';
+}
+
+function renderModes() {
+  for (const box of [$('modes'), $('feedModes')]) {
+    box.replaceChildren();
+    if (box.id === 'feedModes' && (!S.profile || S.modes.length < 2)) continue;
+    S.modes.forEach(m => {
+      const b = el('button', 'chip' + (m.id === S.active ? ' on' : ''), m.name || 'Без названия');
+      b.type = 'button';
+      b.onclick = () => { readProfileForm(); S.active = m.id; fillModeForm(); renderAll(); save(); };
+      box.append(b);
+    });
+    if (box.id === 'modes') {
+      const add = el('button', 'chip', '+ ещё режим'); add.type = 'button';
+      add.onclick = () => { readProfileForm(); const id = 'm' + Date.now(); S.modes.push({id, name:'Новый режим', focus:''}); S.active = id; fillModeForm(); renderAll(); $('mName').focus(); $('mName').select(); };
+      box.append(add);
+    }
+  }
+}
+
+function fillProfileForm() {
+  const p = S.profile; if (!p) return;
+  $('pSummary').value = p.summary || '';
+  $('pThemes').value = (p.themes || []).join(', ');
+  $('pLangs').value = (p.languages || []).join(', ');
+  $('pYears').value = p.years ?? '';
+  $('pCitizen').value = p.citizenship || '';
+  $('pNational').value = (p.nationalCountries || []).join(', ');
+  $('pOnsite').checked = !!p.onsite;
+  fillModeForm();
+}
+function fillModeForm() { const m = mode(); $('mName').value = m.name; $('mFocus').value = m.focus; }
+function readProfileForm() {
+  if (!S.profile) return;
+  Object.assign(S.profile, { summary: $('pSummary').value.trim(), themes: split($('pThemes').value), languages: split($('pLangs').value), years: Number($('pYears').value) || 0, citizenship: $('pCitizen').value.trim(), nationalCountries: split($('pNational').value), onsite: $('pOnsite').checked });
+  const m = mode(); m.name = $('mName').value.trim() || 'Без названия'; m.focus = $('mFocus').value.trim();
+}
+
+const VERDICT = { apply:['Подавайся','v-apply','var(--good)'], consider:['Стоит попробовать','v-consider','var(--accent)'], stretch:['С натяжкой','v-stretch','var(--warn)'], skip:['Не трать время','v-skip','var(--muted)'] };
+
+function card(l, r) {
+  const c = el('article', 'card');
+  const sc = el('div', 'score');
+  if (r && r.blocker) { const ring = el('div', 'ring none', 'нет'); sc.append(ring); }
+  else if (r) { const v = VERDICT[r.advice] || VERDICT.skip; const ring = el('div', 'ring'); ring.style.setProperty('--p', r.score); ring.style.setProperty('--c', v[2]); ring.append(el('span', '', r.score + '%')); sc.append(ring); }
+  else { sc.append(el('div', 'ring none', '?')); }
+  const body = el('div');
+  body.append(el('h3', '', l.title));
+  const meta = el('div', 'meta');
+  meta.append(el('span', '', l.org), el('span', '', l.country));
+  if (l.level && l.level !== 'CON') meta.append(el('span', 'tag', l.level));
+  meta.append(el('span', 'tag', l.scope === 'intl' ? 'международная' : l.scope === 'national' ? 'национальная' : 'тип не указан'));
+  body.append(meta);
+  if (l.project) body.append(el('div', 'meta', 'Проект: ' + l.project));
+  if (r && r.blocker) {
+    const p = el('p', 'why'); p.append(el('b', '', 'Почему нет: '), document.createTextNode(r.blocker)); body.append(p);
+    body.append(el('span', 'verdict v-block', 'Не подходит по условиям'));
+  } else if (r) {
+    const p1 = el('p', 'why'); p1.append(el('b', '', 'Совпало: '), document.createTextNode(r.match || '')); body.append(p1);
+    const p2 = el('p', 'why'); p2.append(el('b', '', 'Не хватает: '), document.createTextNode(r.gap || '')); body.append(p2);
+    const v = VERDICT[r.advice] || VERDICT.skip; body.append(el('span', 'verdict ' + v[1], v[0]));
+  } else if (l.req) { body.append(el('p', 'why muted', l.req)); }
+  const foot = el('div', 'foot');
+  const n = daysLeft(l.deadline);
+  if (n == null) foot.append(el('span', 'muted', 'Срок подачи смотри в оригинале'));
+  else foot.append(el('span', n <= 3 ? 'soon' : 'muted', (n <= 3 ? 'Срок на исходе: до ' : 'До ') + new Date(l.deadline).toLocaleDateString('ru-RU', {day:'numeric', month:'long'}) + ', осталось ' + n + ' дн.'));
+  const a = el('a', '', 'Открыть оригинал'); a.href = (typeof l.url === 'string' && l.url.startsWith('https://')) ? l.url : WB_URL + encodeURIComponent(l.id); a.target = '_blank'; a.rel = 'noopener'; foot.append(a);
+  body.append(foot);
+  c.append(sc, body);
+  return c;
+}
+
+function renderFeed() {
+  const all = openListings(), res = S.results[S.active];
+  const kind = S.tab, list = all.filter(l => (l.kind || 'A') === kind);
+  $('tabA').className = 'tab' + (kind === 'A' ? ' on' : ''); $('tabV').className = 'tab' + (kind === 'V' ? ' on' : '');
+  const nA = all.filter(l => (l.kind || 'A') === 'A').length, nV = all.length - nA;
+  $('cntA').textContent = nA ? '(' + nA + ')' : ''; $('cntV').textContent = nV ? '(' + nV + ')' : '';
+  if (S.loaded) { $('tA').textContent = nA; $('tV').textContent = nV; $('tO').textContent = new Set(all.map(l => l.org)).size; $('tWhen').textContent = all.length ? 'открыто на сегодня, обновлено ' + (S.updated || 'сегодня') : 'объявления не загрузились'; }
+  $('srcAll').textContent = all.length ? all.length + ' открытых, данные от ' + (S.updated || 'сегодня') : 'подключены';
+  const cards = $('cards'); cards.replaceChildren(); $('outBox').hidden = true; $('restBox').hidden = true;
+  if (!S.loaded) { $('feedSub').textContent = 'Загружаю объявления…'; return; }
+  if (!list.length) { $('feedSub').textContent = ''; cards.append(el('div', 'empty muted', all.length ? 'В этой вкладке пока пусто.' : 'Объявления не загрузились. Обнови страницу чуть позже.')); return; }
+  const byDate = (a, b) => (daysLeft(a.deadline) ?? 999) - (daysLeft(b.deadline) ?? 999);
+  const scoredHere = res ? list.filter(l => res[l.id]) : [];
+  if (!scoredHere.length) {
+    $('feedTitle').textContent = 'Открытые объявления';
+    $('feedSub').textContent = S.busy ? 'Идёт подбор, проценты появятся через минуту…' : S.profile ? 'Открой профиль и нажми «Пересчитать подборку», чтобы увидеть процент схожести.' : 'Пока без оценки. Расскажи о себе выше, и у объявлений появится процент схожести.';
+    [...list].sort(byDate).slice(0, 60).forEach(l => cards.append(card(l, null)));
+    if (list.length > 60) cards.append(el('div', 'empty muted', 'Показаны 60 ближайших по сроку из ' + list.length + '. После подбора наверху будут самые подходящие.'));
+    return;
+  }
+  const ok = [], out = [], rest = [];
+  list.forEach(l => { const r = res[l.id]; if (!r) rest.push(l); else (r.blocker ? out : ok).push([l, r]); });
+  ok.sort((a, b) => b[1].score - a[1].score);
+  $('feedTitle').textContent = 'Твоя подборка';
+  const strong = ok.filter(x => x[1].score >= 60).length;
+  $('feedSub').textContent = 'Режим «' + mode().name + '». Просмотрено ' + list.length + ', подробно оценено ' + (ok.length + out.length) + ', сильных совпадений ' + strong + '.';
+  if (!ok.length) cards.append(el('div', 'empty muted', 'Среди открытых объявлений подходящих не нашлось. Посмотри раздел «Куда ещё посмотреть».'));
+  ok.forEach(([l, r]) => cards.append(card(l, r)));
+  if (out.length) { $('outBox').hidden = false; $('outSum').textContent = 'Не подходит по жёстким условиям (' + out.length + ')'; const oc = $('outCards'); oc.replaceChildren(); out.forEach(([l, r]) => oc.append(card(l, r))); }
+  if (rest.length) { $('restBox').hidden = false; $('restSum').textContent = 'Остальные объявления, далёкие от профиля (' + rest.length + ')'; const rc = $('restCards'); rc.replaceChildren(); rest.sort(byDate).slice(0, 80).forEach(l => rc.append(card(l, null))); }
+}
+
+function renderWho() {
+  const box = $('who'); box.replaceChildren(); if (!S.profile) { box.hidden = true; return; }
+  box.hidden = false;
+  const p = S.profile, bits = [p.years ? p.years + ' лет опыта' : '', (p.languages || []).join(', '), p.citizenship ? 'гражданство: ' + p.citizenship : ''].filter(Boolean).join(' · ');
+  box.append(el('span', '', 'Подбор для профиля: ' + (p.themes || []).slice(0, 4).join(', ') + (bits ? ' · ' + bits : '')));
+  const b = el('button', 'linkbtn', S.showProfile ? 'Скрыть профиль' : 'Проверить и поправить профиль'); b.type = 'button';
+  b.onclick = () => { S.showProfile = !S.showProfile; renderAll(); if (S.showProfile) $('profileSec').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  box.append(b);
+}
+function renderMore() {
+  const sec = $('moreSec'), sug = S.suggest;
+  if (!sug || !sug.length) { sec.hidden = true; return; }
+  sec.hidden = false; const box = $('orgs'); box.replaceChildren();
+  sug.forEach(s => { const o = DIRECTORY.find(d => d.name === s.name); if (!o) return; const c = el('div', 'org'); c.append(el('h3', '', o.name), el('p', '', s.reason || o.about)); const a = el('a', '', 'Страница вакансий'); a.href = o.url; a.target = '_blank'; a.rel = 'noopener'; c.append(a); box.append(c); });
+}
+
+function renderAll() { $('profileSec').hidden = !(S.profile && S.showProfile); renderWho(); setSteps(); renderModes(); renderFeed(); renderMore(); }
+
+let saveT = null;
+function save() { if (!db || !uid || !S.profile) return; clearTimeout(saveT); saveT = setTimeout(() => { db.doc('data/users/' + uid + '/profile').set({ profile: S.profile, modes: S.modes, active: S.active, results: S.results, suggest: S.suggest || [] }).catch(() => {}); }, 600); }
+
+async function readFile(file) {
+  const name = file.name.toLowerCase();
+  if (name.endsWith('.txt') || name.endsWith('.md')) return await file.text();
+  const buf = await file.arrayBuffer();
+  if (name.endsWith('.pdf')) {
+    if (!window.pdfjsLib) throw new Error('nolib');
+    const pdf = await window.pdfjsLib.getDocument({ data: buf }).promise; let out = '';
+    for (let i = 1; i <= Math.min(pdf.numPages, 15); i++) { const pg = await pdf.getPage(i); const tc = await pg.getTextContent(); out += tc.items.map(x => x.str).join(' ') + '\n'; }
+    return out;
+  }
+  if (name.endsWith('.docx')) { if (!window.mammoth) throw new Error('nolib'); return (await window.mammoth.extractRawText({ arrayBuffer: buf })).value; }
+  throw new Error('type');
+}
+async function onFile(file) {
+  if (!file) return; $('parseErr').textContent = ''; $('fileName').textContent = 'Читаю ' + file.name + '…';
+  try { const t = (await readFile(file)).replace(/\s+\n/g, '\n').trim(); if (t.length < 80) throw new Error('empty'); $('cvText').value = t.slice(0, 20000); $('fileName').textContent = file.name + ', текст прочитан. Нажми «Найти подходящие объявления».'; }
+  catch (e) { $('fileName').textContent = 'PDF, DOCX или TXT'; $('parseErr').textContent = e.message === 'type' ? 'Этот формат не читаю. Загрузи PDF, DOCX или TXT, либо вставь текст.' : 'Не смог прочитать файл (возможно, это скан). Вставь текст резюме в поле ниже.'; }
+}
+
+const cap = name => (window.claude && typeof window.claude.use === 'function') ? window.claude.use(name) : Promise.resolve(null);
+const within = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]);
+const why = e => e && e.message === 'nosample' ? 'Страница больше минуты ждала доступа к Claude и не получила его. Проверь, что ты вошёл в Claude под тем же аккаунтом, где создан портал, и нажми ещё раз. Если не поможет, открой портал в приложении Claude.' : 'Не получилось' + (e && (e.code || e.message) ? ' (' + String(e.code || e.message).slice(0, 120) + ')' : '') + '. Попробуй ещё раз через минуту.';
+function pickJson(text) {
+  const t = String(text || ''); const a = t.search(/[\[{]/); const b = Math.max(t.lastIndexOf(']'), t.lastIndexOf('}'));
+  if (a < 0 || b <= a) throw new Error('Claude ответил не в том формате');
+  return JSON.parse(t.slice(a, b + 1));
+}
+async function askJson(prompt) {
+  if (!sample) sample = await within(cap('sample'), 75000);
+  if (!sample) throw new Error('nosample');
+  try { if (typeof sample.json === 'function') return await sample.json(prompt, { modelTier: 'default', cache: false }); }
+  catch (e) { if (e && (e.code === 'not_granted' || e.code === 'rate_limited')) throw e; }
+  const r = await sample(prompt, { modelTier: 'default', cache: false });
+  return pickJson(r && r.text);
+}
+
+async function parseProfile() {
+  const text = $('cvText').value.trim(); $('parseErr').textContent = '';
+  if (text.length < 80) { $('parseErr').textContent = 'Напиши хотя бы пару предложений о своём опыте или загрузи резюме.'; return; }
+  $('parseBtn').disabled = true; $('parseStatus').textContent = sample ? 'Читаю и разбираю, это 10–20 секунд…' : 'Подключаюсь к Claude, это может занять до минуты…';
+  try {
+    const p = await askJson('Ты разбираешь резюме для портала подбора работы в международных организациях. Из текста ниже извлеки профиль человека. Ничего не выдумывай: если данных нет, оставь пустую строку или пустой массив. Ответь ТОЛЬКО JSON-объектом с полями: summary (3-4 предложения на русском, от третьего лица, о главном опыте), themes (массив из 6-12 коротких тем и навыков на русском), languages (массив языков на русском, только те, что названы в тексте), years (число лет профессионального опыта), citizenship (страна гражданства на русском или пустая строка), homeCountry (страна проживания на русском или пустая строка).\n\nТЕКСТ:\n' + text.slice(0, 14000));
+    S.profile = { summary: String(p.summary || ''), themes: Array.isArray(p.themes) ? p.themes.map(String) : [], languages: Array.isArray(p.languages) ? p.languages.map(String) : [], years: Number(p.years) || 0, citizenship: String(p.citizenship || ''), nationalCountries: [p.citizenship || p.homeCountry].filter(Boolean).map(String), onsite: false, source: text.slice(0, 6000) };
+    S.results = {}; S.suggest = null;
+    fillProfileForm(); renderAll(); save();
+    $('parseStatus').textContent = 'Профиль готов, подбираю объявления. Результат появится ниже.';
+    $('feedSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    $('parseBtn').disabled = false;
+    runMatch();
+  } catch (e) { $('parseStatus').textContent = ''; $('parseErr').textContent = why(e); }
+  $('parseBtn').disabled = false;
+}
+
+function scorePrompt(batch) {
+  const p = S.profile, m = mode();
+  return 'Ты оцениваешь, насколько консультантские задания и штатные вакансии международных организаций подходят конкретному человеку. Уровни ООН: P-2 начальный, P-3 от 5 лет опыта, P-4 от 7, P-5 от 10, D-1 и D-2 руководители; NO-A..NO-E только для граждан страны места службы; FS полевой персонал. Если выдержки из требований нет, оценивай осторожнее и так и скажи в gap. Будь трезвым: не завышай. Процент это соответствие требованиям, а не шанс победить.\n\nПРОФИЛЬ\nО человеке: ' + p.summary + '\nТемы и навыки: ' + p.themes.join(', ') + '\nЯзыки: ' + p.languages.join(', ') + '\nЛет опыта: ' + p.years + '\nГражданство: ' + (p.citizenship || 'не указано') + '\nНациональные позиции допустимы только в странах: ' + (p.nationalCountries.join(', ') || 'нигде') + '\nГотов к работе на месте на полный срок: ' + (p.onsite ? 'да' : 'нет, предпочитает удалённо или короткие выезды') + '\nАкцент режима «' + m.name + '»: ' + (m.focus || 'без особого акцента') + '\nВыдержка из резюме: ' + (p.source || '').slice(0, 2500) + '\n\nПРАВИЛА\n1. Сначала жёсткие условия. Заполни blocker, если: позиция национальная или только для граждан страны, которой нет в списке допустимых; явно требуется язык, которого у человека нет; должность явно требует постоянного присутствия на месте, а человек к этому не готов (административный ассистент, офисный сотрудник PMU и т.п. в чужой стране). Если blocker заполнен, score = 0.\n2. Иначе blocker = null и score от 0 до 100: содержание работы 45, требуемый опыт и образование 25, регион и знание контекста 15, опыт с этой организацией и донорами 10, уровень позиции 5.\n3. advice: apply при 75+, consider при 55-74, stretch при 35-54, skip ниже 35.\n4. match и gap: по одному короткому предложению на русском, конкретно про этого человека и это задание. Без общих слов.\n\nЗАДАНИЯ (JSON):\n' + JSON.stringify(batch.map(l => ({ id: l.id, kind: l.kind === 'V' ? 'штатная вакансия' : 'консультантское задание', title: l.title, organization: l.org, place: l.country, level: l.level || '', type: l.scope, project: l.project || '', requirements: l.req || 'нет выдержки, суди по названию, организации и уровню' }))) + '\n\nОтветь ТОЛЬКО JSON-массивом, по объекту на каждое задание: {"id":"...","blocker":null или строка на русском,"score":число,"advice":"apply|consider|stretch|skip","match":"...","gap":"..."}';
+}
+
+function setBusy(t) { $('matchStatus').textContent = t; $('feedBusy').textContent = t; }
+function profileText() {
+  const p = S.profile, m = mode();
+  return 'О человеке: ' + p.summary + '\nТемы и навыки: ' + p.themes.join(', ') + '\nЯзыки: ' + p.languages.join(', ') + '\nЛет опыта: ' + p.years + '\nГражданство: ' + (p.citizenship || 'не указано') + '\nАкцент режима «' + m.name + '»: ' + (m.focus || 'без особого акцента');
+}
+async function shortlist(list, n) {
+  if (list.length <= n) return list;
+  const lines = list.map(l => l.id + ' | ' + l.title + ' | ' + l.org + ' | ' + l.country + (l.level ? ' | ' + l.level : ''));
+  const out = await askJson('Из списка объявлений выбери до ' + n + ' самых подходящих этому человеку по содержанию работы, уровню и региону. Не бери позиции явно другой профессии. Если подходящих меньше, верни меньше.\n\nПРОФИЛЬ\n' + profileText() + '\n\nОБЪЯВЛЕНИЯ (id | название | организация | место | уровень):\n' + lines.join('\n') + '\n\nОтветь ТОЛЬКО JSON-массивом id, от самого подходящего к менее подходящему.');
+  const ids = (Array.isArray(out) ? out : []).map(String);
+  const picked = ids.map(id => list.find(l => l.id === id)).filter(Boolean);
+  return picked.length ? picked.slice(0, n) : list.slice(0, n);
+}
+async function runMatch() {
+  readProfileForm(); $('matchErr').textContent = '';
+  const all = openListings(); if (!all.length) { $('matchErr').textContent = 'Объявления ещё не загрузились. Подожди несколько секунд и нажми ещё раз.'; return; }
+  $('matchBtn').disabled = true; S.busy = true; const res = {}; const size = 10;
+  try {
+    setBusy('Просматриваю ' + all.length + ' объявлений и отбираю близкие к профилю…');
+    renderFeed();
+    const pickA = await shortlist(all.filter(l => (l.kind || 'A') === 'A'), 30);
+    const pickV = await shortlist(all.filter(l => l.kind === 'V'), 20);
+    const list = pickA.concat(pickV);
+    for (let i = 0; i < list.length; i += size) {
+      setBusy('Оцениваю подробно: ' + Math.min(i + size, list.length) + ' из ' + list.length + '…');
+      const out = await askJson(scorePrompt(list.slice(i, i + size)));
+      (Array.isArray(out) ? out : []).forEach(r => { if (!r || !list.some(l => l.id === r.id)) return; res[r.id] = { blocker: r.blocker ? String(r.blocker) : null, score: Math.max(0, Math.min(100, Math.round(Number(r.score) || 0))), advice: ['apply','consider','stretch','skip'].includes(r.advice) ? r.advice : 'skip', match: String(r.match || ''), gap: String(r.gap || '') }; });
+      S.results[S.active] = res; renderFeed(); setSteps();
+    }
+    setBusy('Подбираю, куда ещё посмотреть…');
+    try {
+      const sug = await askJson('ПРОФИЛЬ\n' + profileText() + '\n\nСправочник организаций (JSON): ' + JSON.stringify(DIRECTORY.map(d => ({ name: d.name, about: d.about }))) + '\n\nВыбери от 3 до 5 организаций из справочника, где этому человеку реальнее всего найти работу, с учётом тем, языков и региона. Ответь ТОЛЬКО JSON-массивом: [{"name": точное название из справочника, "reason": одно предложение на русском, почему именно ему туда стоит заглянуть}]');
+      S.suggest = (Array.isArray(sug) ? sug : []).filter(s => s && DIRECTORY.some(d => d.name === s.name)).slice(0, 5).map(s => ({ name: s.name, reason: String(s.reason || '') }));
+    } catch (e) {}
+    S.busy = false; setBusy(''); $('parseStatus').textContent = ''; renderAll(); save();
+    $('feedSec').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  } catch (e) { S.busy = false; setBusy(''); $('matchErr').textContent = why(e); renderAll(); $('feedBusy').textContent = why(e); $('parseStatus').textContent = ''; }
+  $('matchBtn').disabled = false;
+}
+
+$('fileIn').addEventListener('change', e => onFile(e.target.files[0]));
+const drop = $('drop');
+['dragenter', 'dragover'].forEach(x => drop.addEventListener(x, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(x => drop.addEventListener(x, e => { e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop', e => onFile(e.dataTransfer.files[0]));
+$('parseBtn').addEventListener('click', parseProfile);
+$('matchBtn').addEventListener('click', runMatch);
+$('redoBtn').addEventListener('click', () => { $('aboutSec').scrollIntoView({ behavior: 'smooth' }); $('cvText').focus(); });
+$('tabA').addEventListener('click', () => { S.tab = 'A'; renderFeed(); });
+$('tabV').addEventListener('click', () => { S.tab = 'V'; renderFeed(); });
+['pSummary','pThemes','pLangs','pYears','pCitizen','pNational','pOnsite','mName','mFocus'].forEach(id => $(id).addEventListener('change', () => { readProfileForm(); renderModes(); save(); }));
+
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({ cv: $('cvText').value }));
+hot?.ready?.(d => { if (d && d.cv && !$('cvText').value) $('cvText').value = d.cv; });
+
+renderAll();
+(async () => {
+  const use = cap; const timer = setTimeout(() => { if (!S.loaded) { S.loaded = true; renderFeed(); } }, 10000);
+  cap('sample').then(s => { if (s) sample = s; }).catch(() => {});
+  try {
+    db = await use('db');
+    if (db) {
+      const col = await db.collection('catalog').get(); const items = [];
+      (col.docs || []).forEach(s => { const d = s.data() || {}; if (Array.isArray(d.items)) items.push(...d.items); if (d.updated) S.updated = String(d.updated); });
+      S.listings = items;
+    }
+  } catch (e) {}
+  clearTimeout(timer); S.loaded = true; renderFeed();
+  try {
+    const user = await use('user'); uid = user ? await user.id() : null;
+    if (db && uid) { const ps = await db.doc('data/users/' + uid + '/profile').get(); if (ps.exists) { const d = ps.data(); if (d.profile) { S.profile = JSON.parse(JSON.stringify(d.profile)); S.modes = JSON.parse(JSON.stringify(d.modes || S.modes)); S.active = d.active || S.modes[0].id; S.results = JSON.parse(JSON.stringify(d.results || {})); S.suggest = JSON.parse(JSON.stringify(d.suggest || [])); fillProfileForm(); renderAll(); } } }
+  } catch (e) {}
+  try { sample = await use('sample'); } catch (e) {}
+})();
+</script>
+</body>
+</html>
