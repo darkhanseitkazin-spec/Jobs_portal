@@ -77,19 +77,35 @@ def parse_date(s):
                 pass
     return ""
 
+DEADLINE_WORDS = r"deadline|before|no later|not later|\bby\b|until|submitted|delivered|closing|extended to"
+NOT_DEADLINE = r"commenc|start|begin|effective|duration|expected|signed|dated|published|issued|birth"
+
 def find_deadline(text, today=None):
-    """Latest date that follows a deadline-like word; '' if none or implausible (> 150 days ahead)."""
+    """Date that follows a deadline-like word in the same sentence.
+
+    Returns the latest such date, also when it is already past (the caller drops expired
+    notices); '' if none is found or the date is implausible (> 150 days ahead, > 200 back).
+    A date introduced by a start/commencement word is never a deadline.
+    """
     today = today or dt.date.today()
+    text = text or ""
     best = None
-    for m in DATE_RE.finditer(text or ""):
-        ctx = text[max(0, m.start() - 160):m.start()].lower()
-        if not re.search(r"deadline|before|no later|not later|by |until|submitted|delivered|closing", ctx):
+    prev_end = 0
+    for m in DATE_RE.finditer(text):
+        lo = max(prev_end, m.start() - 110)
+        ctx = text[lo:m.start()]
+        prev_end = m.end()
+        cut = max(ctx.rfind(". "), ctx.rfind(";"), ctx.rfind("\n"))
+        if cut >= 0:
+            ctx = ctx[cut + 1:]
+        ctx = ctx.lower()
+        if not re.search(DEADLINE_WORDS, ctx) or re.search(NOT_DEADLINE, ctx):
             continue
         iso = parse_date(m.group(0))
         if not iso:
             continue
         d = dt.date.fromisoformat(iso)
-        if d >= today and (d - today).days <= 150 and (best is None or d > best):
+        if -200 <= (d - today).days <= 150 and (best is None or d > best):
             best = d
     return best.isoformat() if best else ""
 
