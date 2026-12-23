@@ -24,10 +24,11 @@ def collect(src):
             if re.search(r"job|vacan|requisition|career|notice|csrn|opportunit", h, re.I) and h not in hrefs:
                 hrefs.append(h)
         lines.append("job-like hrefs (%d): " % len(hrefs) + " | ".join(hrefs[:25]))
-        m = re.search(r"/job/|jobdetail|data-row|job-tile|requisition", html)
+        m = re.search(r"<li[^>]*job-tile|<tr[^>]*data-row|/job/", html)
         if m:
             lines.append("--- html around first job marker ---")
-            lines.append(re.sub(r"\s+", " ", html[max(0, m.start() - 1200):m.start() + 2200]))
+            lines.append(re.sub(r"\s+", " ", html[max(0, m.start() - 300):m.start() + 3800]))
+        lines.append("pagination: " + " | ".join(sorted({a["href"] for a in soup.find_all("a", href=True) if re.search(r"startrow|/go/.+/\\d+/\\d+/", a["href"])})[:12]))
         lines.append("--- body text start ---")
         lines.append(re.sub(r"\s+", " ", soup.get_text(" "))[:1500])
         srcs = [s.get("src", "") for s in soup.find_all("script", src=True)][:12]
