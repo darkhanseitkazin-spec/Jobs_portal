@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:41 UTC",
+ "updated": "2026-12-23 09:44 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -40,14 +40,6 @@
    "ok": true,
    "count": 18,
    "error": ""
-  },
-  {
-   "id": "undp_notices",
-   "name": "UNDP",
-   "type": "undp_notices",
-   "ok": false,
-   "count": 67,
-   "error": "RuntimeError: robots.txt disallows https://procurement-notices.undp.org/"
   },
   {
    "id": "unesco",
