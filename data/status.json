@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-23 08:43 UTC",
+ "sources": [
+  {
+   "id": "worldbank",
+   "name": "World Bank",
+   "type": "worldbank_api",
+   "ok": true,
+   "count": 127,
+   "error": ""
+  },
+  {
+   "id": "un_careers",
+   "name": "UN Careers",
+   "type": "un_rss",
+   "ok": true,
+   "count": 325,
+   "error": ""
+  },
+  {
+   "id": "unido_consult",
+   "name": "UNIDO",
+   "type": "successfactors",
+   "ok": true,
+   "count": 8,
+   "error": ""
+  },
+  {
+   "id": "unido_staff",
+   "name": "UNIDO",
+   "type": "successfactors",
+   "ok": true,
+   "count": 16,
+   "error": ""
+  },
+  {
+   "id": "ebrd",
+   "name": "EBRD",
+   "type": "successfactors",
+   "ok": true,
+   "count": 18,
+   "error": ""
+  },
+  {
+   "id": "undp_notices",
+   "name": "UNDP",
+   "type": "undp_notices",
+   "ok": true,
+   "count": 67,
+   "error": ""
+  }
+ ]
+}
