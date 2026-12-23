@@ -1,0 +1,21 @@
+url: https://jobs.ilo.org/search/?q=
+robots_allowed: True
+status: 200
+final_url: https://jobs.ilo.org/search/?q=
+length: 80171
+title: International Labour Organization Jobs
+count tr.data-row: 0
+count a.jobTitle-link: 0
+count li.job-tile: 0
+count div.job-tile: 0
+count a[href*='/job/']: 0
+count a[href*='jobdetail']: 0
+count a[href*='requisition']: 0
+count table tr: 0
+count article: 0
+count li: 51
+count script[src]: 23
+job-like hrefs (6): https://jobs.ilo.org/ | /go/All-Jobs/2842101/ | https://www.ilo.org/about-ilo/individual-consultant-opportunities | https://jobs.ilo.org/search/?q=&locale=en_GB | https://jobs.ilo.org/search/?q=&locale=es_ES | https://jobs.ilo.org/search/?q=&locale=fr_FR
+--- body text start ---
+ International Labour Organization Jobs Skip to main content Job Categories International Development Cooperation Local Temporary Junior Professional Officers Internships All Jobs Consultancies Working at the ILO Language English (United Kingdom) Español (España) Français (France) Sign in / View profile Job Categories International Development Cooperation Local Temporary Junior Professional Officers Internships All Jobs Consultancies Working at the ILO Language English (United Kingdom) Español (España) Français (France) Sign in / View profile Working at the ILO Job Categories International Development Cooperation Local Temporary Junior Professional Officers Internships All Jobs Consultancies Language English (United Kingdom) Español (España) Français (France) Sign in / View profile Search Jobs Tips for Applicants ILO website Fraud Alert Disclaimer Privacy Policy Copyright Data Privacy Consent Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. Opens in a new tab. 
+scripts: /platform/js/j2w/j2w.fallbacks.js | https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js | https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js | /platform/js/jquery/jquery-migrate-1.4.1.js | /platform/js/j2w/j2w.fallbacks.js | https://performancemanager5.successfactors.eu/verp/vmod_3/ui/widget-loader/resources/widget-loader.js | /platform/js/widgets/reactWidgetLoader.js | https://jobs.ilo.org/platform/bootstrap/3.4.8_NES/js/lib/dompurify/purify.min.js | https://jobs.ilo.org/platform/bootstrap/3.4.8_NES/js/bootstrap.min.js | /platform/js/localized/strings_en_GB.js?h=c15e5bcb | /platform/js/j2w/min/j2w.core.min.js?h=c15e5bcb | /platform/js/j2w/min/j2w.tc.min.js?h=c15e5bcb

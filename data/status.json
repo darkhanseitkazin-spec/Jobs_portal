@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:44 UTC",
+ "updated": "2026-12-23 09:58 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -144,6 +144,142 @@
    "ok": false,
    "count": 0,
    "error": "RuntimeError: GET failed https://www.afdb.org/en/about-us/careers/current-vacancies/consultants: HTTP 403"
+  },
+  {
+   "id": "p_ilo",
+   "name": "p_ilo",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_iadb",
+   "name": "p_iadb",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_au",
+   "name": "p_au",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_icrc",
+   "name": "p_icrc",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_isdb",
+   "name": "p_isdb",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_adb",
+   "name": "p_adb",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_giz",
+   "name": "p_giz",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_unicef",
+   "name": "p_unicef",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_unops",
+   "name": "p_unops",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_who",
+   "name": "p_who",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_unhcr",
+   "name": "p_unhcr",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_gcf",
+   "name": "p_gcf",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_fao",
+   "name": "p_fao",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_afdb",
+   "name": "p_afdb",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_ungm",
+   "name": "p_ungm",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_wfp",
+   "name": "p_wfp",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
+  },
+  {
+   "id": "p_imf",
+   "name": "p_imf",
+   "type": "probe",
+   "ok": true,
+   "count": 0,
+   "error": "0 items parsed"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23 09:44 UTC",
+"updated": "2026-12-23 09:58 UTC",
 "count": 650,
 "items": [
 {
@@ -2013,21 +2013,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290699",
-"kind": "A",
-"org": "United Nations Office for Disaster Risk Reduction",
-"title": "Senior Consultant on Exposure Modelling for the Maldives Catastrophe Risk Model",
-"country": "Bangkok",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-28",
-"posted": "",
-"project": "",
-"req": "Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290699?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290955",
 "kind": "V",
 "org": "Regional Service Centre at Entebbe",
@@ -2040,6 +2025,21 @@
 "project": "",
 "req": "Management and Administration / Finance",
 "url": "https://careers.un.org/jobSearchDescription/290955?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290699",
+"kind": "A",
+"org": "United Nations Office for Disaster Risk Reduction",
+"title": "Senior Consultant on Exposure Modelling for the Maldives Catastrophe Risk Model",
+"country": "Bangkok",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-28",
+"posted": "",
+"project": "",
+"req": "Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290699?language=en",
 "source": "un_careers"
 },
 {
@@ -2178,21 +2178,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290760",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Video Editor",
-"country": "Nairobi",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Public Information",
-"url": "https://careers.un.org/jobSearchDescription/290760?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290469",
 "kind": "A",
 "org": "United Nations Environment Programme",
@@ -2208,18 +2193,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN290314",
-"kind": "V",
-"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-"title": "Human Rights Officer",
-"country": "Kinshasa",
-"scope": "national",
-"level": "NO-C",
-"deadline": "2026-12-27",
+"id": "UN290760",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Video Editor",
+"country": "Nairobi",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-31",
 "posted": "",
 "project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290314?language=en",
+"req": "Public Information",
+"url": "https://careers.un.org/jobSearchDescription/290760?language=en",
 "source": "un_careers"
 },
 {
@@ -2235,6 +2220,21 @@
 "project": "",
 "req": "Economic, Social and Development / Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/289117?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290314",
+"kind": "V",
+"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+"title": "Human Rights Officer",
+"country": "Kinshasa",
+"scope": "national",
+"level": "NO-C",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290314?language=en",
 "source": "un_careers"
 },
 {
@@ -2403,21 +2403,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290225",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Consultant - InTex Africa and eco-design textile Policy Support",
-"country": "Nairobi",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-24",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290225?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290186",
 "kind": "V",
 "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
@@ -2430,6 +2415,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/290186?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290225",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Consultant - InTex Africa and eco-design textile Policy Support",
+"country": "Nairobi",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-24",
+"posted": "",
+"project": "",
+"req": "Environmental Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290225?language=en",
 "source": "un_careers"
 },
 {
@@ -2493,21 +2493,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290630",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Transport Sector Expert – Nigeria’s NDC 3.0 Implementation and Investment plans",
-"country": "Paris",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-27",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290630?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN287439",
 "kind": "V",
 "org": "United Nations Logistic Base",
@@ -2520,6 +2505,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/287439?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290630",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Transport Sector Expert – Nigeria’s NDC 3.0 Implementation and Investment plans",
+"country": "Paris",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Environmental Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290630?language=en",
 "source": "un_careers"
 },
 {
@@ -2733,21 +2733,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290764",
-"kind": "A",
-"org": "Office of the High Commissioner for Human Rights",
-"title": "Gender and Human Rights Consultant",
-"country": "Nairobi",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2027-01-04",
-"posted": "",
-"project": "",
-"req": "Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290764?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN284783",
 "kind": "A",
 "org": "United Nations Office at Geneva",
@@ -2760,6 +2745,21 @@
 "project": "",
 "req": "Public Information",
 "url": "https://careers.un.org/jobSearchDescription/284783?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290764",
+"kind": "A",
+"org": "Office of the High Commissioner for Human Rights",
+"title": "Gender and Human Rights Consultant",
+"country": "Nairobi",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2027-01-04",
+"posted": "",
+"project": "",
+"req": "Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290764?language=en",
 "source": "un_careers"
 },
 {
@@ -3333,21 +3333,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290285",
-"kind": "V",
-"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-"title": "HUMAN RIGHTS OFFICER",
-"country": "Goma",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-25",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290285?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290827",
 "kind": "V",
 "org": "Independent Institution on Missing Persons in the Syrian Arab Republic (IIMP)",
@@ -3360,6 +3345,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/290827?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290285",
+"kind": "V",
+"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+"title": "HUMAN RIGHTS OFFICER",
+"country": "Goma",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2026-12-25",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290285?language=en",
 "source": "un_careers"
 },
 {
@@ -3708,21 +3708,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290747",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination)",
-"country": "Port-Au-Prince",
-"scope": "intl",
-"level": "P-2",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290747?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290602",
 "kind": "V",
 "org": "International Court of Justice",
@@ -3735,6 +3720,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Telecommunications Technology",
 "url": "https://careers.un.org/jobSearchDescription/290602?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290747",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Associate Humanitarian Affairs Officer (Access and Civil-Military Coordination)",
+"country": "Port-Au-Prince",
+"scope": "intl",
+"level": "P-2",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290747?language=en",
 "source": "un_careers"
 },
 {
@@ -4113,21 +4113,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290693",
-"kind": "A",
-"org": "United Nations Office for Disaster Risk Reduction",
-"title": "Senior Consultant on Geospatial Data for the Maldives Catastrophe Risk Model",
-"country": "Bangkok",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-28",
-"posted": "",
-"project": "",
-"req": "Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290693?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290810",
 "kind": "A",
 "org": "United Nations Environment Programme",
@@ -4140,6 +4125,21 @@
 "project": "",
 "req": "Environmental Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290810?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290693",
+"kind": "A",
+"org": "United Nations Office for Disaster Risk Reduction",
+"title": "Senior Consultant on Geospatial Data for the Maldives Catastrophe Risk Model",
+"country": "Bangkok",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-28",
+"posted": "",
+"project": "",
+"req": "Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290693?language=en",
 "source": "un_careers"
 },
 {
@@ -4293,21 +4293,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290660",
-"kind": "V",
-"org": "Office of the High Commissioner for Human Rights",
-"title": "ASSISTANT HUMAN RIGHTS OFFICER (PUBLIC POLICY) TJO",
-"country": "Bogota",
-"scope": "national",
-"level": "NO-A",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290660?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290075",
 "kind": "V",
 "org": "United Nations Relief and Works Agency (UNRWA)",
@@ -4323,18 +4308,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN289186",
+"id": "UN290660",
 "kind": "V",
-"org": "Resident Coordinator System",
-"title": "HEAD OF RESIDENT COORDINATOR OFFICE",
-"country": "Tbilisi",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2026-12-28",
+"org": "Office of the High Commissioner for Human Rights",
+"title": "ASSISTANT HUMAN RIGHTS OFFICER (PUBLIC POLICY) TJO",
+"country": "Bogota",
+"scope": "national",
+"level": "NO-A",
+"deadline": "2026-12-31",
 "posted": "",
 "project": "",
-"req": "Economic, Social and Development / Sustainable Development",
-"url": "https://careers.un.org/jobSearchDescription/289186?language=en",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290660?language=en",
 "source": "un_careers"
 },
 {
@@ -4350,6 +4335,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Political Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290656?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN289186",
+"kind": "V",
+"org": "Resident Coordinator System",
+"title": "HEAD OF RESIDENT COORDINATOR OFFICE",
+"country": "Tbilisi",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2026-12-28",
+"posted": "",
+"project": "",
+"req": "Economic, Social and Development / Sustainable Development",
+"url": "https://careers.un.org/jobSearchDescription/289186?language=en",
 "source": "un_careers"
 },
 {
@@ -4518,6 +4518,21 @@
 "source": "un_careers"
 },
 {
+"id": "UN290680",
+"kind": "A",
+"org": "United Nations Office at Vienna",
+"title": "International Consultant (Urban Heat Course Content Development)",
+"country": "Beijing",
+"scope": "intl",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Information Management Systems and Technology",
+"url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+"source": "un_careers"
+},
+{
 "id": "UN289587",
 "kind": "V",
 "org": "Economic Commission for Africa",
@@ -4530,21 +4545,6 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
 "url": "https://careers.un.org/jobSearchDescription/289587?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN290241",
-"kind": "A",
-"org": "International Trade Centre",
-"title": "International Consultant: Agribusiness Investment and Finance Consultant for Pilot FCF Case",
-"country": "Geneva",
-"scope": "intl",
-"level": "CON",
-"deadline": "2027-01-10",
-"posted": "",
-"project": "",
-"req": "Programme Management",
-"url": "https://careers.un.org/jobSearchDescription/290241?language=en",
 "source": "un_careers"
 },
 {
@@ -4563,18 +4563,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN290680",
+"id": "UN290241",
 "kind": "A",
-"org": "United Nations Office at Vienna",
-"title": "International Consultant (Urban Heat Course Content Development)",
-"country": "Beijing",
+"org": "International Trade Centre",
+"title": "International Consultant: Agribusiness Investment and Finance Consultant for Pilot FCF Case",
+"country": "Geneva",
 "scope": "intl",
 "level": "CON",
-"deadline": "2026-12-30",
+"deadline": "2027-01-10",
 "posted": "",
 "project": "",
-"req": "Information Management Systems and Technology",
-"url": "https://careers.un.org/jobSearchDescription/290680?language=en",
+"req": "Programme Management",
+"url": "https://careers.un.org/jobSearchDescription/290241?language=en",
 "source": "un_careers"
 },
 {
@@ -4743,21 +4743,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290864",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team",
-"country": "Havana",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-20",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290864?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290464",
 "kind": "A",
 "org": "International Trade Centre",
@@ -4770,6 +4755,21 @@
 "project": "",
 "req": "Programme Management",
 "url": "https://careers.un.org/jobSearchDescription/290464?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290864",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Humanitarian Affairs Officer/ Head of Humanitarian Adviser Team",
+"country": "Havana",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2027-01-20",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290864?language=en",
 "source": "un_careers"
 },
 {
@@ -5463,21 +5463,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290752",
-"kind": "A",
-"org": "United Nations Office on Drugs and Crime",
-"title": "Consultant for Malaysia Implementation",
-"country": "Bangkok",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290752?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290666",
 "kind": "V",
 "org": "Office for the Coordination of Humanitarian Affairs",
@@ -5490,6 +5475,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Humanitarian Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290666?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290752",
+"kind": "A",
+"org": "United Nations Office on Drugs and Crime",
+"title": "Consultant for Malaysia Implementation",
+"country": "Bangkok",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Environmental Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290752?language=en",
 "source": "un_careers"
 },
 {
@@ -5508,21 +5508,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN289369",
-"kind": "V",
-"org": "United Nations Environment Programme",
-"title": "PROGRAMME MANAGEMENT OFFICER",
-"country": "Paris",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-13",
-"posted": "",
-"project": "",
-"req": "Economic, Social and Development / Programme Management",
-"url": "https://careers.un.org/jobSearchDescription/289369?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290665",
 "kind": "V",
 "org": "Regional Service Centre at Entebbe",
@@ -5535,6 +5520,21 @@
 "project": "",
 "req": "Management and Administration / Human Resources",
 "url": "https://careers.un.org/jobSearchDescription/290665?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN289369",
+"kind": "V",
+"org": "United Nations Environment Programme",
+"title": "PROGRAMME MANAGEMENT OFFICER",
+"country": "Paris",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2027-01-13",
+"posted": "",
+"project": "",
+"req": "Economic, Social and Development / Programme Management",
+"url": "https://careers.un.org/jobSearchDescription/289369?language=en",
 "source": "un_careers"
 },
 {
@@ -5793,21 +5793,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290820",
-"kind": "A",
-"org": "Economic Commission for Latin America and the Caribbean",
-"title": "Diagnóstico, análisis y propuesta de fortalecimiento de la cadena de valor de la miel en el estado de Guerrero, México",
-"country": "Mexico City",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290820?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN288299",
 "kind": "V",
 "org": "Economic Commission for Europe",
@@ -5820,6 +5805,21 @@
 "project": "",
 "req": "Economic, Social and Development / Statistics",
 "url": "https://careers.un.org/jobSearchDescription/288299?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290820",
+"kind": "A",
+"org": "Economic Commission for Latin America and the Caribbean",
+"title": "Diagnóstico, análisis y propuesta de fortalecimiento de la cadena de valor de la miel en el estado de Guerrero, México",
+"country": "Mexico City",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290820?language=en",
 "source": "un_careers"
 },
 {
@@ -6273,21 +6273,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290532",
-"kind": "A",
-"org": "United Nations Office on Drugs and Crime",
-"title": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH)",
-"country": "Vienna",
-"scope": "national",
-"level": "CON",
-"deadline": "2026-12-27",
-"posted": "",
-"project": "",
-"req": "Information Management Systems and Technology",
-"url": "https://careers.un.org/jobSearchDescription/290532?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290791",
 "kind": "V",
 "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
@@ -6300,6 +6285,21 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
 "url": "https://careers.un.org/jobSearchDescription/290791?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290532",
+"kind": "A",
+"org": "United Nations Office on Drugs and Crime",
+"title": "Local Consultant - Expert in Information Systems Development for the Monitoring and Tracking System of the Open Government Alliance Honduras (SIMAGAH)",
+"country": "Vienna",
+"scope": "national",
+"level": "CON",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Information Management Systems and Technology",
+"url": "https://careers.un.org/jobSearchDescription/290532?language=en",
 "source": "un_careers"
 },
 {
@@ -6333,21 +6333,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN287792",
-"kind": "V",
-"org": "United Nations Joint Staff Pension Fund - Pension Administration",
-"title": "BENEFITS OFFICER",
-"country": "Geneva",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Administration",
-"url": "https://careers.un.org/jobSearchDescription/287792?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN288152",
 "kind": "V",
 "org": "Economic and Social Commission for Western Asia",
@@ -6360,6 +6345,21 @@
 "project": "",
 "req": "Economic, Social and Development / Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/288152?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN287792",
+"kind": "V",
+"org": "United Nations Joint Staff Pension Fund - Pension Administration",
+"title": "BENEFITS OFFICER",
+"country": "Geneva",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2026-12-31",
+"posted": "",
+"project": "",
+"req": "Management and Administration / Administration",
+"url": "https://careers.un.org/jobSearchDescription/287792?language=en",
 "source": "un_careers"
 },
 {
@@ -6453,21 +6453,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290759",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Humanitarian Affairs Officer / Head of Strategy and Coordination",
-"country": "Port-Au-Prince",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290759?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN287343",
 "kind": "V",
 "org": "Department of Operational Support",
@@ -6480,6 +6465,21 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
 "url": "https://careers.un.org/jobSearchDescription/287343?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290759",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Humanitarian Affairs Officer / Head of Strategy and Coordination",
+"country": "Port-Au-Prince",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290759?language=en",
 "source": "un_careers"
 },
 {

@@ -1,0 +1,21 @@
+url: https://csrn.adb.org/
+robots_allowed: True
+status: 200
+final_url: https://selfservice.adb.org/OA_HTML/adb/xxcrs/jsp/Csrn.jsp
+length: 1910
+title: Consultant Management System
+count tr.data-row: 0
+count a.jobTitle-link: 0
+count li.job-tile: 0
+count div.job-tile: 0
+count a[href*='/job/']: 0
+count a[href*='jobdetail']: 0
+count a[href*='requisition']: 0
+count table tr: 0
+count article: 0
+count li: 0
+count script[src]: 2
+job-like hrefs (0): 
+--- body text start ---
+ Consultant Management System 
+scripts: ../js/jquery.min.js | /_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=2&cb=326875987

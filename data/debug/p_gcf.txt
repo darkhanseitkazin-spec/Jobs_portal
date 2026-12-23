@@ -1,0 +1,23 @@
+url: https://jobs.greenclimate.fund/
+robots_allowed: True
+status: 200
+final_url: https://jobs.greenclimate.fund/en/sites/CX_1001
+length: 25328
+title: Green Climate Fund Jobs
+count tr.data-row: 0
+count a.jobTitle-link: 0
+count li.job-tile: 0
+count div.job-tile: 0
+count a[href*='/job/']: 0
+count a[href*='jobdetail']: 0
+count a[href*='requisition']: 0
+count table tr: 0
+count article: 0
+count li: 0
+count script[src]: 3
+job-like hrefs (0): 
+--- html around first job marker ---
+t { flex: 1 1 auto !important; background-size: cover !important; background-position: top right !important; } /* Fallback: make any leftover space match the hero color so no gray strip shows */ .home-page__background-inner { background-color: #F1F2EC !important; } [dir] .home-page .recommended-jobs-widget__upload-section { display: inline-flex !important; flex: 0 0 auto !important; width: auto !important; max-width: max-content !important; margin: 0 !important; padding: 0 !important; } @media (max-width: 600px) { [dir] .home-page .recommended-jobs-widget-wrapper, [dir] .home-page .recommended-jobs-widget.recommended-jobs-widget--medium.recommended-jobs-widget--call-to-action { flex-direction: column !important; align-items: center !important; /* was flex-start — centers the button under the text */ gap: 16px !important; } [dir] .home-page .recommended-jobs-widget__text-section { width: 100% !important; } [dir] .home-page .recommended-jobs-widget__call-to-action-text { text-align: left !important; /* keep the paragraph text left-aligned, only the button centers */ } } [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container:hover, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tags, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tags:hover, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tag, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tag:hover, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tag:hover .job-tag__title, [dir=ltr] .search-results.job-grid-item .job-tile__subheader-additional-container .job-tag:hover .job-tag__icon { background: transparent !important; background-color: transparent !important; } .gcfheading, .gcfheading * { font-family: 'Abcrom-Medium', sans-serif !important; } .GCFworldslargest, .GCFworldslargest * { font-family: 'Abcrom-Regular', sans-serif !important; } .footer_content, .footer_content * { font-family: 'Abcrom-Regular', sans-serif !important; font-size: 14px; !important; } [dir] .home-page { text-align: center; padding: 80px 0; background-color: white; } .home-page .recommended-jobs-widget__button.recommended-jobs-widget__button--upload { background-color: #CBF86A !important; font-weight: 700 !important; font-size: 14px !important; font-family: "Abrom-Regular", sans-serif !important; border-radius: 8px !important; border: none !important; padding: 12px 24px !important; flex: 0 0 auto !important; min-width: 80px !important; align-self: center !important; white-space: nowrap !important; } .recommended-jobs-widget.recommended-jobs-widget--medium .recommended-jobs-widget__button { width: auto; height: 40px; line-height: 1; } .app__main { background-color: white; } body[data-route="search"] .app__top-wrapper, body[data-route="search"] .app__top { min-height: 0 !important; height: auto !important; padding-bottom: 0 !important; margin-bottom: -70px !important; } body[data-route="search"] .app-header { padding-top: 8px !important; padding-bott
+--- body text start ---
+ Green Climate Fund Jobs 
+scripts: https://static.oracle.com/cdn/fa/oj-hcm-ce/2607.28.263010124/js/main-minimal.js | //c.oracleinfinity.io/acs/account/fp3kyrmvtg/js/prod/odc.js | https://iaayou.fa.ocs.oraclecloud.com:443/hcmUI/CandExpStatic/js/ce-custom.js?themeNumber=default_minimal_theme_CX_1001&themeVersion=1&brandVersion=4
