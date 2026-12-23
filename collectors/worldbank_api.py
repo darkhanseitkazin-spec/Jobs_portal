@@ -31,7 +31,7 @@ def collect(src):
                 continue  # no readable deadline and already old: most likely closed
             qi = re.search(r"qualif|required experience|requirements|selection criteria|shortlisting criteria", t, re.I)
             req = t[qi.start():qi.start() + 1500] if qi else t[:1500]
-            cm = re.search(r"Country\s*[:\-–]\s*((?:[A-Z][A-Za-z.'\-]+)(?:\s+(?:of|and|the|[A-Z][A-Za-z.'\-]+)){0,5})", t[:1500])
+            cm = re.search(r"Country\s*[:\-–]\s*((?:[A-Z][A-Za-z.'\-]+)(?:\s+(?!Project|Name|Credit|Loan|Grant|Assignment|Consulting|Individual|Request|Financing|Title)(?:of|and|the|[A-Z][A-Za-z.'\-]+)){0,5})", t[:1500])
             out.append(item(id=n["id"], kind="A", org="World Bank", title=n.get("bid_description") or "",
                             country=cm.group(1) if cm else "", scope=scope_from((n.get("bid_description") or "") + " " + t[:400]),
                             deadline=deadline, posted=posted.isoformat(), project=n.get("project_name") or "", req=req,
