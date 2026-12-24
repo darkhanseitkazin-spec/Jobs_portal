@@ -1,6 +1,6 @@
 url: https://jobs.ilo.org/search/?q=
 engine: sf_api
-totalJobs: 31
+totalJobs: 30
 first: [{"response": {"jobLocationShort": ["Ashkhabad, Turkmenistan "], "unifiedStandardEnd": "25/12/2026", "supportedLocales": ["en_GB"], "unifiedUrlTitle": "National-Project-Coordinator", "unifiedStandardStart": "26/11/2026", "unifiedStandardTitle": "National Project Coordinator", "filter3": ["Fixed Term"], "id": "13970", "filter4": ["NOA"], "filter6": ["Development Cooperation"], "jobLocationShortWithCoordinates": [{"value": "Ashkhabad, Turkmenistan ", "key": "37.9600766,58.3260629"}], "urlTitle": "National-Project-Coordinator"}}]
 raw rows: 30
-kept: 18
+kept: 19

@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 95
-first: [{"title": "Programme Assistant / Business Support Assistant (SC5)", "externalPath": "/job/Colombo-Sri-Lanka-DemSocRep-Of/Programme-Assistant---Business-Support-Assistant--SC5-_JR129559", "locationsText": "Colombo, Sri Lanka, Dem.Soc.Rep. Of", "postedOn": "Posted Today", "bulletFields": ["JR129559"]}]
-raw rows: 95
-kept: 70
+total: 101
+first: [{"title": "IG Regular Giving Coordinator", "externalPath": "/job/Rome-Italy/IG-Regular-Giving-Coordinator_JR129569", "locationsText": "Rome, Italy", "postedOn": "Posted Today", "bulletFields": ["JR129569"]}]
+raw rows: 101
+kept: 75

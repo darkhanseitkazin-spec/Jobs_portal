@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23 12:03 UTC",
+ "updated": "2026-12-24 08:59 UTC",
  "sources": [
   {
    "id": "worldbank",
    "name": "World Bank",
    "type": "worldbank_api",
    "ok": true,
-   "count": 104,
+   "count": 95,
    "error": ""
   },
   {
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 337,
+   "count": 339,
    "error": ""
   },
   {
@@ -46,7 +46,7 @@
    "name": "UNESCO",
    "type": "successfactors",
    "ok": true,
-   "count": 88,
+   "count": 87,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
    "name": "ITU",
    "type": "successfactors",
    "ok": true,
-   "count": 55,
+   "count": 57,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 90,
+   "count": 99,
    "error": ""
   },
   {
@@ -86,7 +86,7 @@
    "name": "ILO",
    "type": "browser",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 20,
+   "count": 21,
    "error": ""
   },
   {
@@ -110,7 +110,7 @@
    "name": "FAO",
    "type": "browser",
    "ok": true,
-   "count": 64,
+   "count": 61,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "name": "WHO",
    "type": "browser",
    "ok": true,
-   "count": 54,
+   "count": 53,
    "error": ""
   },
   {
@@ -126,7 +126,7 @@
    "name": "IAEA",
    "type": "browser",
    "ok": true,
-   "count": 13,
+   "count": 11,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 112,
+   "count": 113,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
    "name": "Green Climate Fund",
    "type": "browser",
    "ok": true,
-   "count": 26,
+   "count": 24,
    "error": ""
   },
   {
@@ -150,16 +150,16 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 70,
+   "count": 75,
    "error": ""
   },
   {
    "id": "imf",
    "name": "IMF",
    "type": "browser",
-   "ok": false,
-   "count": 17,
-   "error": "RuntimeError: data call failed: HTTP 429 <!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n            text-align: center;\n            margin: 0;\n       "
+   "ok": true,
+   "count": 15,
+   "error": ""
   },
   {
    "id": "unicef",
@@ -182,7 +182,7 @@
    "name": "UNFPA",
    "type": "browser",
    "ok": true,
-   "count": 9,
+   "count": 35,
    "error": ""
   },
   {

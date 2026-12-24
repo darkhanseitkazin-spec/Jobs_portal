@@ -1,6 +1,6 @@
 url: https://careers.who.int/careersection/ex/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 70}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410478", "contestNo": "2605653", "column": ["IDS Technical Support Consultant. Band level A", "2605653", "[\"Egypt-Cairo\"]", "", "External consultant", "Jan 6, 2027, 10:59:00 PM", "EM/HPD Health Promotion, Disease Prevention & Control"], "linkedColumn": 0, "locationsColumns": [2]}]
-raw rows: 67
-kept: 54
+paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 68}
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410485", "contestNo": "2605676", "column": ["National Consultant on International Technical Assistance and Partner Coordination", "2605676", "[\"Ukraine-Kyiv\"]", "", "External consultant", "Jan 6, 2027, 10:59:00 PM", "EU_UKR WHO Country Office, Ukraine"], "linkedColumn": 0, "locationsColumns": [2]}]
+raw rows: 65
+kept: 53

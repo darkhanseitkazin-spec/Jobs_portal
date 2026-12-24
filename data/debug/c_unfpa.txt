@@ -1,5 +1,10 @@
 url: https://www.unfpa.org/jobs
 engine: dom
-first cards: [["https://www.unfpa.org/jobs/adminfinance-associate-g7-djibouti-co", "Admin/Finance Associate G7 | Djibouti CO", "Admin/Finance Associate G7 | Djibouti CO Closing date 23 December 2026 10:00(America/New_York) Location Djibouti Staff grade/level G-7 Contract type Fixed Term Appointment Apply View Job"], ["https://www.unfpa.org/jobs/consultante-experte-internationale-chargee-de-monter-un-dossier-dappel-doffres-dao-pour-la", "CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTION D'UNE FIRME DE GESTION DES RESSOURCES HUMAINES (RECRUTEMENT, SUIVI DES PRESENCES ET PAIE)", "CONSULTANT(E) EXPERT(E) INTERNATIONAL(E) CHARGE(E) DE MONTER UN DOSSIER D'APPEL D'OFFRES (DAO) POUR LA SELECTION D'UNE FIRME DE GESTION DES RESSOURCES HUMAINES (RECRUTEMENT, SUIVI DES PRESENCES ET PAIE) Closing date 23 December 2026 17:59(America/New_York) Location Kinshasa Staff grade/level Consultant Contract type Consultancy Apply View Job"]]
-raw rows: 22
-kept: 17
+first cards: [["https://www.unfpa.org/jobs/national-position-driver-abuja-nigeria-local-service-contract-lsc-lsc-2", "National Position: Driver, Abuja, Nigeria - Local Service Contract (LSC) - LSC-2", "National Position: Driver, Abuja, Nigeria - Local Service Contract (LSC) - LSC-2 Closing date 24 December 2026 19:00(America/New_York) Location Abuja Staff grade/level LSC-2 Contract type Local Service Contract Apply View Job"], ["https://www.unfpa.org/jobs/individual-consultant-international-legal-expert", "Individual Consultant: International Legal Expert", "Individual Consultant: International Legal Expert Closing date 25 December 2026 05:00(America/New_York) Location Phnom-Penh Staff grade/level Consultant Contract type Consultancy Apply View Job"]]
+page 1 -> next via a[rel=next]
+page 2 -> next via a[rel=next]
+page 3 -> next via a[rel=next]
+page 4 -> next via a[rel=next]
+page 5 -> next via a[rel=next]
+raw rows: 64
+kept: 42
