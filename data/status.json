@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24 08:59 UTC",
+ "updated": "2026-12-25 09:07 UTC",
  "sources": [
   {
    "id": "worldbank",
    "name": "World Bank",
    "type": "worldbank_api",
    "ok": true,
-   "count": 95,
+   "count": 91,
    "error": ""
   },
   {
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 339,
+   "count": 331,
    "error": ""
   },
   {
@@ -38,7 +38,7 @@
    "name": "EBRD",
    "type": "successfactors",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": ""
   },
   {
@@ -46,7 +46,7 @@
    "name": "UNESCO",
    "type": "successfactors",
    "ok": true,
-   "count": 87,
+   "count": 84,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 99,
+   "count": 98,
    "error": ""
   },
   {
@@ -86,7 +86,7 @@
    "name": "ILO",
    "type": "browser",
    "ok": true,
-   "count": 19,
+   "count": 14,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 21,
+   "count": 19,
    "error": ""
   },
   {
@@ -110,7 +110,7 @@
    "name": "FAO",
    "type": "browser",
    "ok": true,
-   "count": 61,
+   "count": 58,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 113,
+   "count": 106,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 75,
+   "count": 73,
    "error": ""
   },
   {
@@ -158,7 +158,7 @@
    "name": "IMF",
    "type": "browser",
    "ok": true,
-   "count": 15,
+   "count": 12,
    "error": ""
   },
   {
@@ -166,7 +166,7 @@
    "name": "UNICEF",
    "type": "browser",
    "ok": true,
-   "count": 62,
+   "count": 60,
    "error": ""
   },
   {
@@ -182,7 +182,7 @@
    "name": "UNFPA",
    "type": "browser",
    "ok": true,
-   "count": 35,
+   "count": 34,
    "error": ""
   },
   {

@@ -1,6 +1,6 @@
 url: https://imf.wd5.myworkdayjobs.com/IMF
 engine: workday
-total: 16
-first: [{"title": "Financial Sector Expert/Senior Financial Sector Expert HQTA (Macro Financial Review) (MCMSR)", "externalPath": "/job/USA-Washington-DC/Financial-Sector-Expert-Senior-Financial-Sector-Expert-HQTA--Macro-Financial-Review---MCMSR-_26-R10149", "locationsText": "USA, Washington DC", "postedOn": "Posted 3 Days Ago", "bulletFields": ["26-R10149", "The last day to apply to this job is :01/11/2027-11:59 p.m.- Closing based on :USA, Washington DC( Time zone )"]}]
-raw rows: 16
-kept: 15
+total: 13
+first: [{"title": "Financial Sector Expert/Senior Financial Sector Expert HQTA (Macro Financial Review) (MCMSR)", "externalPath": "/job/USA-Washington-DC/Financial-Sector-Expert-Senior-Financial-Sector-Expert-HQTA--Macro-Financial-Review---MCMSR-_26-R10149", "locationsText": "USA, Washington DC", "postedOn": "Posted 4 Days Ago", "bulletFields": ["26-R10149", "The last day to apply to this job is :01/11/2027-11:59 p.m.- Closing based on :USA, Washington DC( Time zone )"]}]
+raw rows: 13
+kept: 12

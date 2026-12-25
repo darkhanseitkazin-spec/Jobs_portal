@@ -1,6 +1,6 @@
 url: https://jobs.unicef.org/jobs/search
 engine: dom
-first cards: [["https://jobs.unicef.org/jobs/director-global-shared-services-centre-gssc-d-2-fixed-term-budapest-hungary-hungary", "Director, Global Shared Services Centre (GSSC) - D-2, Fixed Term, Budapest, Hungary", "Director, Global Shared Services Centre (GSSC) - D-2, Fixed Term, Budapest, Hungary Hungary Executive Management Senior Leadership Vacancies Fixed Term Appointment Closing at: 3 Jan 2027 - 23:55 CET D-2"], ["https://jobs.unicef.org/jobs/construction-officer-no-1-ft-139156-managua-nicaragua-lacr-nicaragua", "Construction Officer (NO-1), FT, #139156, Managua – Nicaragua, LACR", "Construction Officer (NO-1), FT, #139156, Managua – Nicaragua, LACR Nicaragua Facilities Management Fixed Term Appointment Closing at: 6 Jan 2027 - 23:55 CST"]]
+first cards: [["https://jobs.unicef.org/jobs/regional-director-eastern-and-southern-africa-region-esar-d-2-nairobi-kenya-kenya", "Regional Director, Eastern and Southern Africa Region (ESAR), D-2, Nairobi, Kenya", "Regional Director, Eastern and Southern Africa Region (ESAR), D-2, Nairobi, Kenya Kenya Executive Management Senior Leadership Vacancies Fixed Term Appointment Closing at: 28 Dec 2026 - 23:55 EAT D-2"], ["https://jobs.unicef.org/jobs/internship-grants-management-education-cannot-wait-ecw-hosted-fund-geneva-remote-6-months-req-597803-switzerland", "Internship: Grants Management - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597803", "Internship: Grants Management - Education Cannot Wait (ECW), Hosted Fund, GENEVA, Remote, 6 months, REQ:597803 Switzerland Financial Management Internship Closing at: 10 Jan 2027 - 23:55 CET Internship"]]
 page 1 -> next via a[rel=next]
 page 2 -> next via a[rel=next]
 page 3 -> next via a[rel=next]
@@ -17,4 +17,4 @@ page 13 -> next via a[rel=next]
 page 14 -> next via a[rel=next]
 page 15 -> next via a[rel=next]
 raw rows: 74
-kept: 62
+kept: 60

@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 101
-first: [{"title": "IG Regular Giving Coordinator", "externalPath": "/job/Rome-Italy/IG-Regular-Giving-Coordinator_JR129569", "locationsText": "Rome, Italy", "postedOn": "Posted Today", "bulletFields": ["JR129569"]}]
-raw rows: 101
-kept: 75
+total: 100
+first: [{"title": "Food Safety and Quality Assurance Consultancy Roster", "externalPath": "/job/Rome-Italy/Food-Safety-and-Quality-Assurance-Consultancy-Roster_JR129603", "locationsText": "Rome, Italy", "postedOn": "Posted Yesterday", "bulletFields": ["JR129603"]}]
+raw rows: 100
+kept: 73

@@ -1,6 +1,6 @@
 url: https://careers.who.int/careersection/ex/jobsearch.ftl
 engine: taleo
 paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 68}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410485", "contestNo": "2605676", "column": ["National Consultant on International Technical Assistance and Partner Coordination", "2605676", "[\"Ukraine-Kyiv\"]", "", "External consultant", "Jan 6, 2027, 10:59:00 PM", "EU_UKR WHO Country Office, Ukraine"], "linkedColumn": 0, "locationsColumns": [2]}]
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410592", "contestNo": "2605669", "column": ["Coordinator, Capacity and Leadership Strengthening", "2605669", "[\"Philippines-Manila\"]", "P5", "Fixed-term appointment", "Jan 15, 2027, 10:59:00 PM", "WP/DSI Data Strategy and Innovation"], "linkedColumn": 0, "locationsColumns": [2]}]
 raw rows: 65
 kept: 53
