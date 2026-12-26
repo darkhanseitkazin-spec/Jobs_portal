@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25 09:07 UTC",
+ "updated": "2026-12-26 08:46 UTC",
  "sources": [
   {
    "id": "worldbank",
    "name": "World Bank",
    "type": "worldbank_api",
    "ok": true,
-   "count": 91,
+   "count": 86,
    "error": ""
   },
   {
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 331,
+   "count": 319,
    "error": ""
   },
   {
@@ -22,7 +22,7 @@
    "name": "UNIDO",
    "type": "successfactors",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "error": ""
   },
   {
@@ -30,7 +30,7 @@
    "name": "UNIDO",
    "type": "successfactors",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": ""
   },
   {
@@ -38,7 +38,7 @@
    "name": "EBRD",
    "type": "successfactors",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "error": ""
   },
   {
@@ -46,7 +46,7 @@
    "name": "UNESCO",
    "type": "successfactors",
    "ok": true,
-   "count": 84,
+   "count": 83,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 98,
+   "count": 97,
    "error": ""
   },
   {
@@ -86,7 +86,7 @@
    "name": "ILO",
    "type": "browser",
    "ok": true,
-   "count": 14,
+   "count": 17,
    "error": ""
   },
   {
@@ -110,7 +110,7 @@
    "name": "FAO",
    "type": "browser",
    "ok": true,
-   "count": 58,
+   "count": 54,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "name": "WHO",
    "type": "browser",
    "ok": true,
-   "count": 53,
+   "count": 48,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 106,
+   "count": 103,
    "error": ""
   },
   {
@@ -150,16 +150,16 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 73,
+   "count": 72,
    "error": ""
   },
   {
    "id": "imf",
    "name": "IMF",
    "type": "browser",
-   "ok": true,
+   "ok": false,
    "count": 12,
-   "error": ""
+   "error": "RuntimeError: data call failed: HTTP 0 TypeError: Failed to fetch"
   },
   {
    "id": "unicef",
@@ -182,7 +182,7 @@
    "name": "UNFPA",
    "type": "browser",
    "ok": true,
-   "count": 34,
+   "count": 11,
    "error": ""
   },
   {

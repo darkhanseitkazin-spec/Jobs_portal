@@ -1,6 +1,6 @@
 url: https://jobs.iadb.org/search/?q=
 engine: sf_api
 totalJobs: 20
-first: [{"response": {"jobLocationShort": ["Costa Rica San Jose "], "supportedLocales": ["en_US"], "unifiedUrlTitle": "Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas", "unifiedStandardStart": "11/12/26", "id": "3764", "unifiedStandardTitle": "Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas", "cust_workModality": ["Remote"], "jobLocationShortWithCoordinates": [{"value": "Costa Rica San Jose ", "key": "9.9280694,-84.0907246"}], "urlTitle": "Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas"}}]
+first: [{"response": {"jobLocationShort": ["United States Washington D.C. "], "unifiedStandardEnd": "12/31/26", "supportedLocales": ["en_US"], "unifiedUrlTitle": "General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29", "unifiedStandardStart": "12/7/26", "currency": ["USD"], "id": "3811", "unifiedStandardTitle": "General Manager (CEO) Inter-American Investment Corporation (IDB Invest)", "cust_workModality": ["On site"], "jobLocationShortWithCoordinates": [{"value": "United States Washington D.C. ", "key": "38.8991695,-77.0304901"}], "urlTitle": "General-Manager-%28CEO%29-Inter-American-Investment-Corporation-%28IDB-Invest%29"}}]
 raw rows: 19
 kept: 19

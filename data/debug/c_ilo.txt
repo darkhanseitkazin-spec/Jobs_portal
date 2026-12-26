@@ -1,6 +1,6 @@
 url: https://jobs.ilo.org/search/?q=
 engine: sf_api
-totalJobs: 29
-first: [{"response": {"jobLocationShort": ["Vientiane, Lao People’s Democratic Republic "], "unifiedStandardEnd": "27/12/2026", "supportedLocales": ["en_GB"], "unifiedUrlTitle": "Project-Manager%2C-IRIS", "unifiedStandardStart": "27/11/2026", "unifiedStandardTitle": "Project Manager, IRIS", "filter3": ["Fixed Term"], "id": "13956", "filter4": ["P4"], "filter6": ["Development Cooperation"], "jobLocationShortWithCoordinates": [{"value": "Vientiane, Lao People’s Democratic Republic ", "key": "17.9757058,102.6331035"}], "urlTitle": "Project-Manager%2C-IRIS"}}]
-raw rows: 23
-kept: 14
+totalJobs: 27
+first: [{"response": {"jobLocationShort": ["Mount Hagen, Papua New Guinea "], "unifiedStandardEnd": "28/12/2026", "supportedLocales": ["en_GB"], "unifiedUrlTitle": "Senior-Administrative-and-Finance-Assistant", "unifiedStandardStart": "07/12/2026", "unifiedStandardTitle": "Senior Administrative and Finance Assistant", "filter3": ["Fixed Term"], "id": "13545", "filter4": ["G6"], "filter6": ["Development Cooperation"], "jobLocationShortWithCoordinates": [{"value": "Mount Hagen, Papua New Guinea ", "key": "-5.85767559,144.2326149"}], "urlTitle": "Senior-Administrative-and-Finance-Assistant"}}]
+raw rows: 27
+kept: 17

@@ -16,5 +16,5 @@ page 12 -> next via a[aria-label*='next' i]
 page 13 -> next via a[aria-label*='next' i]
 page 14 -> next via a[aria-label*='next' i]
 page 15 -> next via a[aria-label*='next' i]
-raw rows: 86
+raw rows: 85
 kept: 82

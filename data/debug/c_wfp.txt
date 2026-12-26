@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 100
-first: [{"title": "Food Safety and Quality Assurance Consultancy Roster", "externalPath": "/job/Rome-Italy/Food-Safety-and-Quality-Assurance-Consultancy-Roster_JR129603", "locationsText": "Rome, Italy", "postedOn": "Posted Yesterday", "bulletFields": ["JR129603"]}]
-raw rows: 100
-kept: 73
+total: 99
+first: [{"title": "Food Safety and Quality Assurance Consultancy Roster", "externalPath": "/job/Rome-Italy/Food-Safety-and-Quality-Assurance-Consultancy-Roster_JR129603", "locationsText": "Rome, Italy", "postedOn": "Posted 2 Days Ago", "bulletFields": ["JR129603"]}]
+raw rows: 99
+kept: 72
