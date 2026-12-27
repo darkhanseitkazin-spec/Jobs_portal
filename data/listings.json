@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-26 08:46 UTC",
-"count": 1226,
+"updated": "2026-12-27 08:56 UTC",
+"count": 1209,
 "items": [
 {
 "id": "OP00487910",
@@ -1338,21 +1338,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290859",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Team Development and Facilitation Consultant - Level B",
-"country": "Vienna",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.un.org/jobSearchDescription/290859?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290462",
 "kind": "A",
 "org": "United Nations Environment Programme",
@@ -1365,6 +1350,21 @@
 "project": "",
 "req": "Environmental Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290462?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290859",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Team Development and Facilitation Consultant - Level B",
+"country": "Vienna",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.un.org/jobSearchDescription/290859?language=en",
 "source": "un_careers"
 },
 {
@@ -1473,21 +1473,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290955",
-"kind": "V",
-"org": "Regional Service Centre at Entebbe",
-"title": "FINANCE AND BUDGET OFFICER",
-"country": "Entebbe",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Finance",
-"url": "https://careers.un.org/jobSearchDescription/290955?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290699",
 "kind": "A",
 "org": "United Nations Office for Disaster Risk Reduction",
@@ -1500,6 +1485,21 @@
 "project": "",
 "req": "Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290699?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290955",
+"kind": "V",
+"org": "Regional Service Centre at Entebbe",
+"title": "FINANCE AND BUDGET OFFICER",
+"country": "Entebbe",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Management and Administration / Finance",
+"url": "https://careers.un.org/jobSearchDescription/290955?language=en",
 "source": "un_careers"
 },
 {
@@ -1683,21 +1683,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290314",
-"kind": "V",
-"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-"title": "Human Rights Officer",
-"country": "Kinshasa",
-"scope": "national",
-"level": "NO-C",
-"deadline": "2026-12-27",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290314?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN289117",
 "kind": "V",
 "org": "Economic Commission for Africa",
@@ -1710,6 +1695,21 @@
 "project": "",
 "req": "Economic, Social and Development / Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/289117?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290314",
+"kind": "V",
+"org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+"title": "Human Rights Officer",
+"country": "Kinshasa",
+"scope": "national",
+"level": "NO-C",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290314?language=en",
 "source": "un_careers"
 },
 {
@@ -1968,21 +1968,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN291095",
-"kind": "V",
-"org": "Office of the High Commissioner for Human Rights",
-"title": "HUMAN RIGHTS OFFICER (TJO)",
-"country": "Geneva",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/291095?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290696",
 "kind": "A",
 "org": "United Nations Office for Disaster Risk Reduction",
@@ -1995,6 +1980,21 @@
 "project": "",
 "req": "Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290696?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN291095",
+"kind": "V",
+"org": "Office of the High Commissioner for Human Rights",
+"title": "HUMAN RIGHTS OFFICER (TJO)",
+"country": "Geneva",
+"scope": "intl",
+"level": "P-3",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/291095?language=en",
 "source": "un_careers"
 },
 {
@@ -2058,21 +2058,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290605",
-"kind": "A",
-"org": "Resident Coordinator System",
-"title": "Consultant National pour productions audio-visuelles et infographie (Gabon)",
-"country": "Libreville",
-"scope": "national",
-"level": "CON",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.un.org/jobSearchDescription/290605?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290150",
 "kind": "A",
 "org": "Office of the High Commissioner for Human Rights",
@@ -2085,6 +2070,21 @@
 "project": "",
 "req": "Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290150?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290605",
+"kind": "A",
+"org": "Resident Coordinator System",
+"title": "Consultant National pour productions audio-visuelles et infographie (Gabon)",
+"country": "Libreville",
+"scope": "national",
+"level": "CON",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.un.org/jobSearchDescription/290605?language=en",
 "source": "un_careers"
 },
 {
@@ -2118,21 +2118,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN285746",
-"kind": "V",
-"org": "Department of Operational Support",
-"title": "Principal Administrative Officer",
-"country": "New York",
-"scope": "intl",
-"level": "D-1",
-"deadline": "2027-01-08",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Administration",
-"url": "https://careers.un.org/jobSearchDescription/285746?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290076",
 "kind": "V",
 "org": "Office of the High Commissioner for Human Rights",
@@ -2145,6 +2130,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290076?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN285746",
+"kind": "V",
+"org": "Department of Operational Support",
+"title": "Principal Administrative Officer",
+"country": "New York",
+"scope": "intl",
+"level": "D-1",
+"deadline": "2027-01-08",
+"posted": "",
+"project": "",
+"req": "Management and Administration / Administration",
+"url": "https://careers.un.org/jobSearchDescription/285746?language=en",
 "source": "un_careers"
 },
 {
@@ -2298,21 +2298,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN283933",
-"kind": "V",
-"org": "Department of Economic and Social Affairs",
-"title": "Information Systems Officer",
-"country": "New York",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Information and Telecommunication Technology / Information Management Systems and Technology",
-"url": "https://careers.un.org/jobSearchDescription/283933?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290298",
 "kind": "V",
 "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
@@ -2325,21 +2310,6 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Human Rights Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290298?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN290470",
-"kind": "A",
-"org": "United Nations Office on Drugs and Crime",
-"title": "International Consultant – Lions Quest Skills for Growing, Lions Quest Skills for Adolescence and Lions Quest Skills for Action Evaluator and Researcher",
-"country": "Vienna",
-"scope": "intl",
-"level": "CON",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Drug Control and Crime Prevention",
-"url": "https://careers.un.org/jobSearchDescription/290470?language=en",
 "source": "un_careers"
 },
 {
@@ -2823,21 +2793,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN291018",
-"kind": "A",
-"org": "United Nations Human Settlements Programme",
-"title": "Urban Health National Consultant",
-"country": "Cairo",
-"scope": "national",
-"level": "CON",
-"deadline": "2027-01-07",
-"posted": "",
-"project": "",
-"req": "HST",
-"url": "https://careers.un.org/jobSearchDescription/291018?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290827",
 "kind": "V",
 "org": "Independent Institution on Missing Persons in the Syrian Arab Republic (IIMP)",
@@ -2850,6 +2805,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/290827?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN291018",
+"kind": "A",
+"org": "United Nations Human Settlements Programme",
+"title": "Urban Health National Consultant",
+"country": "Cairo",
+"scope": "national",
+"level": "CON",
+"deadline": "2027-01-07",
+"posted": "",
+"project": "",
+"req": "HST",
+"url": "https://careers.un.org/jobSearchDescription/291018?language=en",
 "source": "un_careers"
 },
 {
@@ -2955,21 +2925,6 @@
 "project": "",
 "req": "Administration",
 "url": "https://careers.un.org/jobSearchDescription/191928?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN290208",
-"kind": "V",
-"org": "United Nations Interim Force in Lebanon",
-"title": "FIXED ASSET MANAGEMENT OFFICER",
-"country": "Naqoura",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Logistics, Transportation and Supply Chain / Property and Asset Management",
-"url": "https://careers.un.org/jobSearchDescription/290208?language=en",
 "source": "un_careers"
 },
 {
@@ -3108,21 +3063,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290443",
-"kind": "A",
-"org": "Office for Disarmament Affairs",
-"title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean",
-"country": "Lima",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2027-01-02",
-"posted": "",
-"project": "",
-"req": "Public Information",
-"url": "https://careers.un.org/jobSearchDescription/290443?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290700",
 "kind": "A",
 "org": "United Nations Office for Disaster Risk Reduction",
@@ -3135,6 +3075,21 @@
 "project": "",
 "req": "Economic Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290700?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290443",
+"kind": "A",
+"org": "Office for Disarmament Affairs",
+"title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean",
+"country": "Lima",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2027-01-02",
+"posted": "",
+"project": "",
+"req": "Public Information",
+"url": "https://careers.un.org/jobSearchDescription/290443?language=en",
 "source": "un_careers"
 },
 {
@@ -3318,21 +3273,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290653",
-"kind": "V",
-"org": "Office of the High Commissioner for Human Rights",
-"title": "ASSISTANT HUMAN RIGHTS OFFICER (ETHNIC APPROACH) TJO",
-"country": "Bogota",
-"scope": "national",
-"level": "NO-A",
-"deadline": "2026-12-31",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Human Rights Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290653?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN288773",
 "kind": "V",
 "org": "Universal Postal Union(UPU)",
@@ -3345,6 +3285,21 @@
 "project": "",
 "req": "Economic, Social and Development / Programme Management",
 "url": "https://careers.un.org/jobSearchDescription/288773?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290653",
+"kind": "V",
+"org": "Office of the High Commissioner for Human Rights",
+"title": "ASSISTANT HUMAN RIGHTS OFFICER (ETHNIC APPROACH) TJO",
+"country": "Bogota",
+"scope": "national",
+"level": "NO-A",
+"deadline": "2026-12-31",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Human Rights Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290653?language=en",
 "source": "un_careers"
 },
 {
@@ -3363,21 +3318,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290818",
-"kind": "A",
-"org": "Office of the Special Adviser on Africa",
-"title": "Digital Communications and Engagement Specialist",
-"country": "New York",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-27",
-"posted": "",
-"project": "",
-"req": "Public Information",
-"url": "https://careers.un.org/jobSearchDescription/290818?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290458",
 "kind": "V",
 "org": "United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
@@ -3390,6 +3330,21 @@
 "project": "",
 "req": "Information and Telecommunication Technology / Telecommunications Technology",
 "url": "https://careers.un.org/jobSearchDescription/290458?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290818",
+"kind": "A",
+"org": "Office of the Special Adviser on Africa",
+"title": "Digital Communications and Engagement Specialist",
+"country": "New York",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Public Information",
+"url": "https://careers.un.org/jobSearchDescription/290818?language=en",
 "source": "un_careers"
 },
 {
@@ -3528,21 +3483,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290693",
-"kind": "A",
-"org": "United Nations Office for Disaster Risk Reduction",
-"title": "Senior Consultant on Geospatial Data for the Maldives Catastrophe Risk Model",
-"country": "Bangkok",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-28",
-"posted": "",
-"project": "",
-"req": "Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290693?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290810",
 "kind": "A",
 "org": "United Nations Environment Programme",
@@ -3555,6 +3495,21 @@
 "project": "",
 "req": "Environmental Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290810?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290693",
+"kind": "A",
+"org": "United Nations Office for Disaster Risk Reduction",
+"title": "Senior Consultant on Geospatial Data for the Maldives Catastrophe Risk Model",
+"country": "Bangkok",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-28",
+"posted": "",
+"project": "",
+"req": "Economic Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290693?language=en",
 "source": "un_careers"
 },
 {
@@ -3675,21 +3630,6 @@
 "project": "",
 "req": "Statistics",
 "url": "https://careers.un.org/jobSearchDescription/290946?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN287134",
-"kind": "V",
-"org": "Secretariat of the Independent Audit Advisory Committee",
-"title": "ADMINISTRATIVE OFFICER",
-"country": "New York",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Management and Administration / Administration",
-"url": "https://careers.un.org/jobSearchDescription/287134?language=en",
 "source": "un_careers"
 },
 {
@@ -3948,18 +3888,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN288792",
+"id": "UN289587",
 "kind": "V",
-"org": "International Civil Aviation Organization",
-"title": "Regional Director",
-"country": "Bangkok",
-"scope": "intl",
-"level": "D-1",
-"deadline": "2027-01-28",
+"org": "Economic Commission for Africa",
+"title": "ASSOCIATE LOGISTICS OFFICER",
+"country": "Addis Ababa",
+"scope": "national",
+"level": "NO-B",
+"deadline": "2027-01-15",
 "posted": "",
 "project": "",
-"req": "Logistics, Transportation and Supply Chain / Aviation",
-"url": "https://careers.un.org/jobSearchDescription/288792?language=en",
+"req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
+"url": "https://careers.un.org/jobSearchDescription/289587?language=en",
 "source": "un_careers"
 },
 {
@@ -3978,18 +3918,18 @@
 "source": "un_careers"
 },
 {
-"id": "UN289587",
+"id": "UN288792",
 "kind": "V",
-"org": "Economic Commission for Africa",
-"title": "ASSOCIATE LOGISTICS OFFICER",
-"country": "Addis Ababa",
-"scope": "national",
-"level": "NO-B",
-"deadline": "2027-01-15",
+"org": "International Civil Aviation Organization",
+"title": "Regional Director",
+"country": "Bangkok",
+"scope": "intl",
+"level": "D-1",
+"deadline": "2027-01-28",
 "posted": "",
 "project": "",
-"req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
-"url": "https://careers.un.org/jobSearchDescription/289587?language=en",
+"req": "Logistics, Transportation and Supply Chain / Aviation",
+"url": "https://careers.un.org/jobSearchDescription/288792?language=en",
 "source": "un_careers"
 },
 {
@@ -4173,21 +4113,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290464",
-"kind": "A",
-"org": "International Trade Centre",
-"title": "Regional Team Leader (IPSA 11)",
-"country": "Suva",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2027-01-04",
-"posted": "",
-"project": "",
-"req": "Programme Management",
-"url": "https://careers.un.org/jobSearchDescription/290464?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290864",
 "kind": "V",
 "org": "Office for the Coordination of Humanitarian Affairs",
@@ -4200,6 +4125,21 @@
 "project": "",
 "req": "Political, Peace and Humanitarian / Humanitarian Affairs",
 "url": "https://careers.un.org/jobSearchDescription/290864?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290464",
+"kind": "A",
+"org": "International Trade Centre",
+"title": "Regional Team Leader (IPSA 11)",
+"country": "Suva",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2027-01-04",
+"posted": "",
+"project": "",
+"req": "Programme Management",
+"url": "https://careers.un.org/jobSearchDescription/290464?language=en",
 "source": "un_careers"
 },
 {
@@ -4608,21 +4548,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN289797",
-"kind": "A",
-"org": "Economic Commission for Africa",
-"title": "International Consultant – Country Health Financing Analytics",
-"country": "Addis Ababa",
-"scope": "intl",
-"level": "CON",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/289797?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290436",
 "kind": "V",
 "org": "Office of Legal Affairs",
@@ -4728,21 +4653,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290751",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Stakeholders Engagement and Environmental Projects Specialist - Level A",
-"country": "Vienna",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-30",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290751?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290789",
 "kind": "A",
 "org": "United Nations Office on Drugs and Crime",
@@ -4755,6 +4665,21 @@
 "project": "",
 "req": "Drug Control and Crime Prevention",
 "url": "https://careers.un.org/jobSearchDescription/290789?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290751",
+"kind": "A",
+"org": "United Nations Environment Programme",
+"title": "Stakeholders Engagement and Environmental Projects Specialist - Level A",
+"country": "Vienna",
+"scope": "unknown",
+"level": "CON",
+"deadline": "2026-12-30",
+"posted": "",
+"project": "",
+"req": "Environmental Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290751?language=en",
 "source": "un_careers"
 },
 {
@@ -4785,21 +4710,6 @@
 "project": "",
 "req": "Information Management Systems and Technology",
 "url": "https://careers.un.org/jobSearchDescription/290849?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN290763",
-"kind": "V",
-"org": "United Nations Conference on Trade and Development",
-"title": "ECONOMIC AFFAIRS OFFICER (Temporary Job Opening)",
-"country": "New York",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Economic, Social and Development / Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290763?language=en",
 "source": "un_careers"
 },
 {
@@ -4893,21 +4803,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290185",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Senior Consultant - Disaster Risk Financing and Policy Advisory",
-"country": "Paris",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290185?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN289755",
 "kind": "V",
 "org": "Resident Coordinator System",
@@ -4965,21 +4860,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.un.org/jobSearchDescription/290940?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN286817",
-"kind": "V",
-"org": "Department of Operational Support",
-"title": "Procurement Officer",
-"country": "Valencia",
-"scope": "intl",
-"level": "P-3",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Logistics, Transportation and Supply Chain / Procurement",
-"url": "https://careers.un.org/jobSearchDescription/286817?language=en",
 "source": "un_careers"
 },
 {
@@ -5613,21 +5493,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290579",
-"kind": "A",
-"org": "United Nations Environment Programme",
-"title": "Environmental and Social Safeguards Expert",
-"country": "Paris",
-"scope": "unknown",
-"level": "CON",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Environmental Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290579?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN290532",
 "kind": "A",
 "org": "United Nations Office on Drugs and Crime",
@@ -5685,21 +5550,6 @@
 "project": "",
 "req": "Economic, Social and Development / Sustainable Development",
 "url": "https://careers.un.org/jobSearchDescription/289112?language=en",
-"source": "un_careers"
-},
-{
-"id": "UN288152",
-"kind": "V",
-"org": "Economic and Social Commission for Western Asia",
-"title": "ECONOMIC AFFAIRS OFFICER (Modelling)",
-"country": "Beirut",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Economic, Social and Development / Economic Affairs",
-"url": "https://careers.un.org/jobSearchDescription/288152?language=en",
 "source": "un_careers"
 },
 {
@@ -5838,21 +5688,6 @@
 "source": "un_careers"
 },
 {
-"id": "UN290759",
-"kind": "V",
-"org": "Office for the Coordination of Humanitarian Affairs",
-"title": "Humanitarian Affairs Officer / Head of Strategy and Coordination",
-"country": "Port-Au-Prince",
-"scope": "intl",
-"level": "P-4",
-"deadline": "2027-01-05",
-"posted": "",
-"project": "",
-"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
-"url": "https://careers.un.org/jobSearchDescription/290759?language=en",
-"source": "un_careers"
-},
-{
 "id": "UN287343",
 "kind": "V",
 "org": "Department of Operational Support",
@@ -5865,6 +5700,21 @@
 "project": "",
 "req": "Logistics, Transportation and Supply Chain / Logistics and Supply Chain",
 "url": "https://careers.un.org/jobSearchDescription/287343?language=en",
+"source": "un_careers"
+},
+{
+"id": "UN290759",
+"kind": "V",
+"org": "Office for the Coordination of Humanitarian Affairs",
+"title": "Humanitarian Affairs Officer / Head of Strategy and Coordination",
+"country": "Port-Au-Prince",
+"scope": "intl",
+"level": "P-4",
+"deadline": "2027-01-05",
+"posted": "",
+"project": "",
+"req": "Political, Peace and Humanitarian / Humanitarian Affairs",
+"url": "https://careers.un.org/jobSearchDescription/290759?language=en",
 "source": "un_careers"
 },
 {
@@ -6408,18 +6258,18 @@
 "source": "unido_staff"
 },
 {
-"id": "ebrd-1461476333",
+"id": "ebrd-1443430333",
 "kind": "V",
 "org": "EBRD",
-"title": "Principal, Capability Quality Lead",
+"title": "Principal, Delivery Manager ITSM & ServiceNow",
 "country": "Sofia, BG",
 "scope": "unknown",
 "level": "",
 "deadline": "",
-"posted": "2026-12-26",
+"posted": "2026-12-27",
 "project": "",
 "req": "",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Delivery-Manager-ITSM-&-ServiceNow/1443430333/",
 "source": "ebrd"
 },
 {
@@ -6435,6 +6285,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.ebrd.com/job/London-Principal%2C-Capability-Quality-Lead/1461467533/",
+"source": "ebrd"
+},
+{
+"id": "ebrd-1461476333",
+"kind": "V",
+"org": "EBRD",
+"title": "Principal, Capability Quality Lead",
+"country": "Sofia, BG",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-26",
+"project": "",
+"req": "",
+"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Capability-Quality-Lead/1461476333/",
 "source": "ebrd"
 },
 {
@@ -6483,21 +6348,6 @@
 "source": "ebrd"
 },
 {
-"id": "ebrd-1450823233",
-"kind": "V",
-"org": "EBRD",
-"title": "Analyst, Software Asset Management",
-"country": "Sofia, BG",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-20",
-"project": "",
-"req": "",
-"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
-"source": "ebrd"
-},
-{
 "id": "ebrd-1441051633",
 "kind": "V",
 "org": "EBRD",
@@ -6510,6 +6360,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-SLM-&-ITSM-Data-Insights/1441051633/",
+"source": "ebrd"
+},
+{
+"id": "ebrd-1450823233",
+"kind": "V",
+"org": "EBRD",
+"title": "Analyst, Software Asset Management",
+"country": "Sofia, BG",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-20",
+"project": "",
+"req": "",
+"url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Software-Asset-Management/1450823233/",
 "source": "ebrd"
 },
 {
@@ -6603,21 +6468,6 @@
 "source": "ebrd"
 },
 {
-"id": "ebrd-1433453433",
-"kind": "V",
-"org": "EBRD",
-"title": "Associate, SLM & ITSM Data Insights Manager",
-"country": "Sofia, BG",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-04",
-"project": "",
-"req": "",
-"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
-"source": "ebrd"
-},
-{
 "id": "ebrd-1222742001",
 "kind": "V",
 "org": "EBRD",
@@ -6630,6 +6480,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.ebrd.com/job/Sofia-Analyst%2C-Service-Now-Engineer/1222742001/",
+"source": "ebrd"
+},
+{
+"id": "ebrd-1433453433",
+"kind": "V",
+"org": "EBRD",
+"title": "Associate, SLM & ITSM Data Insights Manager",
+"country": "Sofia, BG",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-04",
+"project": "",
+"req": "",
+"url": "https://jobs.ebrd.com/job/Sofia-Associate%2C-SLM-&-ITSM-Data-Insights-Manager/1433453433/",
 "source": "ebrd"
 },
 {
@@ -6675,21 +6540,6 @@
 "project": "",
 "req": "",
 "url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Solution-Architect-Application-and-Integration/1423760133/",
-"source": "ebrd"
-},
-{
-"id": "ebrd-1443430333",
-"kind": "V",
-"org": "EBRD",
-"title": "Principal, Delivery Manager ITSM & ServiceNow",
-"country": "Sofia, BG",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-11-28",
-"project": "",
-"req": "",
-"url": "https://jobs.ebrd.com/job/Sofia-Principal%2C-Delivery-Manager-ITSM-&-ServiceNow/1443430333/",
 "source": "ebrd"
 },
 {
@@ -6783,21 +6633,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1380959957",
-"kind": "V",
-"org": "UNESCO",
-"title": "Consultoría senior para la revisión y análisis del currículum escolar de Haití",
-"country": "Santiago, Chile",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-23",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Santiago-Consultor%C3%ADa-senior-para-la-revisi%C3%B3n-y-an%C3%A1lisis-del-curr%C3%ADculum-escolar-de-Hait%C3%AD/1380959957/",
-"source": "unesco"
-},
-{
 "id": "unesco-1380934857",
 "kind": "V",
 "org": "UNESCO",
@@ -6810,6 +6645,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Paris-ASSOCIATE-PROJECT-OFFICER-%28Education%29/1380934857/",
+"source": "unesco"
+},
+{
+"id": "unesco-1380959957",
+"kind": "V",
+"org": "UNESCO",
+"title": "Consultoría senior para la revisión y análisis del currículum escolar de Haití",
+"country": "Santiago, Chile",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-23",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Santiago-Consultor%C3%ADa-senior-para-la-revisi%C3%B3n-y-an%C3%A1lisis-del-curr%C3%ADculum-escolar-de-Hait%C3%AD/1380959957/",
 "source": "unesco"
 },
 {
@@ -6888,36 +6738,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1347780957",
-"kind": "V",
-"org": "UNESCO",
-"title": "INTERNSHIP: Division of Internal Oversight Services",
-"country": "Paris, France",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-21",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Paris-INTERNSHIP-Division-of-Internal-Oversight-Services/1347780957/",
-"source": "unesco"
-},
-{
-"id": "unesco-1347728357",
-"kind": "V",
-"org": "UNESCO",
-"title": "INTERNSHIP: Communications and Public Engagement",
-"country": "Multiple, Multiple",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-21",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Communications-and-Public-Engagement/1347728357/",
-"source": "unesco"
-},
-{
 "id": "unesco-1347730257",
 "kind": "V",
 "org": "UNESCO",
@@ -6930,6 +6750,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Culture-Sector/1347730257/",
+"source": "unesco"
+},
+{
+"id": "unesco-1347780957",
+"kind": "V",
+"org": "UNESCO",
+"title": "INTERNSHIP: Division of Internal Oversight Services",
+"country": "Paris, France",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-21",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Paris-INTERNSHIP-Division-of-Internal-Oversight-Services/1347780957/",
 "source": "unesco"
 },
 {
@@ -6948,6 +6783,21 @@
 "source": "unesco"
 },
 {
+"id": "unesco-1347787357",
+"kind": "V",
+"org": "UNESCO",
+"title": "INTERNSHIP: Governing Bodies Secretariat",
+"country": "Multiple, Multiple",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-21",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Governing-Bodies-Secretariat/1347787357/",
+"source": "unesco"
+},
+{
 "id": "unesco-1347770857",
 "kind": "V",
 "org": "UNESCO",
@@ -6963,10 +6813,10 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1347787357",
+"id": "unesco-1347728357",
 "kind": "V",
 "org": "UNESCO",
-"title": "INTERNSHIP: Governing Bodies Secretariat",
+"title": "INTERNSHIP: Communications and Public Engagement",
 "country": "Multiple, Multiple",
 "scope": "unknown",
 "level": "",
@@ -6974,7 +6824,7 @@
 "posted": "2026-12-21",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Governing-Bodies-Secretariat/1347787357/",
+"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Communications-and-Public-Engagement/1347728357/",
 "source": "unesco"
 },
 {
@@ -7128,21 +6978,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1380618757",
-"kind": "V",
-"org": "UNESCO",
-"title": "Programme Coordinator (CLT)",
-"country": "Brasilia, Brazil",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-18",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Brasilia-Programme-Coordinator-%28CLT%29/1380618757/",
-"source": "unesco"
-},
-{
 "id": "unesco-1380619157",
 "kind": "V",
 "org": "UNESCO",
@@ -7158,18 +6993,18 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1347542457",
+"id": "unesco-1380618757",
 "kind": "V",
 "org": "UNESCO",
-"title": "INTERNSHIP: Communication and Information Sector",
-"country": "Multiple, Multiple",
+"title": "Programme Coordinator (CLT)",
+"country": "Brasilia, Brazil",
 "scope": "unknown",
 "level": "",
 "deadline": "",
-"posted": "2026-12-17",
+"posted": "2026-12-18",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Communication-and-Information-Sector/1347542457/",
+"url": "https://careers.unesco.org/job/Brasilia-Programme-Coordinator-%28CLT%29/1380618757/",
 "source": "unesco"
 },
 {
@@ -7185,6 +7020,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Bureau-Of-Human-Resources-Management/1347540857/",
+"source": "unesco"
+},
+{
+"id": "unesco-1347542457",
+"kind": "V",
+"org": "UNESCO",
+"title": "INTERNSHIP: Communication and Information Sector",
+"country": "Multiple, Multiple",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-17",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Communication-and-Information-Sector/1347542457/",
 "source": "unesco"
 },
 {
@@ -7533,18 +7383,18 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1380085657",
+"id": "unesco-1380033257",
 "kind": "V",
 "org": "UNESCO",
-"title": "COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ",
-"country": "Lima, Peru",
-"scope": "unknown",
-"level": "",
+"title": "Head of the UNESCO-IOC Secretariat for the ICG/IOTWMS (re-advertisement)",
+"country": "Perth, Australia",
+"scope": "intl",
+"level": "P-4",
 "deadline": "",
 "posted": "2026-12-14",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/Lima-COORDINADORA-DE-LA-UNIDAD-DE-INFORMACI%C3%93N-P%C3%9ABLICA-E-IMAGEN-DE-LA-OFICINA-UNESCO-EN-PER%C3%9A/1380085657/",
+"url": "https://careers.unesco.org/job/Perth-Head-of-the-UNESCO-IOC-Secretariat-for-the-ICGIOTWMS-%28re-advertisement%29/1380033257/",
 "source": "unesco"
 },
 {
@@ -7563,18 +7413,18 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1380033257",
+"id": "unesco-1380085657",
 "kind": "V",
 "org": "UNESCO",
-"title": "Head of the UNESCO-IOC Secretariat for the ICG/IOTWMS (re-advertisement)",
-"country": "Perth, Australia",
-"scope": "intl",
-"level": "P-4",
+"title": "COORDINADOR/A DE LA UNIDAD DE INFORMACIÓN PÚBLICA E IMAGEN DE LA OFICINA UNESCO EN PERÚ",
+"country": "Lima, Peru",
+"scope": "unknown",
+"level": "",
 "deadline": "",
 "posted": "2026-12-14",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/Perth-Head-of-the-UNESCO-IOC-Secretariat-for-the-ICGIOTWMS-%28re-advertisement%29/1380033257/",
+"url": "https://careers.unesco.org/job/Lima-COORDINADORA-DE-LA-UNIDAD-DE-INFORMACI%C3%93N-P%C3%9ABLICA-E-IMAGEN-DE-LA-OFICINA-UNESCO-EN-PER%C3%9A/1380085657/",
 "source": "unesco"
 },
 {
@@ -7608,18 +7458,18 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1379972557",
+"id": "unesco-1379969157",
 "kind": "V",
 "org": "UNESCO",
-"title": "ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO \"AYLLU VERDE\"",
-"country": "Cusco, Peru",
-"scope": "unknown",
-"level": "",
+"title": "Associate Project Officer (Clean and Healthy Ocean Global Integrated Program, IOC)",
+"country": "Paris, France",
+"scope": "intl",
+"level": "P-2",
 "deadline": "",
 "posted": "2026-12-11",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/Cusco-ESPECIALISTA-EN-TURISMO-SOSTENIBLE-DEL-PROYECTO-AYLLU-VERDE/1379972557/",
+"url": "https://careers.unesco.org/job/Paris-Associate-Project-Officer-%28Clean-and-Healthy-Ocean-Global-Integrated-Program%2C-IOC%29/1379969157/",
 "source": "unesco"
 },
 {
@@ -7638,36 +7488,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1379969157",
-"kind": "V",
-"org": "UNESCO",
-"title": "Associate Project Officer (Clean and Healthy Ocean Global Integrated Program, IOC)",
-"country": "Paris, France",
-"scope": "intl",
-"level": "P-2",
-"deadline": "",
-"posted": "2026-12-11",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Paris-Associate-Project-Officer-%28Clean-and-Healthy-Ocean-Global-Integrated-Program%2C-IOC%29/1379969157/",
-"source": "unesco"
-},
-{
-"id": "unesco-1379972357",
-"kind": "V",
-"org": "UNESCO",
-"title": "ANALISTA EN MONITOREO DEL PROYECTO \"AYLLU VERDE\"",
-"country": "Cusco, Peru",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-11",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Cusco-ANALISTA-EN-MONITOREO-DEL-PROYECTO-AYLLU-VERDE/1379972357/",
-"source": "unesco"
-},
-{
 "id": "unesco-1379972457",
 "kind": "V",
 "org": "UNESCO",
@@ -7683,21 +7503,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1379932157",
-"kind": "V",
-"org": "UNESCO",
-"title": "PROJECT ASSISTANT (Regional Project Liaison Officer)",
-"country": "Jakarta, Indonesia",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-11",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Jakarta-PROJECT-ASSISTANT-%28Regional-Project-Liaison-Officer%29/1379932157/",
-"source": "unesco"
-},
-{
 "id": "unesco-1379972757",
 "kind": "V",
 "org": "UNESCO",
@@ -7710,21 +7515,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Cusco-ASISTENTE-PROGRAM%C3%81TICO-DEL-PROYECTO-AYLLU-VERDE/1379972757/",
-"source": "unesco"
-},
-{
-"id": "unesco-1379972857",
-"kind": "V",
-"org": "UNESCO",
-"title": "ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO \"AYLLU VERDE\"",
-"country": "Cusco, Peru",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-11",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Cusco-ESPECIALISTA-EN-CIENCIAS-DEL-COMPORTAMIENTO-Y-SENSIBILIZACI%C3%93N-DEL-PROYECTO-AYLLU-VERDE/1379972857/",
 "source": "unesco"
 },
 {
@@ -7758,18 +7548,63 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1379846657",
+"id": "unesco-1379972557",
 "kind": "V",
 "org": "UNESCO",
-"title": "Programme Assistant",
-"country": "New Delhi, India",
+"title": "ESPECIALISTA EN TURISMO SOSTENIBLE DEL PROYECTO \"AYLLU VERDE\"",
+"country": "Cusco, Peru",
 "scope": "unknown",
 "level": "",
 "deadline": "",
-"posted": "2026-12-10",
+"posted": "2026-12-11",
 "project": "",
 "req": "",
-"url": "https://careers.unesco.org/job/New-Delhi-Programme-Assistant/1379846657/",
+"url": "https://careers.unesco.org/job/Cusco-ESPECIALISTA-EN-TURISMO-SOSTENIBLE-DEL-PROYECTO-AYLLU-VERDE/1379972557/",
+"source": "unesco"
+},
+{
+"id": "unesco-1379972857",
+"kind": "V",
+"org": "UNESCO",
+"title": "ESPECIALISTA EN CIENCIAS DEL COMPORTAMIENTO Y SENSIBILIZACIÓN DEL PROYECTO \"AYLLU VERDE\"",
+"country": "Cusco, Peru",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-11",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Cusco-ESPECIALISTA-EN-CIENCIAS-DEL-COMPORTAMIENTO-Y-SENSIBILIZACI%C3%93N-DEL-PROYECTO-AYLLU-VERDE/1379972857/",
+"source": "unesco"
+},
+{
+"id": "unesco-1379932157",
+"kind": "V",
+"org": "UNESCO",
+"title": "PROJECT ASSISTANT (Regional Project Liaison Officer)",
+"country": "Jakarta, Indonesia",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-11",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Jakarta-PROJECT-ASSISTANT-%28Regional-Project-Liaison-Officer%29/1379932157/",
+"source": "unesco"
+},
+{
+"id": "unesco-1379972357",
+"kind": "V",
+"org": "UNESCO",
+"title": "ANALISTA EN MONITOREO DEL PROYECTO \"AYLLU VERDE\"",
+"country": "Cusco, Peru",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-11",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Cusco-ANALISTA-EN-MONITOREO-DEL-PROYECTO-AYLLU-VERDE/1379972357/",
 "source": "unesco"
 },
 {
@@ -7788,6 +7623,21 @@
 "source": "unesco"
 },
 {
+"id": "unesco-1379846657",
+"kind": "V",
+"org": "UNESCO",
+"title": "Programme Assistant",
+"country": "New Delhi, India",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-10",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/New-Delhi-Programme-Assistant/1379846657/",
+"source": "unesco"
+},
+{
 "id": "unesco-1377174757",
 "kind": "V",
 "org": "UNESCO",
@@ -7803,21 +7653,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1366810157",
-"kind": "V",
-"org": "UNESCO",
-"title": "Consultant",
-"country": "Dakar, Senegal",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-08",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Dakar-Consultant/1366810157/",
-"source": "unesco"
-},
-{
 "id": "unesco-1377052557",
 "kind": "V",
 "org": "UNESCO",
@@ -7830,6 +7665,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Trieste-Technical-Assistant/1377052557/",
+"source": "unesco"
+},
+{
+"id": "unesco-1366810157",
+"kind": "V",
+"org": "UNESCO",
+"title": "Consultant",
+"country": "Dakar, Senegal",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-08",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Dakar-Consultant/1366810157/",
 "source": "unesco"
 },
 {
@@ -7878,21 +7728,6 @@
 "source": "unesco"
 },
 {
-"id": "unesco-1348535957",
-"kind": "V",
-"org": "UNESCO",
-"title": "INTERNSHIP: Priority Africa and External Relations",
-"country": "Multiple, Multiple",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-11-30",
-"project": "",
-"req": "",
-"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/",
-"source": "unesco"
-},
-{
 "id": "unesco-1348534057",
 "kind": "V",
 "org": "UNESCO",
@@ -7905,6 +7740,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Office-of-the-Director-General/1348534057/",
+"source": "unesco"
+},
+{
+"id": "unesco-1348535957",
+"kind": "V",
+"org": "UNESCO",
+"title": "INTERNSHIP: Priority Africa and External Relations",
+"country": "Multiple, Multiple",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-11-30",
+"project": "",
+"req": "",
+"url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/",
 "source": "unesco"
 },
 {
@@ -7938,18 +7788,18 @@
 "source": "unesco"
 },
 {
-"id": "itu-1374527155",
+"id": "itu-1362095155",
 "kind": "V",
 "org": "ITU",
-"title": "Head, Organizational Design, Workforce Planning & Talent Acquisition Division",
+"title": "Unpaid Internship - AI and Smart Sustainable Cities Communications intern",
 "country": "Geneva, Switzerland",
 "scope": "unknown",
 "level": "",
 "deadline": "",
-"posted": "2026-12-24",
+"posted": "2026-12-27",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Geneva-Head%2C-Organizational-Design%2C-Workforce-Planning-&-Talent-Acquisition-Division/1374527155/",
+"url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-AI-and-Smart-Sustainable-Cities-Communications-intern/1362095155/",
 "source": "itu"
 },
 {
@@ -7965,6 +7815,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Chef%28fe%29%2C-Design-organisationnel%2C-planification-des-effectifs-et-acquisition-des-talents/1374527255/",
+"source": "itu"
+},
+{
+"id": "itu-1374527155",
+"kind": "V",
+"org": "ITU",
+"title": "Head, Organizational Design, Workforce Planning & Talent Acquisition Division",
+"country": "Geneva, Switzerland",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-24",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Geneva-Head%2C-Organizational-Design%2C-Workforce-Planning-&-Talent-Acquisition-Division/1374527155/",
 "source": "itu"
 },
 {
@@ -8013,21 +7878,6 @@
 "source": "itu"
 },
 {
-"id": "itu-1382038155",
-"kind": "V",
-"org": "ITU",
-"title": "Internal Auditor (2 positions)",
-"country": "Geneva, Switzerland",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-22",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Geneva-Internal-Auditor-%282-positions%29/1382038155/",
-"source": "itu"
-},
-{
 "id": "itu-1382008855",
 "kind": "V",
 "org": "ITU",
@@ -8040,6 +7890,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Geneva-Event-Operations-Assistant/1382008855/",
+"source": "itu"
+},
+{
+"id": "itu-1382038155",
+"kind": "V",
+"org": "ITU",
+"title": "Internal Auditor (2 positions)",
+"country": "Geneva, Switzerland",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-22",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Geneva-Internal-Auditor-%282-positions%29/1382038155/",
 "source": "itu"
 },
 {
@@ -8103,21 +7968,6 @@
 "source": "itu"
 },
 {
-"id": "itu-1152178755",
-"kind": "V",
-"org": "ITU",
-"title": "Roster - Green Digital transformation Consultant",
-"country": "Home Based, Remote",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-19",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Home-Based-Roster-Green-Digital-transformation-Consultant/1152178755/",
-"source": "itu"
-},
-{
 "id": "itu-1170425755",
 "kind": "V",
 "org": "ITU",
@@ -8148,6 +7998,21 @@
 "source": "itu"
 },
 {
+"id": "itu-1152178755",
+"kind": "V",
+"org": "ITU",
+"title": "Roster - Green Digital transformation Consultant",
+"country": "Home Based, Remote",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-19",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Home-Based-Roster-Green-Digital-transformation-Consultant/1152178755/",
+"source": "itu"
+},
+{
 "id": "itu-1147955155",
 "kind": "V",
 "org": "ITU",
@@ -8160,21 +8025,6 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Africa-Region/1147955155/",
-"source": "itu"
-},
-{
-"id": "itu-1147959055",
-"kind": "V",
-"org": "ITU",
-"title": "Roster - Circular Economy Consultant - Latin America",
-"country": "Home Based, Remote",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-18",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Latin-America/1147959055/",
 "source": "itu"
 },
 {
@@ -8193,18 +8043,18 @@
 "source": "itu"
 },
 {
-"id": "itu-1381564255",
+"id": "itu-1147959055",
 "kind": "V",
 "org": "ITU",
-"title": "Operational Planning Support Consultant",
-"country": "Geneva, Switzerland",
+"title": "Roster - Circular Economy Consultant - Latin America",
+"country": "Home Based, Remote",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "2026-12-18",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Geneva-Operational-Planning-Support-Consultant/1381564255/",
+"url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Latin-America/1147959055/",
 "source": "itu"
 },
 {
@@ -8238,6 +8088,21 @@
 "source": "itu"
 },
 {
+"id": "itu-1381564255",
+"kind": "V",
+"org": "ITU",
+"title": "Operational Planning Support Consultant",
+"country": "Geneva, Switzerland",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-18",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Geneva-Operational-Planning-Support-Consultant/1381564255/",
+"source": "itu"
+},
+{
 "id": "itu-1356599355",
 "kind": "V",
 "org": "ITU",
@@ -8268,21 +8133,6 @@
 "source": "itu"
 },
 {
-"id": "itu-1381038055",
-"kind": "V",
-"org": "ITU",
-"title": "Administrateur(trice) chargé(e) de l'acquisition de talents",
-"country": "Genève, Suisse",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-15",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Gen%C3%A8ve-Administrateur%28trice%29-charg%C3%A9%28e%29-de-l&apos;acquisition-de-talents/1381038055/",
-"source": "itu"
-},
-{
 "id": "itu-1381037955",
 "kind": "V",
 "org": "ITU",
@@ -8295,6 +8145,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Geneva-Talent-Acquisition-Officer/1381037955/",
+"source": "itu"
+},
+{
+"id": "itu-1381038055",
+"kind": "V",
+"org": "ITU",
+"title": "Administrateur(trice) chargé(e) de l'acquisition de talents",
+"country": "Genève, Suisse",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-15",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Gen%C3%A8ve-Administrateur%28trice%29-charg%C3%A9%28e%29-de-l&apos;acquisition-de-talents/1381038055/",
 "source": "itu"
 },
 {
@@ -8418,10 +8283,10 @@
 "source": "itu"
 },
 {
-"id": "itu-1380101455",
+"id": "itu-1380098855",
 "kind": "V",
 "org": "ITU",
-"title": "Investigator",
+"title": "Senior Internal Auditor",
 "country": "Geneva, Switzerland",
 "scope": "unknown",
 "level": "",
@@ -8429,7 +8294,7 @@
 "posted": "2026-12-08",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Geneva-Investigator/1380101455/",
+"url": "https://jobs.itu.int/job/Geneva-Senior-Internal-Auditor/1380098855/",
 "source": "itu"
 },
 {
@@ -8448,21 +8313,6 @@
 "source": "itu"
 },
 {
-"id": "itu-1380098855",
-"kind": "V",
-"org": "ITU",
-"title": "Senior Internal Auditor",
-"country": "Geneva, Switzerland",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-08",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Geneva-Senior-Internal-Auditor/1380098855/",
-"source": "itu"
-},
-{
 "id": "itu-1380101555",
 "kind": "V",
 "org": "ITU",
@@ -8475,6 +8325,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Enqu%C3%AAteur%28trice%29/1380101555/",
+"source": "itu"
+},
+{
+"id": "itu-1380101455",
+"kind": "V",
+"org": "ITU",
+"title": "Investigator",
+"country": "Geneva, Switzerland",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-08",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Geneva-Investigator/1380101455/",
 "source": "itu"
 },
 {
@@ -8493,18 +8358,18 @@
 "source": "itu"
 },
 {
-"id": "itu-1379888655",
+"id": "itu-1379901755",
 "kind": "V",
 "org": "ITU",
-"title": "Adjoint(e) au Directeur du BDT et Chef du Département de la coordination des activités",
-"country": "Genève, Suisse",
+"title": "Regional Director, ITU Regional Office for Arab States",
+"country": "Cairo, Egypt",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "2026-12-07",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Gen%C3%A8ve-Adjoint%28e%29-au-Directeur-du-BDT-et-Chef-du-D%C3%A9partement-de-la-coordination-des-activit%C3%A9s/1379888655/",
+"url": "https://jobs.itu.int/job/Cairo-Regional-Director%2C-ITU-Regional-Office-for-Arab-States/1379901755/",
 "source": "itu"
 },
 {
@@ -8523,18 +8388,33 @@
 "source": "itu"
 },
 {
-"id": "itu-1379901755",
+"id": "itu-1379888655",
 "kind": "V",
 "org": "ITU",
-"title": "Regional Director, ITU Regional Office for Arab States",
-"country": "Cairo, Egypt",
+"title": "Adjoint(e) au Directeur du BDT et Chef du Département de la coordination des activités",
+"country": "Genève, Suisse",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "2026-12-07",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Cairo-Regional-Director%2C-ITU-Regional-Office-for-Arab-States/1379901755/",
+"url": "https://jobs.itu.int/job/Gen%C3%A8ve-Adjoint%28e%29-au-Directeur-du-BDT-et-Chef-du-D%C3%A9partement-de-la-coordination-des-activit%C3%A9s/1379888655/",
+"source": "itu"
+},
+{
+"id": "itu-1335797655",
+"kind": "V",
+"org": "ITU",
+"title": "Roster - Senior National Cybersecurity Strategy Consultant",
+"country": "Home Based, Remote",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-06",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-National-Cybersecurity-Strategy-Consultant/1335797655/",
 "source": "itu"
 },
 {
@@ -8565,21 +8445,6 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-CIRT-Technical-and-Operations-Consultant/1335794555/",
-"source": "itu"
-},
-{
-"id": "itu-1335797655",
-"kind": "V",
-"org": "ITU",
-"title": "Roster - Senior National Cybersecurity Strategy Consultant",
-"country": "Home Based, Remote",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-06",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-National-Cybersecurity-Strategy-Consultant/1335797655/",
 "source": "itu"
 },
 {
@@ -8628,21 +8493,6 @@
 "source": "itu"
 },
 {
-"id": "itu-951938655",
-"kind": "V",
-"org": "ITU",
-"title": "Senior ICT/Digital Policy, Regulatory and Market Consultant Roster",
-"country": "Home Based, Remote",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-01",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Home-Based-Senior-ICTDigital-Policy%2C-Regulatory-and-Market-Consultant-Roster/951938655/",
-"source": "itu"
-},
-{
 "id": "itu-962961855",
 "kind": "V",
 "org": "ITU",
@@ -8655,6 +8505,21 @@
 "project": "",
 "req": "",
 "url": "https://jobs.itu.int/job/Home-Based-Disaster-Preparedness-Consultant-Roster/962961855/",
+"source": "itu"
+},
+{
+"id": "itu-951938655",
+"kind": "V",
+"org": "ITU",
+"title": "Senior ICT/Digital Policy, Regulatory and Market Consultant Roster",
+"country": "Home Based, Remote",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-01",
+"project": "",
+"req": "",
+"url": "https://jobs.itu.int/job/Home-Based-Senior-ICTDigital-Policy%2C-Regulatory-and-Market-Consultant-Roster/951938655/",
 "source": "itu"
 },
 {
@@ -8718,21 +8583,6 @@
 "source": "itu"
 },
 {
-"id": "itu-1153253155",
-"kind": "V",
-"org": "ITU",
-"title": "Roster - Senior ICT/Digital Consultant for the Americas",
-"country": "Home Based, Remote",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-11-29",
-"project": "",
-"req": "",
-"url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-ICTDigital-Consultant-for-the-Americas/1153253155/",
-"source": "itu"
-},
-{
 "id": "itu-1341821555",
 "kind": "V",
 "org": "ITU",
@@ -8778,19 +8628,34 @@
 "source": "itu"
 },
 {
-"id": "itu-1362095155",
+"id": "itu-1153253155",
 "kind": "V",
 "org": "ITU",
-"title": "Unpaid Internship - AI and Smart Sustainable Cities Communications intern",
-"country": "Geneva, Switzerland",
+"title": "Roster - Senior ICT/Digital Consultant for the Americas",
+"country": "Home Based, Remote",
 "scope": "unknown",
 "level": "",
 "deadline": "",
-"posted": "2026-11-28",
+"posted": "2026-11-29",
 "project": "",
 "req": "",
-"url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-AI-and-Smart-Sustainable-Cities-Communications-intern/1362095155/",
+"url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-ICTDigital-Consultant-for-the-Americas/1153253155/",
 "source": "itu"
+},
+{
+"id": "icrc-1443300933",
+"kind": "V",
+"org": "ICRC",
+"title": "Hausa Interpreter",
+"country": "Nigeria, Geneva (GVA)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Hausa-Interpreter-33449/1443300933/",
+"source": "icrc"
 },
 {
 "id": "icrc-1461215233",
@@ -8805,51 +8670,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Manila-Shared-Services-Centre-ERP-Financials-Functional-Analyst-34320/1461215233/",
-"source": "icrc"
-},
-{
-"id": "icrc-1460953433",
-"kind": "V",
-"org": "ICRC",
-"title": "Data/GIS Manager - Kyiv- 869108",
-"country": "Ukraine, Kyiv (KYI)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-DataGIS-Manager-Kyiv-869108-34304/1460953433/",
-"source": "icrc"
-},
-{
-"id": "icrc-1460848533",
-"kind": "V",
-"org": "ICRC",
-"title": "Learning & Development Course Administrator (fixed - term)",
-"country": "Philippines, Manila Shared Services Centre (MSC)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Manila-Shared-Services-Centre-Learning-&-Development-Course-Administrator-%28fixed-term%29-34280/1460848533/",
-"source": "icrc"
-},
-{
-"id": "icrc-1442299933",
-"kind": "V",
-"org": "ICRC",
-"title": "Arabic Interpreter",
-"country": "Global Deployment Option, Global Deployment Option",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Arabic-Interpreter-33450/1442299933/",
 "source": "icrc"
 },
 {
@@ -8868,6 +8688,21 @@
 "source": "icrc"
 },
 {
+"id": "icrc-1442359633",
+"kind": "V",
+"org": "ICRC",
+"title": "Amharic, Oromo & Tigrinya Interpreter",
+"country": "Ethiopia, Geneva (GVA)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Amharic%2C-Oromo-&-Tigrinya-Interpreter-33459/1442359633/",
+"source": "icrc"
+},
+{
 "id": "icrc-1442373233",
 "kind": "V",
 "org": "ICRC",
@@ -8883,18 +8718,48 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1442359633",
+"id": "icrc-1460953433",
 "kind": "V",
 "org": "ICRC",
-"title": "Amharic, Oromo & Tigrinya Interpreter",
-"country": "Ethiopia, Geneva (GVA)",
+"title": "Data/GIS Manager - Kyiv- 869108",
+"country": "Ukraine, Kyiv (KYI)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Amharic%2C-Oromo-&-Tigrinya-Interpreter-33459/1442359633/",
+"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-DataGIS-Manager-Kyiv-869108-34304/1460953433/",
+"source": "icrc"
+},
+{
+"id": "icrc-1442299933",
+"kind": "V",
+"org": "ICRC",
+"title": "Arabic Interpreter",
+"country": "Global Deployment Option, Global Deployment Option",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Arabic-Interpreter-33450/1442299933/",
+"source": "icrc"
+},
+{
+"id": "icrc-1460848533",
+"kind": "V",
+"org": "ICRC",
+"title": "Learning & Development Course Administrator (fixed - term)",
+"country": "Philippines, Manila Shared Services Centre (MSC)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Manila-Shared-Services-Centre-Learning-&-Development-Course-Administrator-%28fixed-term%29-34280/1460848533/",
 "source": "icrc"
 },
 {
@@ -9033,6 +8898,21 @@
 "source": "icrc"
 },
 {
+"id": "icrc-1469072833",
+"kind": "V",
+"org": "ICRC",
+"title": "Protection Field Officer 2_Cúcuta",
+"country": "Colombia, Cucuta (CUC)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Cucuta-%28CUC%29-Protection-Field-Officer-2_C%C3%BAcuta-34689/1469072833/",
+"source": "icrc"
+},
+{
 "id": "icrc-1469070533",
 "kind": "V",
 "org": "ICRC",
@@ -9048,18 +8928,33 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1469072833",
+"id": "icrc-1469074333",
 "kind": "V",
 "org": "ICRC",
-"title": "Protection Field Officer 2_Cúcuta",
-"country": "Colombia, Cucuta (CUC)",
+"title": "Protection Field Officer 2_Popayán",
+"country": "Colombia, Popayan (POP)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Cucuta-%28CUC%29-Protection-Field-Officer-2_C%C3%BAcuta-34689/1469072833/",
+"url": "https://careers.icrc.org/job/Popayan-%28POP%29-Protection-Field-Officer-2_Popay%C3%A1n-34596/1469074333/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468854533",
+"kind": "V",
+"org": "ICRC",
+"title": "Open Source Information Analyst",
+"country": "Philippines, Manila (MAN)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Manila-%28MAN%29-Open-Source-Information-Analyst-34659/1468854533/",
 "source": "icrc"
 },
 {
@@ -9090,36 +8985,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Kyiv-North-%28KYN%29-Generalist-Field-Officer-Lviv-815329-34690/1469099633/",
-"source": "icrc"
-},
-{
-"id": "icrc-1468854533",
-"kind": "V",
-"org": "ICRC",
-"title": "Open Source Information Analyst",
-"country": "Philippines, Manila (MAN)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Manila-%28MAN%29-Open-Source-Information-Analyst-34659/1468854533/",
-"source": "icrc"
-},
-{
-"id": "icrc-1469074333",
-"kind": "V",
-"org": "ICRC",
-"title": "Protection Field Officer 2_Popayán",
-"country": "Colombia, Popayan (POP)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Popayan-%28POP%29-Protection-Field-Officer-2_Popay%C3%A1n-34596/1469074333/",
 "source": "icrc"
 },
 {
@@ -9228,6 +9093,36 @@
 "source": "icrc"
 },
 {
+"id": "icrc-1468840233",
+"kind": "V",
+"org": "ICRC",
+"title": "Digital Officer 2 (800036)",
+"country": "Mexico, Mexico (MEX)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Mexico-%28MEX%29-Digital-Officer-2-%28800036%29-34617/1468840233/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468448133",
+"kind": "V",
+"org": "ICRC",
+"title": "Regional Data & Analytics Manager",
+"country": "Philippines, Manila (MAN)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Manila-%28MAN%29-Regional-Data-&-Analytics-Manager-34559/1468448133/",
+"source": "icrc"
+},
+{
 "id": "icrc-1468476533",
 "kind": "V",
 "org": "ICRC",
@@ -9240,6 +9135,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Hpa-an-%28PAH%29-Protection-Field-Officer-34569/1468476533/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468631033",
+"kind": "V",
+"org": "ICRC",
+"title": "Detention Field Officer in Charge of Training",
+"country": "Ukraine, Kyiv (KYI)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Detention-Field-Officer-in-Charge-of-Training-34646/1468631033/",
 "source": "icrc"
 },
 {
@@ -9273,51 +9183,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1468631033",
-"kind": "V",
-"org": "ICRC",
-"title": "Detention Field Officer in Charge of Training",
-"country": "Ukraine, Kyiv (KYI)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Detention-Field-Officer-in-Charge-of-Training-34646/1468631033/",
-"source": "icrc"
-},
-{
-"id": "icrc-1468448133",
-"kind": "V",
-"org": "ICRC",
-"title": "Regional Data & Analytics Manager",
-"country": "Philippines, Manila (MAN)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Manila-%28MAN%29-Regional-Data-&-Analytics-Manager-34559/1468448133/",
-"source": "icrc"
-},
-{
-"id": "icrc-1468840233",
-"kind": "V",
-"org": "ICRC",
-"title": "Digital Officer 2 (800036)",
-"country": "Mexico, Mexico (MEX)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Mexico-%28MEX%29-Digital-Officer-2-%28800036%29-34617/1468840233/",
-"source": "icrc"
-},
-{
 "id": "icrc-1468235633",
 "kind": "V",
 "org": "ICRC",
@@ -9330,6 +9195,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Value-and-Agile-Transformation-Specialist-34393/1468235633/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468245733",
+"kind": "V",
+"org": "ICRC",
+"title": "Security and Political Adviser - Dnipro - 865613",
+"country": "Ukraine, Dnipro (DNI)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Dnipro-%28DNI%29-Security-and-Political-Adviser-Dnipro-865613-34601/1468245733/",
 "source": "icrc"
 },
 {
@@ -9393,21 +9273,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1468245733",
-"kind": "V",
-"org": "ICRC",
-"title": "Security and Political Adviser - Dnipro - 865613",
-"country": "Ukraine, Dnipro (DNI)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Dnipro-%28DNI%29-Security-and-Political-Adviser-Dnipro-865613-34601/1468245733/",
-"source": "icrc"
-},
-{
 "id": "icrc-1448282733",
 "kind": "V",
 "org": "ICRC",
@@ -9420,6 +9285,51 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Manila-Shared-Services-Centre-PeopleSoft-Finance-ERP-Engineer-33687/1448282733/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468023633",
+"kind": "V",
+"org": "ICRC",
+"title": "Physical Rehabilitation Project Manager",
+"country": "Afghanistan, Kabul (KAB)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Kabul-%28KAB%29-Physical-Rehabilitation-Project-Manager-34390/1468023633/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468029033",
+"kind": "V",
+"org": "ICRC",
+"title": "Premises Assistant",
+"country": "Sudan, Khartoum (KHA)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Khartoum-%28KHA%29-Premises-Assistant-34619/1468029033/",
+"source": "icrc"
+},
+{
+"id": "icrc-1468023933",
+"kind": "V",
+"org": "ICRC",
+"title": "Physical Rehabilitation Project Manager",
+"country": "Afghanistan, Kabul (KAB)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Kabul-%28KAB%29-Physical-Rehabilitation-Project-Manager-34449/1468023933/",
 "source": "icrc"
 },
 {
@@ -9468,36 +9378,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1468023633",
-"kind": "V",
-"org": "ICRC",
-"title": "Physical Rehabilitation Project Manager",
-"country": "Afghanistan, Kabul (KAB)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Kabul-%28KAB%29-Physical-Rehabilitation-Project-Manager-34390/1468023633/",
-"source": "icrc"
-},
-{
-"id": "icrc-1468023933",
-"kind": "V",
-"org": "ICRC",
-"title": "Physical Rehabilitation Project Manager",
-"country": "Afghanistan, Kabul (KAB)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Kabul-%28KAB%29-Physical-Rehabilitation-Project-Manager-34449/1468023933/",
-"source": "icrc"
-},
-{
 "id": "icrc-1468028933",
 "kind": "V",
 "org": "ICRC",
@@ -9510,21 +9390,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Port-Sudan-%28PSU%29-Premises-Maintenance-Officer-34625/1468028933/",
-"source": "icrc"
-},
-{
-"id": "icrc-1468029033",
-"kind": "V",
-"org": "ICRC",
-"title": "Premises Assistant",
-"country": "Sudan, Khartoum (KHA)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Khartoum-%28KHA%29-Premises-Assistant-34619/1468029033/",
 "source": "icrc"
 },
 {
@@ -9543,21 +9408,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1458877133",
-"kind": "V",
-"org": "ICRC",
-"title": "Head of Enterprise Architecture & Value Governance",
-"country": "Switzerland, Geneva (GVA)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Head-of-Enterprise-Architecture-&-Value-Governance-34126/1458877133/",
-"source": "icrc"
-},
-{
 "id": "icrc-1454593533",
 "kind": "V",
 "org": "ICRC",
@@ -9573,10 +9423,10 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1467663233",
+"id": "icrc-1458877133",
 "kind": "V",
 "org": "ICRC",
-"title": "AI Lead",
+"title": "Head of Enterprise Architecture & Value Governance",
 "country": "Switzerland, Geneva (GVA)",
 "scope": "unknown",
 "level": "",
@@ -9584,7 +9434,7 @@
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-AI-Lead-34575/1467663233/",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Head-of-Enterprise-Architecture-&-Value-Governance-34126/1458877133/",
 "source": "icrc"
 },
 {
@@ -9600,6 +9450,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Kyiv-North-%28KYN%29-Physiotherapist-Kyiv-858961-34610/1467826633/",
+"source": "icrc"
+},
+{
+"id": "icrc-1467663233",
+"kind": "V",
+"org": "ICRC",
+"title": "AI Lead",
+"country": "Switzerland, Geneva (GVA)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-AI-Lead-34575/1467663233/",
 "source": "icrc"
 },
 {
@@ -9633,18 +9498,18 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1467091833",
+"id": "icrc-1467150733",
 "kind": "V",
 "org": "ICRC",
-"title": "Political Adviser / Movement Cooperation Field Officer",
-"country": "Ethiopia, Bahir Dar (BAH)",
+"title": "Supply Chain Officer",
+"country": "Iraq, Baghdad (BAG)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Bahir-Dar-%28BAH%29-Political-Adviser-Movement-Cooperation-Field-Officer-34581/1467091833/",
+"url": "https://careers.icrc.org/job/Baghdad-%28BAG%29-Supply-Chain-Officer-34560/1467150733/",
 "source": "icrc"
 },
 {
@@ -9663,48 +9528,18 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1467430833",
+"id": "icrc-1467156733",
 "kind": "V",
 "org": "ICRC",
-"title": "Business Continuity Officer",
-"country": "Switzerland, Geneva (GVA)",
+"title": "Communication Officer",
+"country": "Iraq, Bagdad Centre (BGD)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Business-Continuity-Officer-34458/1467430833/",
-"source": "icrc"
-},
-{
-"id": "icrc-1467159733",
-"kind": "V",
-"org": "ICRC",
-"title": "Mechanic",
-"country": "Iraq, Baghdad (BAG)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Baghdad-%28BAG%29-Mechanic-34572/1467159733/",
-"source": "icrc"
-},
-{
-"id": "icrc-1467115233",
-"kind": "V",
-"org": "ICRC",
-"title": "Administrative Assistant 1",
-"country": "Ethiopia, Addis Ua (ADO)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Addis-Ua-%28ADO%29-Administrative-Assistant-1-34582/1467115233/",
+"url": "https://careers.icrc.org/job/Bagdad-Centre-%28BGD%29-Communication-Officer-34561/1467156733/",
 "source": "icrc"
 },
 {
@@ -9723,18 +9558,18 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1467156733",
+"id": "icrc-1467430833",
 "kind": "V",
 "org": "ICRC",
-"title": "Communication Officer",
-"country": "Iraq, Bagdad Centre (BGD)",
+"title": "Business Continuity Officer",
+"country": "Switzerland, Geneva (GVA)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Bagdad-Centre-%28BGD%29-Communication-Officer-34561/1467156733/",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Business-Continuity-Officer-34458/1467430833/",
 "source": "icrc"
 },
 {
@@ -9753,10 +9588,10 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1467150733",
+"id": "icrc-1467159733",
 "kind": "V",
 "org": "ICRC",
-"title": "Supply Chain Officer",
+"title": "Mechanic",
 "country": "Iraq, Baghdad (BAG)",
 "scope": "unknown",
 "level": "",
@@ -9764,22 +9599,7 @@
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Baghdad-%28BAG%29-Supply-Chain-Officer-34560/1467150733/",
-"source": "icrc"
-},
-{
-"id": "icrc-1466900133",
-"kind": "V",
-"org": "ICRC",
-"title": "Protection Coordinator",
-"country": "United Kingdom, London (LDN)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/London-%28LDN%29-Protection-Coordinator-34573/1466900133/",
+"url": "https://careers.icrc.org/job/Baghdad-%28BAG%29-Mechanic-34572/1467159733/",
 "source": "icrc"
 },
 {
@@ -9795,6 +9615,21 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Kyiv-North-%28KYN%29-Ortho-prosthetist-Kyiv-890033-34577/1466928633/",
+"source": "icrc"
+},
+{
+"id": "icrc-1466900133",
+"kind": "V",
+"org": "ICRC",
+"title": "Protection Coordinator",
+"country": "United Kingdom, London (LDN)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/London-%28LDN%29-Protection-Coordinator-34573/1466900133/",
 "source": "icrc"
 },
 {
@@ -9888,21 +9723,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1466259433",
-"kind": "V",
-"org": "ICRC",
-"title": "Apprentissage de logisticien-ne \"stockage\"",
-"country": "Switzerland, Geneva (GVA)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Apprentissage-de-logisticien-ne-stockage-34516/1466259433/",
-"source": "icrc"
-},
-{
 "id": "icrc-1466158433",
 "kind": "V",
 "org": "ICRC",
@@ -9918,40 +9738,10 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1466180233",
+"id": "icrc-1466259433",
 "kind": "V",
 "org": "ICRC",
-"title": "Economic Security Generalist",
-"country": "Iraq, Bagdad Centre (BGD)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Bagdad-Centre-%28BGD%29-Economic-Security-Generalist-34507/1466180233/",
-"source": "icrc"
-},
-{
-"id": "icrc-1466200533",
-"kind": "V",
-"org": "ICRC",
-"title": "Economic Security Operational Data Manager - Kyiv - 857180",
-"country": "Ukraine, Kyiv (KYI)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Economic-Security-Operational-Data-Manager-Kyiv-857180-34474/1466200533/",
-"source": "icrc"
-},
-{
-"id": "icrc-1466260833",
-"kind": "V",
-"org": "ICRC",
-"title": "Stage de Maturité professionnelle commerciale, MP3+1",
+"title": "Apprentissage de logisticien-ne \"stockage\"",
 "country": "Switzerland, Geneva (GVA)",
 "scope": "unknown",
 "level": "",
@@ -9959,22 +9749,7 @@
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Stage-de-Maturit%C3%A9-professionnelle-commerciale%2C-MP3%2B1-34339/1466260833/",
-"source": "icrc"
-},
-{
-"id": "icrc-1466429333",
-"kind": "V",
-"org": "ICRC",
-"title": "Airops Manager",
-"country": "Nigeria, Abuja (ABJ)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Abuja-%28ABJ%29-Airops-Manager-34557/1466429333/",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Apprentissage-de-logisticien-ne-stockage-34516/1466259433/",
 "source": "icrc"
 },
 {
@@ -9993,6 +9768,21 @@
 "source": "icrc"
 },
 {
+"id": "icrc-1466180233",
+"kind": "V",
+"org": "ICRC",
+"title": "Economic Security Generalist",
+"country": "Iraq, Bagdad Centre (BGD)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Bagdad-Centre-%28BGD%29-Economic-Security-Generalist-34507/1466180233/",
+"source": "icrc"
+},
+{
 "id": "icrc-1466232633",
 "kind": "V",
 "org": "ICRC",
@@ -10005,6 +9795,51 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Malakal-%28MAL%29-Protection-Field-Officer-1-%28800678%29-34529/1466232633/",
+"source": "icrc"
+},
+{
+"id": "icrc-1466429333",
+"kind": "V",
+"org": "ICRC",
+"title": "Airops Manager",
+"country": "Nigeria, Abuja (ABJ)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Abuja-%28ABJ%29-Airops-Manager-34557/1466429333/",
+"source": "icrc"
+},
+{
+"id": "icrc-1466260833",
+"kind": "V",
+"org": "ICRC",
+"title": "Stage de Maturité professionnelle commerciale, MP3+1",
+"country": "Switzerland, Geneva (GVA)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Stage-de-Maturit%C3%A9-professionnelle-commerciale%2C-MP3%2B1-34339/1466260833/",
+"source": "icrc"
+},
+{
+"id": "icrc-1466200533",
+"kind": "V",
+"org": "ICRC",
+"title": "Economic Security Operational Data Manager - Kyiv - 857180",
+"country": "Ukraine, Kyiv (KYI)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Economic-Security-Operational-Data-Manager-Kyiv-857180-34474/1466200533/",
 "source": "icrc"
 },
 {
@@ -10023,6 +9858,21 @@
 "source": "icrc"
 },
 {
+"id": "icrc-1465536833",
+"kind": "V",
+"org": "ICRC",
+"title": "Administrative Assistant - Vinnytsia - 859679",
+"country": "Ukraine, Kyiv (KYI)",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Administrative-Assistant-Vinnytsia-859679-34479/1465536833/",
+"source": "icrc"
+},
+{
 "id": "icrc-1465550933",
 "kind": "V",
 "org": "ICRC",
@@ -10038,18 +9888,18 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1465536833",
+"id": "icrc-1464937333",
 "kind": "V",
 "org": "ICRC",
-"title": "Administrative Assistant - Vinnytsia - 859679",
-"country": "Ukraine, Kyiv (KYI)",
+"title": "Mechanic",
+"country": "Myanmar, Maungdaw (MUA)",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://careers.icrc.org/job/Kyiv-%28KYI%29-Administrative-Assistant-Vinnytsia-859679-34479/1465536833/",
+"url": "https://careers.icrc.org/job/Maungdaw-%28MUA%29-Mechanic-34425/1464937333/",
 "source": "icrc"
 },
 {
@@ -10080,21 +9930,6 @@
 "project": "",
 "req": "",
 "url": "https://careers.icrc.org/job/Brussels-%28BRU%29-Protection-Coordinator-1-%28800672%29-34476/1465097733/",
-"source": "icrc"
-},
-{
-"id": "icrc-1464937333",
-"kind": "V",
-"org": "ICRC",
-"title": "Mechanic",
-"country": "Myanmar, Maungdaw (MUA)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Maungdaw-%28MUA%29-Mechanic-34425/1464937333/",
 "source": "icrc"
 },
 {
@@ -10233,21 +10068,6 @@
 "source": "icrc"
 },
 {
-"id": "icrc-1443300933",
-"kind": "V",
-"org": "ICRC",
-"title": "Hausa Interpreter",
-"country": "Nigeria, Geneva (GVA)",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Hausa-Interpreter-33449/1443300933/",
-"source": "icrc"
-},
-{
 "id": "enabel-1469012033",
 "kind": "V",
 "org": "Enabel",
@@ -10368,36 +10188,6 @@
 "source": "enabel"
 },
 {
-"id": "enabel-1467342133",
-"kind": "V",
-"org": "Enabel",
-"title": "Stagiaire Administration Kinshasa",
-"country": "Kinshasa, RD du Congo",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://jobs.enabel.be/job/Kinshasa-Stagiaire-Administration-Kinshasa/1467342133/",
-"source": "enabel"
-},
-{
-"id": "enabel-1467360533",
-"kind": "V",
-"org": "Enabel",
-"title": "Stagiaire archiviste",
-"country": "Kinshasa, RD du Congo",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "",
-"url": "https://jobs.enabel.be/job/Kinshasa-Stagiaire-archiviste/1467360533/",
-"source": "enabel"
-},
-{
 "id": "enabel-1467393933",
 "kind": "V",
 "org": "Enabel",
@@ -10428,18 +10218,33 @@
 "source": "enabel"
 },
 {
-"id": "enabel-1466719933",
+"id": "enabel-1467342133",
 "kind": "V",
 "org": "Enabel",
-"title": "Expert.e économie de la santé et accompagnement CNASS",
-"country": "Néma, Mauritania",
+"title": "Stagiaire Administration Kinshasa",
+"country": "Kinshasa, RD du Congo",
 "scope": "unknown",
 "level": "",
 "deadline": "",
 "posted": "",
 "project": "",
 "req": "",
-"url": "https://jobs.enabel.be/job/N%C3%A9ma-Expert_e-%C3%A9conomie-de-la-sant%C3%A9-et-accompagnement-CNASS/1466719933/",
+"url": "https://jobs.enabel.be/job/Kinshasa-Stagiaire-Administration-Kinshasa/1467342133/",
+"source": "enabel"
+},
+{
+"id": "enabel-1467360533",
+"kind": "V",
+"org": "Enabel",
+"title": "Stagiaire archiviste",
+"country": "Kinshasa, RD du Congo",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "",
+"project": "",
+"req": "",
+"url": "https://jobs.enabel.be/job/Kinshasa-Stagiaire-archiviste/1467360533/",
 "source": "enabel"
 },
 {
@@ -10758,21 +10563,6 @@
 "source": "ilo"
 },
 {
-"id": "ilo-13974",
-"kind": "V",
-"org": "ILO",
-"title": "Technical Officer - Project Coordinator - Parental leave replacement- P3",
-"country": "Dhaka, Bangladesh",
-"scope": "intl",
-"level": "P3",
-"deadline": "2026-12-26",
-"posted": "2026-12-08",
-"project": "",
-"req": "Short Term P3 Temporary",
-"url": "https://jobs.ilo.org/job/Technical-Officer-Project-Coordinator-Parental-leave-replacement-P3/13974-en_GB",
-"source": "ilo"
-},
-{
 "id": "ilo-13862",
 "kind": "V",
 "org": "ILO",
@@ -10833,6 +10623,51 @@
 "source": "ilo"
 },
 {
+"id": "idb-3764",
+"kind": "A",
+"org": "Inter-American Development Bank",
+"title": "Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas",
+"country": "Costa Rica San Jose",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-11-12",
+"project": "",
+"req": "Remote",
+"url": "https://jobs.iadb.org/job/Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas/3764-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3802",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "IDB Invest - Gender and Social Inclusion Managing Director",
+"country": "United States Washington D.C.",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-18",
+"posted": "2026-12-16",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/IDB-Invest-Gender-and-Social-Inclusion-Managing-Director/3802-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3885",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "Senior Partnership Specialist - Liaison with IDB Invest",
+"country": "United States Washington D.C.",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-12",
+"posted": "2026-12-16",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/Senior-Partnership-Specialist-Liaison-with-IDB-Invest/3885-en_US",
+"source": "idb"
+},
+{
 "id": "idb-3811",
 "kind": "V",
 "org": "Inter-American Development Bank",
@@ -10848,18 +10683,48 @@
 "source": "idb"
 },
 {
-"id": "idb-3764",
+"id": "idb-3867",
 "kind": "A",
 "org": "Inter-American Development Bank",
-"title": "Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas",
-"country": "Costa Rica San Jose",
+"title": "Equity Investments Consultant",
+"country": "Paraguay Asuncion",
 "scope": "unknown",
 "level": "",
-"deadline": "",
-"posted": "2026-11-12",
+"deadline": "2027-01-09",
+"posted": "2026-12-17",
 "project": "",
-"req": "Remote",
-"url": "https://jobs.iadb.org/job/Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas/3764-en_US",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/Equity-Investments-Consultant/3867-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3892",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division)",
+"country": "Mexico Mexico City",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-09",
+"posted": "2026-12-15",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/IDB-Lab-Private-Finance-Operations-Specialist-%28Ecosystem-Building-and-Acceleration-Division%29/3892-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3862",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "IDB Invest - Risk Management Lead Officer - Infrastructure and Energy",
+"country": "Brazil Sao Paulo",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-02",
+"posted": "2026-12-17",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/IDB-Invest-Risk-Management-Lead-Officer-Infrastructure-and-Energy/3862-en_US",
 "source": "idb"
 },
 {
@@ -10893,168 +10758,33 @@
 "source": "idb"
 },
 {
-"id": "idb-3885",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "Senior Partnership Specialist - Liaison with IDB Invest",
-"country": "United States Washington D.C.",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-12",
-"posted": "2026-12-16",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/Senior-Partnership-Specialist-Liaison-with-IDB-Invest/3885-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3802",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "IDB Invest - Gender and Social Inclusion Managing Director",
-"country": "United States Washington D.C.",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-18",
-"posted": "2026-12-16",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/IDB-Invest-Gender-and-Social-Inclusion-Managing-Director/3802-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3892",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "IDB Lab - Private Finance Operations Specialist (Ecosystem Building and Acceleration Division)",
-"country": "Mexico Mexico City",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-09",
-"posted": "2026-12-15",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/IDB-Lab-Private-Finance-Operations-Specialist-%28Ecosystem-Building-and-Acceleration-Division%29/3892-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3867",
+"id": "idb-3901",
 "kind": "A",
 "org": "Inter-American Development Bank",
-"title": "Equity Investments Consultant",
-"country": "Paraguay Asuncion",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-09",
-"posted": "2026-12-17",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/Equity-Investments-Consultant/3867-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3862",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "IDB Invest - Risk Management Lead Officer - Infrastructure and Energy",
-"country": "Brazil Sao Paulo",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-02",
-"posted": "2026-12-17",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/IDB-Invest-Risk-Management-Lead-Officer-Infrastructure-and-Energy/3862-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3899",
-"kind": "A",
-"org": "Inter-American Development Bank",
-"title": "PEC Consultant - Amazon Cities Forum Technical Assistant",
-"country": "United States Washington D.C.",
+"title": "IDB Lab - Strategy and AI Transformation Manager Consultant",
+"country": "Peru Lima",
 "scope": "unknown",
 "level": "",
 "deadline": "2027-01-16",
-"posted": "2026-12-22",
-"project": "",
-"req": "Remote",
-"url": "https://jobs.iadb.org/job/PEC-Consultant-Amazon-Cities-Forum-Technical-Assistant/3899-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3882",
-"kind": "A",
-"org": "Inter-American Development Bank",
-"title": "Fiscal Equity and Efficiency Consultant",
-"country": "United States Washington D.C.",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-09",
-"posted": "2026-12-24",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/Fiscal-Equity-and-Efficiency-Consultant/3882-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3798",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "IDB Invest - Senior Investment Associate - Corporates - Caribbean Region",
-"country": "Bahamas Nassau",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-09",
-"posted": "2026-12-22",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/IDB-Invest-Senior-Investment-Associate-Corporates-Caribbean-Region/3798-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3810",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "Climate Finance Innovation Specialist",
-"country": "United States Washington D.C.",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-30",
-"posted": "2026-12-18",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/Climate-Finance-Innovation-Specialist/3810-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3866",
-"kind": "V",
-"org": "Inter-American Development Bank",
-"title": "Resources Planning & Administration Senior Specialist or Specialist",
-"country": "United States Washington D.C.",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-16",
-"posted": "2026-12-17",
-"project": "",
-"req": "On site",
-"url": "https://jobs.iadb.org/job/Resources-Planning-&amp;-Administration-Senior-Specialist-or-Specialist/3866-en_US",
-"source": "idb"
-},
-{
-"id": "idb-3878",
-"kind": "A",
-"org": "Inter-American Development Bank",
-"title": "Consultoria Operacional em Soluções Climáticas",
-"country": "Brazil Brasilia",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-27",
 "posted": "2026-12-21",
 "project": "",
 "req": "On site",
-"url": "https://jobs.iadb.org/job/Consultoria-Operacional-em-Solu%C3%A7%C3%B5es-Clim%C3%A1ticas/3878-en_US",
+"url": "https://jobs.iadb.org/job/IDB-Lab-Strategy-and-AI-Transformation-Manager-Consultant/3901-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3876",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "IDB Invest- Treasury Operations Sr. Officer",
+"country": "United States Washington D.C.",
+"scope": "unknown",
+"level": "",
+"deadline": "2026-12-29",
+"posted": "2026-12-14",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/IDB-Invest-Treasury-Operations-Sr_-Officer/3876-en_US",
 "source": "idb"
 },
 {
@@ -11073,18 +10803,33 @@
 "source": "idb"
 },
 {
-"id": "idb-3876",
+"id": "idb-3866",
 "kind": "V",
 "org": "Inter-American Development Bank",
-"title": "IDB Invest- Treasury Operations Sr. Officer",
+"title": "Resources Planning & Administration Senior Specialist or Specialist",
 "country": "United States Washington D.C.",
 "scope": "unknown",
 "level": "",
-"deadline": "2026-12-29",
-"posted": "2026-12-14",
+"deadline": "2027-01-16",
+"posted": "2026-12-17",
 "project": "",
 "req": "On site",
-"url": "https://jobs.iadb.org/job/IDB-Invest-Treasury-Operations-Sr_-Officer/3876-en_US",
+"url": "https://jobs.iadb.org/job/Resources-Planning-&amp;-Administration-Senior-Specialist-or-Specialist/3866-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3798",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "IDB Invest - Senior Investment Associate - Corporates - Caribbean Region",
+"country": "Bahamas Nassau",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-09",
+"posted": "2026-12-22",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/IDB-Invest-Senior-Investment-Associate-Corporates-Caribbean-Region/3798-en_US",
 "source": "idb"
 },
 {
@@ -11118,6 +10863,36 @@
 "source": "idb"
 },
 {
+"id": "idb-3882",
+"kind": "A",
+"org": "Inter-American Development Bank",
+"title": "Fiscal Equity and Efficiency Consultant",
+"country": "United States Washington D.C.",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-09",
+"posted": "2026-12-24",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/Fiscal-Equity-and-Efficiency-Consultant/3882-en_US",
+"source": "idb"
+},
+{
+"id": "idb-3810",
+"kind": "V",
+"org": "Inter-American Development Bank",
+"title": "Climate Finance Innovation Specialist",
+"country": "United States Washington D.C.",
+"scope": "unknown",
+"level": "",
+"deadline": "2026-12-30",
+"posted": "2026-12-18",
+"project": "",
+"req": "On site",
+"url": "https://jobs.iadb.org/job/Climate-Finance-Innovation-Specialist/3810-en_US",
+"source": "idb"
+},
+{
 "id": "au-3140",
 "kind": "V",
 "org": "African Union",
@@ -11130,36 +10905,6 @@
 "project": "",
 "req": "D01",
 "url": "https://jobs.au.int/job/Director%2C-Information-and-Communication/3140-en_US",
-"source": "au"
-},
-{
-"id": "au-3152",
-"kind": "V",
-"org": "African Union",
-"title": "Security Patrol and Intervention Assistant (Africa CDC)",
-"country": "Ethiopia",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-04",
-"posted": "2026-12-21",
-"project": "",
-"req": "GSB5",
-"url": "https://jobs.au.int/job/Security-Patrol-and-Intervention-Assistant-%28Africa-CDC%29/3152-en_US",
-"source": "au"
-},
-{
-"id": "au-3144",
-"kind": "V",
-"org": "African Union",
-"title": "Finance Officer - Certification (AfCFTA) 1",
-"country": "Ghana",
-"scope": "unknown",
-"level": "",
-"deadline": "2027-01-15",
-"posted": "2026-12-15",
-"project": "",
-"req": "P02",
-"url": "https://jobs.au.int/job/Finance-Officer-Certification-%28AfCFTA%29-1/3144-en_US",
 "source": "au"
 },
 {
@@ -11178,18 +10923,33 @@
 "source": "au"
 },
 {
-"id": "au-3143",
+"id": "au-3144",
 "kind": "V",
 "org": "African Union",
-"title": "Health Economist (Africa CDC)",
-"country": "Ethiopia",
-"scope": "intl",
-"level": "P2",
-"deadline": "2026-12-28",
-"posted": "2026-12-14",
+"title": "Finance Officer - Certification (AfCFTA) 1",
+"country": "Ghana",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-15",
+"posted": "2026-12-15",
 "project": "",
-"req": "P2",
-"url": "https://jobs.au.int/job/Health-Economist-%28Africa-CDC%29/3143-en_US",
+"req": "P02",
+"url": "https://jobs.au.int/job/Finance-Officer-Certification-%28AfCFTA%29-1/3144-en_US",
+"source": "au"
+},
+{
+"id": "au-3141",
+"kind": "V",
+"org": "African Union",
+"title": "Recruitment Assistant (HRM)",
+"country": "Ethiopia",
+"scope": "unknown",
+"level": "",
+"deadline": "2026-12-29",
+"posted": "2026-12-15",
+"project": "",
+"req": "GA5",
+"url": "https://jobs.au.int/job/Recruitment-Assistant-%28HRM%29/3141-en_US",
 "source": "au"
 },
 {
@@ -11205,6 +10965,21 @@
 "project": "",
 "req": "GSB5",
 "url": "https://jobs.au.int/job/Security-Control-Room-Operation-Assistant-%28Africa-CDC%29/3151-en_US",
+"source": "au"
+},
+{
+"id": "au-3152",
+"kind": "V",
+"org": "African Union",
+"title": "Security Patrol and Intervention Assistant (Africa CDC)",
+"country": "Ethiopia",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-04",
+"posted": "2026-12-21",
+"project": "",
+"req": "GSB5",
+"url": "https://jobs.au.int/job/Security-Patrol-and-Intervention-Assistant-%28Africa-CDC%29/3152-en_US",
 "source": "au"
 },
 {
@@ -11238,18 +11013,18 @@
 "source": "au"
 },
 {
-"id": "au-3141",
+"id": "au-3143",
 "kind": "V",
 "org": "African Union",
-"title": "Recruitment Assistant (HRM)",
+"title": "Health Economist (Africa CDC)",
 "country": "Ethiopia",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-29",
-"posted": "2026-12-15",
+"scope": "intl",
+"level": "P2",
+"deadline": "2026-12-28",
+"posted": "2026-12-14",
 "project": "",
-"req": "GA5",
-"url": "https://jobs.au.int/job/Recruitment-Assistant-%28HRM%29/3141-en_US",
+"req": "P2",
+"url": "https://jobs.au.int/job/Health-Economist-%28Africa-CDC%29/3143-en_US",
 "source": "au"
 },
 {
@@ -12453,21 +12228,6 @@
 "source": "who"
 },
 {
-"id": "who-2605572",
-"kind": "A",
-"org": "WHO",
-"title": "National Consultant to strengthen the knowledge, skills and capabilities of general health professionals in Jordan",
-"country": "Jordan-Amman",
-"scope": "national",
-"level": "",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "2605572 External consultant EM_JOR WHO Representative's Office, Jordan",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605572",
-"source": "who"
-},
-{
 "id": "who-2605358",
 "kind": "A",
 "org": "WHO",
@@ -12738,21 +12498,6 @@
 "source": "who"
 },
 {
-"id": "who-2605234",
-"kind": "A",
-"org": "WHO",
-"title": "International Consultant-Immunization Strengthening",
-"country": "Egypt-Cairo",
-"scope": "national",
-"level": "",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "2605234 External consultant EM/PVD Polio Eradication & Vaccine Preventable Diseases",
-"url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605234",
-"source": "who"
-},
-{
 "id": "who-2604247",
 "kind": "V",
 "org": "WHO",
@@ -12960,6 +12705,21 @@
 "project": "",
 "req": "Duties and Responsibilities",
 "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38779",
+"source": "undp"
+},
+{
+"id": "undp-38819",
+"kind": "V",
+"org": "UNDP",
+"title": "Asistente de Adquisiciones",
+"country": "San Salvador, El Salvador",
+"scope": "unknown",
+"level": "",
+"deadline": "",
+"posted": "2026-12-26",
+"project": "",
+"req": "El/la Asistente de Adquisiciones trabaja bajo la supervisión de la Asociada de Adquisiciones y colabora estrechamente con los equipos de Operaciones, Programa y proyectos en la Oficina de País y con la sede del PNUD, así como con proveedores, para intercambiar información y garantizar una entrega coherente de los servicios de adquisiciones.",
+"url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38819",
 "source": "undp"
 },
 {
@@ -13335,21 +13095,6 @@
 "project": "",
 "req": "Administrative Associate NPSA-6 Regular position.",
 "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37911",
-"source": "undp"
-},
-{
-"id": "undp-38073",
-"kind": "V",
-"org": "UNDP",
-"title": "Asistente de Proyecto en Estudios Previos Justificativos para la Expedición de los Decretos",
-"country": "Mexico",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "2026-12-22",
-"project": "",
-"req": "Asistente de Proyecto en Estudios Previos Justificativos para la Expedición de los Decretos",
-"url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38073",
 "source": "undp"
 },
 {
@@ -15993,21 +15738,6 @@
 "source": "imf"
 },
 {
-"id": "imf-26-R10117",
-"kind": "V",
-"org": "IMF",
-"title": "Security Officer (INT) - CSF",
-"country": "USA, Washington DC",
-"scope": "unknown",
-"level": "",
-"deadline": "",
-"posted": "",
-"project": "",
-"req": "The last day to apply to this job is :12/25/2026-11:59 p.m.- Closing based on :USA, Washington DC( Time zone )",
-"url": "https://imf.wd5.myworkdayjobs.com/en-US/IMF/job/USA-Washington-DC/Security-Officer--INT----CSF_26-R10117",
-"source": "imf"
-},
-{
 "id": "imf-26-R10119",
 "kind": "V",
 "org": "IMF",
@@ -16111,6 +15841,21 @@
 "req": "The last day to apply to this job is :12/30/2026-11:59 p.m.- Closing based on :USA, Washington DC( Time zone )",
 "url": "https://imf.wd5.myworkdayjobs.com/en-US/IMF/job/USA-Washington-DC/XMLNAME-2026-Research-Analyst_26-R8965",
 "source": "imf"
+},
+{
+"id": "unicef-eports-for-publication-3-weeks-ulaanbaatar-mongolia-mongolia",
+"kind": "A",
+"org": "UNICEF",
+"title": "Re-advertised-National Consultant: Technical Review, Editing and Proofreading of Social Protection Reports for Publication, 3 weeks, Ulaanbaatar, Mongolia",
+"country": "",
+"scope": "national",
+"level": "",
+"deadline": "2026-12-29",
+"posted": "",
+"project": "",
+"req": "Mongolia Adolescent Development Child Protection Disability Show More Consultant Closing at: 29 Dec 2026 - 23:55 +08 Consultancy",
+"url": "https://jobs.unicef.org/jobs/re-advertised-national-consultant-technical-review-editing-and-proofreading-of-social-protection-reports-for-publication-3-weeks-ulaanbaatar-mongolia-mongolia",
+"source": "unicef"
 },
 {
 "id": "unicef-tern-and-southern-africa-region-esar-d-2-nairobi-kenya-kenya",
@@ -16968,21 +16713,6 @@
 "source": "unicef"
 },
 {
-"id": "unicef-2-ta-364-days-139686-bissau-guinea-bissau-wcar-guinea-bissau",
-"kind": "V",
-"org": "UNICEF",
-"title": "Health Officer (Immunization) - NO-2, TA (364 days), #139686, Bissau, Guinea-Bissau - WCAR",
-"country": "",
-"scope": "national",
-"level": "NO-2",
-"deadline": "2026-12-28",
-"posted": "",
-"project": "",
-"req": "Guinea-Bissau Health Temporary Appointment Closing at: 28 Dec 2026 - 23:55 GMT",
-"url": "https://jobs.unicef.org/jobs/health-officer-immunization-no-2-ta-364-days-139686-bissau-guinea-bissau-wcar-guinea-bissau",
-"source": "unicef"
-},
-{
 "id": "unops-5563",
 "kind": "V",
 "org": "UNOPS",
@@ -17133,21 +16863,6 @@
 "source": "unops"
 },
 {
-"id": "unops-5518",
-"kind": "A",
-"org": "UNOPS",
-"title": "Advisor, Technical Assistance and Capacity Building - (Retainer)",
-"country": "Home based",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Home based • Senior Level • 26-Dec-2026",
-"url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Technical-Assistance-and-Capacity-Building/5518",
-"source": "unops"
-},
-{
 "id": "unops-5349",
 "kind": "V",
 "org": "UNOPS",
@@ -17160,21 +16875,6 @@
 "project": "",
 "req": "Mexico City • Senior Level • 10-Jan-2027",
 "url": "https://careers.unops.org/careersmarketplace/JobDetail/Asesor-a-de-Cartera-de-Proyectos/5349",
-"source": "unops"
-},
-{
-"id": "unops-5335",
-"kind": "V",
-"org": "UNOPS",
-"title": "Asistente de Educación en el Riesgo de Artefactos Explosivos (ERAE)",
-"country": "Bogota",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Bogota • Entry Level • 26-Dec-2026",
-"url": "https://careers.unops.org/careersmarketplace/JobDetail/Asistente-de-Educaci-n-en-el-Riesgo-de-Artefactos-Explosivos-ERAE/5335",
 "source": "unops"
 },
 {
@@ -17943,21 +17643,6 @@
 "source": "unops"
 },
 {
-"id": "unops-5605",
-"kind": "V",
-"org": "UNOPS",
-"title": "Procurement Associate",
-"country": "Home based",
-"scope": "unknown",
-"level": "",
-"deadline": "2026-12-26",
-"posted": "",
-"project": "",
-"req": "Home based • Associate • 26-Dec-2026",
-"url": "https://careers.unops.org/careersmarketplace/JobDetail/Procurement-Associate/5605",
-"source": "unops"
-},
-{
 "id": "unops-5550",
 "kind": "V",
 "org": "UNOPS",
@@ -18210,6 +17895,66 @@
 "project": "",
 "req": "Tirana • Entry Level • 04-Jan-2027",
 "url": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Assistant/5601",
+"source": "unops"
+},
+{
+"id": "unops-5656",
+"kind": "V",
+"org": "UNOPS",
+"title": "Project Management Support Senior Officer",
+"country": "Belgrade",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-10",
+"posted": "",
+"project": "",
+"req": "Belgrade • Mid Level • 10-Jan-2027",
+"url": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer-80-work-time/5656",
+"source": "unops"
+},
+{
+"id": "unops-5633",
+"kind": "V",
+"org": "UNOPS",
+"title": "Project Management Support Senior Officer",
+"country": "Tashkent",
+"scope": "unknown",
+"level": "",
+"deadline": "2027-01-06",
+"posted": "",
+"project": "",
+"req": "Tashkent • Mid Level • 06-Jan-2027",
+"url": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/5633",
+"source": "unops"
+},
+{
+"id": "unops-5375",
+"kind": "V",
+"org": "UNOPS",
+"title": "Project Management Support Senior Officer",
+"country": "Home based, Vienna",
+"scope": "unknown",
+"level": "",
+"deadline": "2026-12-31",
+"posted": "",
+"project": "",
+"req": "Home based, Vienna • Mid Level • 31-Dec-2026",
+"url": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Senior-Officer/5375",
+"source": "unops"
+},
+{
+"id": "unops-5583",
+"kind": "V",
+"org": "UNOPS",
+"title": "Project Management Support Specialist",
+"country": "Brasilia",
+"scope": "unknown",
+"level": "",
+"deadline": "2026-12-27",
+"posted": "",
+"project": "",
+"req": "Brasilia • Mid Level • 27-Dec-2026",
+"url": "https://careers.unops.org/careersmarketplace/JobDetail/Project-Management-Support-Specialist/5583",
 "source": "unops"
 },
 {

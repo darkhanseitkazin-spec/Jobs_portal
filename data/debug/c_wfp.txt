@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
 total: 99
-first: [{"title": "Food Safety and Quality Assurance Consultancy Roster", "externalPath": "/job/Rome-Italy/Food-Safety-and-Quality-Assurance-Consultancy-Roster_JR129603", "locationsText": "Rome, Italy", "postedOn": "Posted 2 Days Ago", "bulletFields": ["JR129603"]}]
+first: [{"title": "Business Support Assistant, Programme SC4", "externalPath": "/job/Ali-Sabieh-Djibouti-The-Republic-Of/Business-Support-Assistant--Programme-SC4_JR129468-1", "locationsText": "Ali Sabieh, Djibouti, The Republic Of", "postedOn": "Posted Today", "bulletFields": ["JR129468"]}]
 raw rows: 99
 kept: 72

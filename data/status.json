@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:46 UTC",
+ "updated": "2026-12-27 08:56 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 319,
+   "count": 309,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 97,
+   "count": 95,
    "error": ""
   },
   {
@@ -70,7 +70,7 @@
    "name": "Enabel",
    "type": "successfactors",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": ""
   },
   {
@@ -86,7 +86,7 @@
    "name": "ILO",
    "type": "browser",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "name": "WHO",
    "type": "browser",
    "ok": true,
-   "count": 48,
+   "count": 46,
    "error": ""
   },
   {
@@ -157,9 +157,9 @@
    "id": "imf",
    "name": "IMF",
    "type": "browser",
-   "ok": false,
-   "count": 12,
-   "error": "RuntimeError: data call failed: HTTP 0 TypeError: Failed to fetch"
+   "ok": true,
+   "count": 11,
+   "error": ""
   },
   {
    "id": "unicef",
@@ -174,7 +174,7 @@
    "name": "UNOPS",
    "type": "browser",
    "ok": true,
-   "count": 82,
+   "count": 83,
    "error": ""
   },
   {
