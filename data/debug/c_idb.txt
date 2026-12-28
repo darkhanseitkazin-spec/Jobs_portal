@@ -2,5 +2,5 @@ url: https://jobs.iadb.org/search/?q=
 engine: sf_api
 totalJobs: 19
 first: [{"response": {"jobLocationShort": ["Costa Rica San Jose "], "supportedLocales": ["en_US"], "unifiedUrlTitle": "Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas", "unifiedStandardStart": "11/12/26", "id": "3764", "unifiedStandardTitle": "Consultor PEC - Evaluación De Impacto Socioeconómico De Sobrevivientes De Trata De Personas", "cust_workModality": ["Remote"], "jobLocationShortWithCoordinates": [{"value": "Costa Rica San Jose ", "key": "9.9280694,-84.0907246"}], "urlTitle": "Consultor-PEC-Evaluaci%C3%B3n-De-Impacto-Socioecon%C3%B3mico-De-Sobrevivientes-De-Trata-De-Personas"}}]
-raw rows: 18
-kept: 18
+raw rows: 14
+kept: 14

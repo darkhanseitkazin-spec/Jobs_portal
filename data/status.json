@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 08:56 UTC",
+ "updated": "2026-12-28 09:56 UTC",
  "sources": [
   {
    "id": "worldbank",
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 309,
+   "count": 278,
    "error": ""
   },
   {
@@ -46,7 +46,7 @@
    "name": "UNESCO",
    "type": "successfactors",
    "ok": true,
-   "count": 83,
+   "count": 82,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 95,
+   "count": 87,
    "error": ""
   },
   {
@@ -78,7 +78,7 @@
    "name": "Islamic Development Bank",
    "type": "successfactors",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": ""
   },
   {
@@ -86,7 +86,7 @@
    "name": "ILO",
    "type": "browser",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 18,
+   "count": 14,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "name": "WHO",
    "type": "browser",
    "ok": true,
-   "count": 46,
+   "count": 47,
    "error": ""
   },
   {
@@ -126,7 +126,7 @@
    "name": "IAEA",
    "type": "browser",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 103,
+   "count": 99,
    "error": ""
   },
   {
@@ -142,7 +142,7 @@
    "name": "Green Climate Fund",
    "type": "browser",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 72,
+   "count": 57,
    "error": ""
   },
   {
@@ -174,7 +174,7 @@
    "name": "UNOPS",
    "type": "browser",
    "ok": true,
-   "count": 83,
+   "count": 84,
    "error": ""
   },
   {

@@ -1,6 +1,6 @@
 url: https://careers.who.int/careersection/ex/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 60}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410592", "contestNo": "2605669", "column": ["Coordinator, Capacity and Leadership Strengthening", "2605669", "[\"Philippines-Manila\"]", "P5", "Fixed-term appointment", "Jan 15, 2027, 10:59:00 PM", "WP/DSI Data Strategy and Innovation"], "linkedColumn": 0, "locationsColumns": [2]}]
-raw rows: 57
-kept: 46
+paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 61}
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410452", "contestNo": "2605605", "column": ["National Consultant – Essential Public Health Functions, Primary Health Care and Health Workforce", "2605605", "[\"Thailand-Bangkok\"]", "", "External consultant", "Jan 17, 2027, 10:59:00 PM", "SE_THA WR Office, Thailand"], "linkedColumn": 0, "locationsColumns": [2]}]
+raw rows: 58
+kept: 47
