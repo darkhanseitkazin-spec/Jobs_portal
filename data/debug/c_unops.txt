@@ -17,4 +17,4 @@ page 13 -> next via a[aria-label*='next' i]
 page 14 -> next via a[aria-label*='next' i]
 page 15 -> next via a[aria-label*='next' i]
 raw rows: 88
-kept: 84
+kept: 83

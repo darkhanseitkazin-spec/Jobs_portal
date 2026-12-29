@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 83
-first: [{"title": "Social Protection Expert CSTII, N’Djamena, Chad", "externalPath": "/job/NDjamena-Chad-The-Republic-Of/Social-Protection-Expert-CSTII--N-Djamena--Chad_JR129606", "locationsText": "N'Djamena, Chad, The Republic Of", "postedOn": "Posted Today", "bulletFields": ["JR129606"]}]
-raw rows: 83
-kept: 57
+total: 76
+first: [{"title": "Government Partnerships Consultant", "externalPath": "/job/Yokohama-Japan/Government-Partnerships-Consultant_JR129490", "locationsText": "Yokohama, Japan", "postedOn": "Posted Today", "bulletFields": ["JR129490"]}]
+raw rows: 76
+kept: 53

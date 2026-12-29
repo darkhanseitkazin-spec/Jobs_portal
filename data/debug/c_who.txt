@@ -1,6 +1,6 @@
 url: https://careers.who.int/careersection/ex/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 61}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410452", "contestNo": "2605605", "column": ["National Consultant – Essential Public Health Functions, Primary Health Care and Health Workforce", "2605605", "[\"Thailand-Bangkok\"]", "", "External consultant", "Jan 17, 2027, 10:59:00 PM", "SE_THA WR Office, Thailand"], "linkedColumn": 0, "locationsColumns": [2]}]
-raw rows: 58
-kept: 47
+paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 64}
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410640", "contestNo": "2605703", "column": ["Public Health Officer", "2605703", "[\"Yemen-Aden\"]", "NO-C", "Temporary appointment under Staff Rule 420.4", "Jan 12, 2027, 10:59:00 PM", "EM_YEM WHO Representative's Office, Yemen"], "linkedColumn": 0, "locationsColumns": [2]}]
+raw rows: 61
+kept: 50
