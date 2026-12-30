@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 76
-first: [{"title": "Government Partnerships Consultant", "externalPath": "/job/Yokohama-Japan/Government-Partnerships-Consultant_JR129490", "locationsText": "Yokohama, Japan", "postedOn": "Posted Today", "bulletFields": ["JR129490"]}]
-raw rows: 76
-kept: 53
+total: 77
+first: [{"title": "Business Innovation Consultant -  VA 174031", "externalPath": "/job/Rome-Italy/Business-Innovation-Consultant----VA-174031_JR109486-3", "locationsText": "Rome, Italy", "postedOn": "Posted Today", "bulletFields": ["JR109486"]}]
+raw rows: 77
+kept: 56

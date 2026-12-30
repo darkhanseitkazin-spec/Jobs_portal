@@ -1,6 +1,6 @@
 url: https://jobs.ilo.org/search/?q=
 engine: sf_api
-totalJobs: 28
+totalJobs: 29
 first: [{"response": {"jobLocationShort": ["Amman, Jordan "], "unifiedStandardEnd": "07/01/2027", "supportedLocales": ["en_GB"], "unifiedUrlTitle": "National-Project-Officer", "unifiedStandardStart": "22/12/2026", "unifiedStandardTitle": "National Project Officer", "filter3": ["Fixed Term"], "id": "14009", "filter4": ["NOA"], "filter6": ["Development Cooperation"], "jobLocationShortWithCoordinates": [{"value": "Amman, Jordan ", "key": "31.9543786,35.9105776"}], "urlTitle": "National-Project-Officer"}}]
-raw rows: 28
+raw rows: 29
 kept: 18

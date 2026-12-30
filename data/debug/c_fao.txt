@@ -1,6 +1,6 @@
 url: https://jobs.fao.org/careersection/fao_external/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 61}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "4095485", "contestNo": "2602577", "column": ["Economist", "2602577", "Non-staff opportunities", "Consultant / PSA (Personal Services Agreement)", "[\"Italy-Rome\"]", "23/Dec/2026", "30/Dec/2026, 10:59:00 PM"], "linkedColumn": 0, "locationsColumns": [4]}]
-raw rows: 55
-kept: 47
+paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 64}
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "4110261", "contestNo": "2602587", "column": ["Administrative Assistant", "2602587", "Non-staff opportunities", "NPP (National Project Personnel)", "[\"Ukraine-Kyiv\"]", "29/Dec/2026", "14/Jan/2027, 10:59:00 PM"], "linkedColumn": 0, "locationsColumns": [4]}]
+raw rows: 58
+kept: 51

@@ -1,6 +1,6 @@
 url: https://jobs.unicef.org/jobs/search
 engine: dom
-first cards: [["https://jobs.unicef.org/jobs/operations-associate-g-6-ft-deputy-director-operations-finance-office-pfp-rome-italy-00139339-open-to-eu-citizens-or-valid-italian-work-permit-holders-italy", "Operations Associate (G-6), FT, Deputy Director (Operations & Finance) Office, PFP, Rome, Italy #00139339 (Open to EU Citizens or Valid Italian Work Permit Holders)", "Operations Associate (G-6), FT, Deputy Director (Operations & Finance) Office, PFP, Rome, Italy #00139339 (Open to EU Citizens or Valid Italian Work Permit Holders) Italy Operations Fixed Term Appointment Closing at: 12 Jan 2027 - 23:55 CET G-6"], ["https://jobs.unicef.org/jobs/chief-child-survival-well-being-development-p-5-ft-139182-n-djamena-chad-wcar-chad-lac", "Chief Child Survival, Well-being & Development (P-5), FT, #139182, N'Djamena, Chad-WCAR", "Chief Child Survival, Well-being & Development (P-5), FT, #139182, N'Djamena, Chad-WCAR Chad, Lac Health Fixed Term Appointment Closing at: 12 Jan 2027 - 23:55 CET"]]
+first cards: [["https://jobs.unicef.org/jobs/nutrition-specialist-no-3-fixed-term-position-kabul-afghanistan-00090314-afghan-nationals-only-afghanistan", "Nutrition Specialist (NO-3), Fixed Term Position, Kabul, Afghanistan, #00090314 (Afghan Nationals Only)", "Nutrition Specialist (NO-3), Fixed Term Position, Kabul, Afghanistan, #00090314 (Afghan Nationals Only) Afghanistan Nutrition Fixed Term Appointment Closing at: 10 Jan 2027 - 23:55 +0430 NO-3"], ["https://jobs.unicef.org/jobs/early-childhood-development-consultant-remote-with-travel-to-cambodia-for-3-5-months-cambodia", "Early Childhood Development Consultant (remote with travel to Cambodia for 3.5 months)", "Early Childhood Development Consultant (remote with travel to Cambodia for 3.5 months) Cambodia Early Childhood Development Consultant Closing at: 5 Jan 2027 - 23:55 +07 Consultancy"]]
 page 1 -> next via a[rel=next]
 page 2 -> next via a[rel=next]
 page 3 -> next via a[rel=next]
@@ -17,4 +17,4 @@ page 13 -> next via a[rel=next]
 page 14 -> next via a[rel=next]
 page 15 -> next via a[rel=next]
 raw rows: 74
-kept: 60
+kept: 59
