@@ -1,5 +1,5 @@
 url: https://jobs.giz.de/index.php?ac=search_result&language=2
 engine: dom
-first cards: [["https://jobs.giz.de/index.php?ac=jobad&id=79973", "Praktikant*in (m/w/d) im „Forum Nachhaltiger Kakao e.V.“", "Praktikant*in (m/w/d) im „Forum Nachhaltiger Kakao e.V.“ Bonn Trainees 1/10/27 Bookmark job ad Share job ad"], ["https://jobs.giz.de/index.php?ac=jobad&id=79974", "Praktikant*in im International Sustainable Chemistry Collaborative Centre (ISC3), Schwerpunkt Zusammenarbeit mit Privatwirtschaft und Portfolioentwicklung", "Praktikant*in im International Sustainable Chemistry Collaborative Centre (ISC3), Schwerpunkt Zusammenarbeit mit Privatwirtschaft und Portfolioentwicklung Eschborn Trainees 1/10/27 Bookmark job ad Share job ad"]]
+first cards: [["https://jobs.giz.de/index.php?ac=jobad&id=79924", "Short-term Civil Pease Service (CPS) Advisor (m/f/d) for Stakeholder Mapping and Partnership Assessment", "Short-term Civil Pease Service (CPS) Advisor (m/f/d) for Stakeholder Mapping and Partnership Assessment Kathmandu Peace, Security and Emergency 1/15/27 Bookmark job ad Share job ad"], ["https://jobs.giz.de/index.php?ac=jobad&id=79973", "Praktikant*in (m/w/d) im „Forum Nachhaltiger Kakao e.V.“", "Praktikant*in (m/w/d) im „Forum Nachhaltiger Kakao e.V.“ Bonn Trainees 1/10/27 Bookmark job ad Share job ad"]]
 raw rows: 10
 kept: 1

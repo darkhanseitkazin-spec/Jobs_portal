@@ -1,6 +1,3 @@
 url: https://jobs.fao.org/careersection/fao_external/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 64}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "4110261", "contestNo": "2602587", "column": ["Administrative Assistant", "2602587", "Non-staff opportunities", "NPP (National Project Personnel)", "[\"Ukraine-Kyiv\"]", "29/Dec/2026", "14/Jan/2027, 10:59:00 PM"], "linkedColumn": 0, "locationsColumns": [4]}]
-raw rows: 58
-kept: 51
+error: RuntimeError('data call failed: HTTP 200 \r\n<!DOCTYPE html \r\n     PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"\r\n     "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.d')

@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 77
-first: [{"title": "Business Innovation Consultant -  VA 174031", "externalPath": "/job/Rome-Italy/Business-Innovation-Consultant----VA-174031_JR109486-3", "locationsText": "Rome, Italy", "postedOn": "Posted Today", "bulletFields": ["JR109486"]}]
-raw rows: 77
-kept: 56
+total: 71
+first: [{"title": "Programme Policy Officer (Food Systems & Market Access)", "externalPath": "/job/Dodoma-Tanzania-The-United-Rep/Programme-Policy-Officer--Food-Systems---Market-Access-_JR129698", "locationsText": "Dodoma, Tanzania, The United Rep.", "postedOn": "Posted Today", "bulletFields": ["JR129698"]}]
+raw rows: 71
+kept: 52

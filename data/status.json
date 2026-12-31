@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30 09:27 UTC",
+ "updated": "2026-12-31 09:33 UTC",
  "sources": [
   {
    "id": "worldbank",
    "name": "World Bank",
    "type": "worldbank_api",
    "ok": true,
-   "count": 71,
+   "count": 62,
    "error": ""
   },
   {
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 267,
+   "count": 247,
    "error": ""
   },
   {
@@ -38,7 +38,7 @@
    "name": "EBRD",
    "type": "successfactors",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "error": ""
   },
   {
@@ -62,7 +62,7 @@
    "name": "ICRC",
    "type": "successfactors",
    "ok": true,
-   "count": 86,
+   "count": 83,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 13,
+   "count": 18,
    "error": ""
   },
   {
@@ -109,9 +109,9 @@
    "id": "fao",
    "name": "FAO",
    "type": "browser",
-   "ok": true,
-   "count": 51,
-   "error": ""
+   "ok": false,
+   "count": 21,
+   "error": "RuntimeError: data call failed: HTTP 200 \r\n<!DOCTYPE html \r\n     PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\r\n     \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.d"
   },
   {
    "id": "who",
@@ -126,7 +126,7 @@
    "name": "IAEA",
    "type": "browser",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 105,
+   "count": 111,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 56,
+   "count": 52,
    "error": ""
   },
   {
@@ -158,7 +158,7 @@
    "name": "IMF",
    "type": "browser",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "error": ""
   },
   {
@@ -182,7 +182,7 @@
    "name": "UNFPA",
    "type": "browser",
    "ok": true,
-   "count": 11,
+   "count": 8,
    "error": ""
   },
   {

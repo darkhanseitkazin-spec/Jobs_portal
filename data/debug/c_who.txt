@@ -1,6 +1,6 @@
 url: https://careers.who.int/careersection/ex/jobsearch.ftl
 engine: taleo
-paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 63}
-first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410651", "contestNo": "2605690", "column": ["Roster for SRHR Officer- Koshi Province", "2605690", "[\"Nepal\"]", "No grade", "Special Services Agreement (SSA)", "Jan 12, 2027, 10:59:00 PM", "SE_NEP WR Office, Nepal"], "linkedColumn": 0, "locationsColumns": [2]}]
-raw rows: 60
+paging: {"currentPageNo": 1, "pageSize": 25, "totalCount": 62}
+first: [{"hotJob": false, "addedToJobCart": false, "draft": false, "alreadyAppliedOn": false, "toReApply": false, "jobId": "410771", "contestNo": "2605723", "column": ["Deputy Head of WHO Country Office", "2605723", "[\"India-New Delhi\"]", "P6", "Fixed-term appointment", "Jan 21, 2027, 10:59:00 PM", "SE_IND WR Office, India"], "linkedColumn": 0, "locationsColumns": [2]}]
+raw rows: 59
 kept: 49
