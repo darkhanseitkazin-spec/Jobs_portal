@@ -1,6 +1,6 @@
 url: https://jobs.unicef.org/jobs/search
 engine: dom
-first cards: [["https://jobs.unicef.org/jobs/immunization-specialist-no-3-ta-364-days-00140008-monrovia-liberia-west-and-central-africa-region-wcar-liberia", "Immunization Specialist (NO-3), TA (364 days), #00140008, Monrovia, Liberia, West and Central Africa Region (WCAR)", "Immunization Specialist (NO-3), TA (364 days), #00140008, Monrovia, Liberia, West and Central Africa Region (WCAR) Liberia Health Temporary Appointment Closing at: 5 Jan 2027 - 23:55 GMT"], ["https://jobs.unicef.org/jobs/operations-assistant-g-5-ft-133041-buea-cameroon-wcar-cameroon", "Operations Assistant (G-5), FT, #133041, Buea, Cameroon - WCAR", "Operations Assistant (G-5), FT, #133041, Buea, Cameroon - WCAR Cameroon Operations Fixed Term Appointment Closing at: 31 Dec 2026 - 23:55 CET"]]
+first cards: [["https://jobs.unicef.org/jobs/operations-specialist-no-3-temporary-364-days-00139942-baidoa-baydhabo-somalia-east-and-south-africa-region-esar-somalia", "Operations Specialist (NO-3), Temporary (364 days), #00139942, Baidoa (Baydhabo), Somalia, East and South Africa Region (ESAR)", "Operations Specialist (NO-3), Temporary (364 days), #00139942, Baidoa (Baydhabo), Somalia, East and South Africa Region (ESAR) Somalia Operations Temporary Appointment Closing at: 14 Jan 2027 - 23:55 EAT NO-3"], ["https://jobs.unicef.org/jobs/research-and-policy-consultant-on-the-impact-of-evolving-means-and-methods-of-warfare-on-children-7-months-new-york-remote-with-travel-national-and-international-united-states-new-york", "Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International", "Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International United States, New York Programme Management Consultant Closing at: 8 Jan 2027 - 23:55 EST Consultancy"]]
 page 1 -> next via a[rel=next]
 page 2 -> next via a[rel=next]
 page 3 -> next via a[rel=next]
@@ -17,4 +17,4 @@ page 13 -> next via a[rel=next]
 page 14 -> next via a[rel=next]
 page 15 -> next via a[rel=next]
 raw rows: 74
-kept: 59
+kept: 61

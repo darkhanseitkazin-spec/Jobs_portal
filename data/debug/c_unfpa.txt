@@ -1,5 +1,9 @@
 url: https://www.unfpa.org/jobs
 engine: dom
-first cards: [["https://www.unfpa.org/jobs/unfpa-national-consultant-independent-engineering-and-quality-assurance", "UNFPA National Consultant - Independent Engineering and Quality Assurance", "UNFPA National Consultant - Independent Engineering and Quality Assurance Closing date 31 December 2026 17:00(America/New_York) Location Chisinau Staff grade/level Consultant Contract type Consultancy Apply View Job"], ["https://www.unfpa.org/jobs/wcaro-youth-peace-and-security-yps-consultant-roster", "WCARO - Youth, Peace, and Security (YPS) Consultant Roster", "WCARO - Youth, Peace, and Security (YPS) Consultant Roster Closing date 31 December 2026 23:00(America/New_York) Location Multiple Staff grade/level Individual Consultancy Contract type Consultancy Apply View Job"]]
-raw rows: 21
-kept: 18
+first cards: [["https://www.unfpa.org/jobs/re-advertisement-national-post-accountability-affected-people-and-disability-inclusion", "Re-Advertisement : NATIONAL POST: Accountability to Affected People and Disability Inclusion Information Management Analyst, Kabul, Afghanistan, NO-A", "Re-Advertisement : NATIONAL POST: Accountability to Affected People and Disability Inclusion Information Management Analyst, Kabul, Afghanistan, NO-A Closing date 02 January 2027 23:59(America/New_York) Location Kabul Staff grade/level NOA Contract type Fixed Term Appointment Apply View Job"], ["https://www.unfpa.org/jobs/head-intake-policy-and-reporting-office-audit-and-investigation-services-oais-new-york-fta-p-0", "Head of Intake, Policy and Reporting, Office of Audit and Investigation Services (OAIS), New York, FTA, P-4", "Head of Intake, Policy and Reporting, Office of Audit and Investigation Services (OAIS), New York, FTA, P-4 Closing date 03 January 2027 23:59(America/New_York) Location New York Staff grade/level P-4 Contract type Fixed Term Appointment Apply View Job"]]
+page 1 -> next via a[rel=next]
+page 2 -> next via a[rel=next]
+page 3 -> next via a[rel=next]
+page 4 -> next via a[rel=next]
+raw rows: 54
+kept: 34

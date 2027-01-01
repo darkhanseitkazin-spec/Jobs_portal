@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 71
-first: [{"title": "Programme Policy Officer (Food Systems & Market Access)", "externalPath": "/job/Dodoma-Tanzania-The-United-Rep/Programme-Policy-Officer--Food-Systems---Market-Access-_JR129698", "locationsText": "Dodoma, Tanzania, The United Rep.", "postedOn": "Posted Today", "bulletFields": ["JR129698"]}]
-raw rows: 71
+total: 70
+first: [{"title": "Special Assistant to the Director", "externalPath": "/job/Rome-Italy/Special-Assistant-to-the-Director_JR129699", "locationsText": "Rome, Italy", "postedOn": "Posted Yesterday", "bulletFields": ["JR129699"]}]
+raw rows: 70
 kept: 52
