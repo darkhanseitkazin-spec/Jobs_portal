@@ -1,6 +1,6 @@
 url: https://jobs.unicef.org/jobs/search
 engine: dom
-first cards: [["https://jobs.unicef.org/jobs/operations-specialist-no-3-temporary-364-days-00139942-baidoa-baydhabo-somalia-east-and-south-africa-region-esar-somalia", "Operations Specialist (NO-3), Temporary (364 days), #00139942, Baidoa (Baydhabo), Somalia, East and South Africa Region (ESAR)", "Operations Specialist (NO-3), Temporary (364 days), #00139942, Baidoa (Baydhabo), Somalia, East and South Africa Region (ESAR) Somalia Operations Temporary Appointment Closing at: 14 Jan 2027 - 23:55 EAT NO-3"], ["https://jobs.unicef.org/jobs/research-and-policy-consultant-on-the-impact-of-evolving-means-and-methods-of-warfare-on-children-7-months-new-york-remote-with-travel-national-and-international-united-states-new-york", "Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International", "Research and Policy Consultant on the Impact of Evolving Means and Methods of Warfare on Children, 7 months, New York - Remote with travel, National and International United States, New York Programme Management Consultant Closing at: 8 Jan 2027 - 23:55 EST Consultancy"]]
+first cards: [["https://jobs.unicef.org/jobs/emergency-officer-no-2-ta-364-days-139965-istanbul-turkiye-ecamena-turkiye", "Emergency Officer (NO-2), TA (364 days), #139965, Istanbul, Türkiye-ECAMENA", "Emergency Officer (NO-2), TA (364 days), #139965, Istanbul, Türkiye-ECAMENA Türkiye Emergency Programme Management Temporary Appointment Closing at: 5 Jan 2027 - 23:55 EET"], ["https://jobs.unicef.org/jobs/internship-social-policy-evidence-generation-and-analysis-colombo-sri-lanka-4-months-sri-lanka", "Internship - Social Policy (Evidence Generation and Analysis), Colombo Sri Lanka, 4 months", "Internship - Social Policy (Evidence Generation and Analysis), Colombo Sri Lanka, 4 months Sri Lanka Social Policy Internship Closing at: 14 Jan 2027 - 23:55 +0530 Internship"]]
 page 1 -> next via a[rel=next]
 page 2 -> next via a[rel=next]
 page 3 -> next via a[rel=next]
@@ -17,4 +17,4 @@ page 13 -> next via a[rel=next]
 page 14 -> next via a[rel=next]
 page 15 -> next via a[rel=next]
 raw rows: 74
-kept: 61
+kept: 60

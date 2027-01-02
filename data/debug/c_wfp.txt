@@ -1,6 +1,6 @@
 url: https://wd3.myworkdaysite.com/recruiting/wfp/job_openings
 engine: workday
-total: 70
-first: [{"title": "Special Assistant to the Director", "externalPath": "/job/Rome-Italy/Special-Assistant-to-the-Director_JR129699", "locationsText": "Rome, Italy", "postedOn": "Posted Yesterday", "bulletFields": ["JR129699"]}]
-raw rows: 70
-kept: 52
+total: 68
+first: [{"title": "Special Assistant to the Director", "externalPath": "/job/Rome-Italy/Special-Assistant-to-the-Director_JR129699", "locationsText": "Rome, Italy", "postedOn": "Posted 2 Days Ago", "bulletFields": ["JR129699"]}]
+raw rows: 68
+kept: 51

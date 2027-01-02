@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01 09:53 UTC",
+ "updated": "2027-01-02 09:16 UTC",
  "sources": [
   {
    "id": "worldbank",
    "name": "World Bank",
    "type": "worldbank_api",
    "ok": true,
-   "count": 54,
+   "count": 42,
    "error": ""
   },
   {
@@ -14,7 +14,7 @@
    "name": "UN Careers",
    "type": "un_rss",
    "ok": true,
-   "count": 239,
+   "count": 229,
    "error": ""
   },
   {
@@ -94,7 +94,7 @@
    "name": "Inter-American Development Bank",
    "type": "browser",
    "ok": true,
-   "count": 18,
+   "count": 14,
    "error": ""
   },
   {
@@ -102,7 +102,7 @@
    "name": "African Union",
    "type": "browser",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "name": "WHO",
    "type": "browser",
    "ok": true,
-   "count": 47,
+   "count": 44,
    "error": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "UNDP",
    "type": "browser",
    "ok": true,
-   "count": 107,
+   "count": 94,
    "error": ""
   },
   {
@@ -150,7 +150,7 @@
    "name": "WFP",
    "type": "browser",
    "ok": true,
-   "count": 52,
+   "count": 51,
    "error": ""
   },
   {
@@ -166,7 +166,7 @@
    "name": "UNICEF",
    "type": "browser",
    "ok": true,
-   "count": 61,
+   "count": 60,
    "error": ""
   },
   {
@@ -182,7 +182,7 @@
    "name": "UNFPA",
    "type": "browser",
    "ok": true,
-   "count": 26,
+   "count": 9,
    "error": ""
   },
   {
